@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 65,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "Resistance table for the Pt100 sensor.",
+  "candidates": [
+    "Resistance table for the Pt100 sensor."
+  ],
+  "geometry": null
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 18,
+  "label": "Fig. 34",
+  "box": [
+    0.522252084427521,
+    0.4208788656565469,
+    0.9068570689994748,
+    0.7250639491862753
+  ],
+  "title": "Fig. 34 Example of tightening sequence.",
+  "quality": "accepted",
+  "caption": "Fig. 34 shows a tightening sequence.",
+  "candidates": [
+    "Fig. 34 shows a tightening sequence."
+  ],
+  "geometry": null
+}

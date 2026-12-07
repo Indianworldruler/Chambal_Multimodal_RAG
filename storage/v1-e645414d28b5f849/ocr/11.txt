@@ -1,0 +1,37 @@
+8.2.2 Low-voltage connection
+
+7)
+
+=
+ds 2) (2)
+Zp
+
+oa eaaé|
+Prisisieisivisirle
+——e —
+if it
+
+Fig. 14 Terminal board, low voltage
+
+8.2.3 High-voltage connection
+
+Fig. 15 Terminal board, high voltage
+
+8.3 Symbols used in the wiring diagrams
+
+TMO6 2506 4514 - TMO6 2671 4614
+
+TMO6 2507 4514 - TMO6 2508 4514
+
+Symbol Description
+ay Thermal switch
+7m Moisture switch
+
+ath Pt100 sensor
+a) Earth conductor
+
+Q)wio Water-in-oil sensor
+
+11
+
+English (GB)

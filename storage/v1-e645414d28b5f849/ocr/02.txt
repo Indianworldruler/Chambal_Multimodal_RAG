@@ -1,0 +1,183 @@
+(aD) ysi16ug
+
+English (GB) Service instructions
+
+Original service instructions.
+
+CONTENTS
+
+3.1
+3.2
+
+44
+
+6.1
+6.2
+6.3
+
+8.1
+8.2
+8.3
+8.4
+
+10.
+10.1
+10.2
+10.3
+10.4
+10.5
+11.
+11.1
+11.2
+12.
+12.1
+12.2
+12.3
+12.4
+12.5
+12.6
+12.7
+12.8
+12.9
+12.10
+12.11
+12.12
+13.
+13.1
+13.2
+13.3
+13.4
+13.5
+13.6
+13.7
+13.8
+13.9
+14.
+14.1
+14.2
+14.3
+14.4
+14.5
+14.6
+14.7
+14.8
+14.9
+14.10
+14.11
+14.12
+
+Page
+Symbols used in this document 2
+Safety 3
+Handling and storage 3
+Handling the pump 3
+Storing the pump 4
+Identification 4
+Nameplate 4
+Type key 5
+Service tools 6
+Standard tools 6
+Special tools 7
+Lifting tools 7
+Tightening torques and lubricants 8
+Electrical connection 8
+Sensor fault finding 9
+Terminal connections 10
+Symbols used in the wiring diagrams 11
+Wiring diagrams 12
+Pump protection 14
+Service 15
+General information 15
+Overhaul 15
+Inspection 15
+Propeller/impeller clearance 16
+Oil check and oil change 16
+Power-lock® 18
+Removing Power-lock® 18
+Mounting Power-lock® 18
+Dismantling KPL 500-800, KWM 600-700 19
+Removing the cables and the motor top cover 19
+Removing the power cable/sensor cable 20
+Removing the cable entries 20
+Removing the motor top cover 20
+Removing the suction casing 21
+Removing the wear ring 21
+Removing the propeller/impeller 22
+Removing the shaft seal 22
+Removing the discharge casing 23
+Removing the rotor with bearings 23
+Removing the lower bearings 24
+Removing the upper bearing and bearing bracket 24
+Assembling KPL 500-800, KWM 600-700 25
+Mounting the upper bearing bracket 25
+Mounting the bearings and the lower bearing bracket 25
+Mounting the discharge casing 25
+Mounting the shaft seal 26
+Mounting the propeller/impeller 27
+Mounting the suction casing and the wear ring 28
+Mounting the sensors 28
+Mounting the motor top cover 29
+Mounting the cable entry 30
+Dismantling KPL 900-1800, KWM 800-1600 31
+Removing the cables and the motor top cover 31
+Removing the power cable/sensor cable 32
+Removing the cable entry 32
+Removing the motor top cover 32
+Removing the suction casing 33
+Removing the wear ring 33
+Removing the propeller/impeller 33
+Removing the shaft seal 34
+Removing the discharge casing 34
+Removing the rotor with bearings 35
+Removing the lower bearings 35
+
+Removing the upper bearing and the bearing bracket 36
+
+15. Assembling KPL 900-1800, KWM 800-1600 36
+15.1 Mounting the bearings and the lower bearing bracket 36
+15.2 Mounting the upper bearing bracket 37
+15.3 Mounting the shaft into the stator 37
+15.4 Mounting the discharge casing 37
+15.5 Mounting the shaft seal 38
+15.6 Mounting the propeller/impeller 38
+15.7 Mounting the suction casing and the wear ring 39
+15.8 Mounting the sensors 40
+15.9 Mounting the motor top cover 40
+15.10 Mounting the cable entry 40
+16. Starting-up the pump 41
+16.1. General startup procedure 41
+16.2 Direction of rotation 4
+17. Fault finding 42
+18. Power-lock® 43
+19. Wiring diagrams 44
+20. Drawings 48
+21. List of materials 58
+22. Exploded views 61
+23. Resistance table for the Pt100 sensor 65
+
+1. Symbols used in this document
+
+Warning
+If these safety instructions are not observed,
+it may result in personal injury.
+
+Warning
+During electrical installation, make sure that the
+power supply cannot be accidentally switched
+on.
+
+Warning
+
+These instructions must be observed for
+explosion-proof versions. We recommend that
+you also follow these instructions for standard
+versions.
+
+If these safety instructions are not observed,
+
+it may result in malfunction or damage to the
+
+equipment.
+
+Notes or instructions that make the job easier
+and ensure safe operation.

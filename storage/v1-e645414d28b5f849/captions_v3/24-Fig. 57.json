@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 24,
+  "label": "Fig. 57",
+  "box": [
+    0.07058823529411765,
+    0.16952492901944774,
+    0.4723360975249475,
+    0.40126294931153506
+  ],
+  "title": "Fig. 57 Lower bearing, KPL 500-800, KWM 600-700",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "184 521 288 172 60 182 523 55",
+    "Lower bearing, KPL 500-800, KWM 600-700."
+  ],
+  "geometry": null
+}

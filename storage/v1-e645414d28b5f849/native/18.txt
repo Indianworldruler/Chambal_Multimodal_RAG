@@ -1,0 +1,74 @@
+       11. Power-lock®
+                                                                                                                                                                                                                                                                                                                            4414
+                Warning                                                                                                                                                                                                                                                          2504                  Before removing Power-lock®, place the pump inEnglish         Caution                   horizontal position, and secure the impeller by                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                               -
+(GB)             means of a strap and a crane                                                                                                                                                                                                                                                                                                                            4414
+                Warning
+                                                                   MxxDR200              MxxDR400                     2503                  Before removing Power-lock®, make sure that
+                   there is no thrust on the propeller/impeller.                                                                                                                                                                         TM06
+                                                                                   Fig. 33 Sectional view Power-lock® DR200 / DR400
+       11.1 Removing Power-lock®
+                                                                   11.2 Mounting Power-lock®
+      MxxDR200
+                                                                                       1. Check the condition of Power-lock®.         1. Loosen the screws evenly in a diagonal pattern and in
+          sequence according to the table in section 18. Power-lock®.         2.  Carefully clean the hub and shaft surfaces and apply a light oil
+                                                                                                     film.         2.   If possible, remove Power-lock® from the hub. If this is not
+            possible, continue from point 3 below.                             Do not use any oil with molybdenum bisulphate,
+         3.  Carefully clean the hub and the shaft and lightly tap                     Note    high-pressure additives or grease because this
+           Power-lock® with a rubber hammer.                                                  will reduce the friction coefficient.
+         4.  Insert the screws into the dismantling threads and                                                                                       3.  Carefully clean the screws and Power-lock® and apply a thin
+            cross-tighten gradually and regularly, until the rings are loose.
+                                                                                      layer of oil.
+         5.   If Power-lock® is still stuck, find the root cause for this. It                                                                                       4.  Insert Power-lock® into the propeller/impeller hub.
+           might be deformation or wrong assembly.
+                                                                                       5. Mount a straight piece of metal with a hole in the middle, and
+                                                                                      tighten down the propeller/impeller. See fig. 35.
+                                                                                       6.  Cross-tighten gradually 1/4 - 1/2 - 1/1 of the torque, see
+                                                                     example in fig. 34, and as section 18. Power-lock® illustrates
+                                                                                                     until correct torque has been reached. See fig. 7 for tightening
+                                                                               torque for Power-lock®.
+
+
+                                                                                                      1
+                                                                                            16                 9
+
+
+                                                                                     7                                  5
+                                                                                                                                                               4414
+                 Top ring                    Bottom ring                   2506
+                                                                              12                                            13
+                               Middle ring                                                            TM06
+
+           Fig. 31 MxxDR200
+                                                                             4                                                3
+      MxxDR400
+         1. Loosen and remove all screws.
+         2. Use half of the screws just removed and mount them in the
+            dismantling threads of the top ring. See fig. 34. Cross-tighten           14                                                11
+            the screws gradually and regularly until the top ring comes
+           loose and can be removed.
+         3. Mount the other half of the screws in the dismantling threads                  6                                  8
+             of the middle ring. Cross-tighten the screws gradually and                                                                                                                                                                  4514
+            regularly until the middle ring comes loose and can be                               10                 15
+                                                                                                                                                                                                                                                                                                                            2525          removed.                                                          Threaded hole     2
+         4. Remove the bottom ring.                                                   M14.DR400-150x200                                                TM06
+
+                                                                                   Fig. 34 Example of tightening sequence.
+
+
+
+
+
+                 Top ring                     Bottom ring                 4414
+                                Middle ring                                                          2504                                                                                                                                                                                                                                                                                                                            4414
+                                                                                                                                                               TM06                                                                                                                                                                                                                                                                                                                            2505
+           Fig. 32 MxxDR400                                                                                                                                                                                                                                                         TM06
+
+                                                                                   Fig. 35 Tool for keeping propeller/impeller in place
+
+
+
+
+
+      18

@@ -1,0 +1,56 @@
+13.8 Mounting the motor top cover
+KPL 500-600
+
+1.
+
+10.
+
+11.
+
+Lubricate and fit the O-ring (pos. 157) on the upper bearing
+bracket (pos. 61c). See fig. 75.
+
+Lubricate and fit the O-rings (pos. 157d) on the cable entry
+(pos. 168).
+
+Mount the cable entry (pos. 168) on the motor top cover (pos.
+164a), fit the screw (pos. 181a) and tighten it according to
+section 7. Tightening torques and lubricants.
+
+Connect the earth cables to the earth connections inside the
+motor top cover (pos. 164a).
+
+Lift the motor top cover (pos. 164a) by the lifting bracket (pos.
+190), so that the motor top cover is 15 cm above upper
+bearing bracket (pos. 61c).
+
+Place a correct-size heat shrink tubing on both stator and
+sensor wires. See fig. 74.
+
+Connect the wires correctly, using the wiring diagrams. See
+section 8. Electrical connection.
+
+Use a crimping tool (pos. P) and the correct size of wire
+connectors to connect the wires.
+
+When all wires are connected, wrap insulating tape around
+each wire and place the heat shrink tubing over the cable joint
+and use a heat gun (pos. F) to shrink the tubing. See fig. 74.
+Bundle the sensor wires with plastic strips to keep a good
+order inside the motor top cover.
+
+Mount the motor top cover (pos. 164a) and the screws (pos.
+178) and tighten them according to section 7. Tightening
+torques and lubricants.
+
+10mm N
+
+x4
+
+X4
+
+Fig. 74 Joining of wires, KPL 500, 600.
+
+29
+
+English (GB)

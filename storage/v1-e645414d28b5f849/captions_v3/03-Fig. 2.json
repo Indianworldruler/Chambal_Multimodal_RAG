@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 3,
+  "label": "Fig. 2",
+  "box": [
+    0.515999981535583,
+    0.04313540062258759,
+    0.9173445501247374,
+    0.24320994759965112
+  ],
+  "title": "Fig. 2 Single-wire lift",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "Single-wire lift",
+    "Single-wire lift"
+  ],
+  "geometry": null
+}

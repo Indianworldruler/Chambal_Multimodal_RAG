@@ -1,0 +1,4 @@
+storage/models/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+storage/models/**/*.bin filter=lfs diff=lfs merge=lfs -text
+storage/**/*.npz filter=lfs diff=lfs merge=lfs -text
+storage/**/*.png filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,1 @@
+Pkll 500-800, KWM 600-700. 1. Loosen the cable gland (pos. 523a) from both sides of the lower bearing bracket (pos. 155). 2. Disconnect the WIO sensor from the transient protector and cut off the cable terminals of the WIO sensor (pos. 523). Then pull the cable of the WIO sensor out of the bearing bracket. 3. Loosen and remove the screw for the WIO sensor bracket.

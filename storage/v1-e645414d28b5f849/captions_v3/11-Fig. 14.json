@@ -1,0 +1,41 @@
+{
+  "schema": "enhanced-v3",
+  "page": 11,
+  "label": "Fig. 14",
+  "box": [
+    0.06746218384814863,
+    0.05928739062963925,
+    0.4768739331670168,
+    0.2707169412717117
+  ],
+  "title": "Fig. 14 Terminal board, low voltage",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "TM094 297414",
+    "TM094 297414"
+  ],
+  "geometry": {
+    "count": 3,
+    "orientation": "horizontal",
+    "rows": [
+      3
+    ],
+    "description": "3 large circular outlines in a horizontal row",
+    "strip_side": null,
+    "centres": [
+      [
+        0.41124,
+        0.15701
+      ],
+      [
+        0.34474,
+        0.15701
+      ],
+      [
+        0.27824,
+        0.15701
+      ]
+    ]
+  }
+}

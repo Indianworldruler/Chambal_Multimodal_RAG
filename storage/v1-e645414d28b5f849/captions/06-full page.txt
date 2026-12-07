@@ -1,0 +1,9 @@
+| Service tools | Standard tools | Part number | Description | Part number |
+|-------------|-------------|-------------|-------------|-------------|
+| A Pinch bar | A | A | A | A |
+| B Screwdriver | B | B | B | B |
+| C Crimp piers | C | C | C | C |
+| D Plastic hammer | D | D | D | D |
+| E Hook spanner (FAG) | E | E | E | E |
+| F Heat gun | F | F | F | F |
+| G Multimeg | G | G

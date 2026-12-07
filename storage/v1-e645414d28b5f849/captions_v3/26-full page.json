@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 26,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "Mounting the shaft seal. Engage the shaft seals. Push the shaft seals onto the shaft. Disengage the shaft seals. Lubricate the shaft seals.",
+  "candidates": [
+    "Mounting the shaft seal. Engage the shaft seals. Push the shaft seals onto the shaft. Disengage the shaft seals. Lubricate the shaft seals."
+  ],
+  "geometry": null
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 25,
+  "label": "Fig. 60",
+  "box": [
+    0.5091428612460609,
+    0.04539188919611045,
+    0.9152268866530987,
+    0.26373450489904987
+  ],
+  "title": "Fig. 60 Correct position of the WIO sensor",
+  "quality": "accepted",
+  "caption": "Note: Make sure the WIO sensor is placed correctly in relation to the direction of rotation. See fig. 60.",
+  "candidates": [
+    "Note: Make sure the WIO sensor is placed correctly in relation to the direction of rotation. See fig. 60."
+  ],
+  "geometry": null
+}

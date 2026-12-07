@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 16,
+  "label": "Fig. 26",
+  "box": [
+    0.06605041888581605,
+    0.6034203753618617,
+    0.9112471893054097,
+    0.8980794802414267
+  ],
+  "title": "Fig. 26 Sectional view of pump showing oil plugs",
+  "quality": "accepted",
+  "caption": "Column pipe diameter KPL, KWM, DN 500, DN 600, DN 700, DN 800, DN 900, DN 1000, DN 1200, DN 1400, DN 1500, DN 1600, DN 1800.",
+  "candidates": [
+    "Column pipe diameter KPL, KWM, DN 500, DN 600, DN 700, DN 800, DN 900, DN 1000, DN 1200, DN 1400, DN 1500, DN 1600, DN 1800."
+  ],
+  "geometry": null
+}

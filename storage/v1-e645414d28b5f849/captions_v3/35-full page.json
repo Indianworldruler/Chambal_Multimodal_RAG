@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 35,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "14.10 Removing the rotor with bearings.",
+  "candidates": [
+    "14.1 Removing the lower bearings. 14.2 Removing the upper bearings. 14.3 Removing the lower bearings with bearings. 14.4 Removing the lower bearings with bearings. 14.5 Removing the upper bearings. 14.6 Removing the lower bearings with bearings. 14.7 Removing the upper bearings. 14.8 Removing the lower bearings with bearings. 14.9 Removing the upper bearings. 1",
+    "14.10 Removing the rotor with bearings."
+  ],
+  "geometry": null
+}

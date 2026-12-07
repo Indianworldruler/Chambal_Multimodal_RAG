@@ -1,0 +1,77 @@
+English                                                     220 Vac      L1 L2 L3
+                                                    U V W
+
+                                              M(GB)
+              Pump
+
+
+                                                                                                                                        T1 T2  G1 A1 G2 A2 K1 K2 R1 R2  PE
+               ON
+                                                                                                                         D1 D2 D3 D4 D5 D6 D7 D8      A Y B
+                         IO113                                                    IO113
+                     1 2                                                              P1   P2   P3   P4   P5
+
+
+
+
+
+                                                                                                                                                                                           ON                     DIP
+
+
+                                                                                                                                                                                                                                                             1 2 3 4 5 6 7 8 9 10 11 12
+
+
+
+                                                                                                                    P1 P2 P3 P4 P5             I1  I2  I3
+
+
+                                                                                1 2 3 4 5
+
+                                                                                                                            1    2    3    4    5    6    7   PE
+                                                                                                                                                                                                                                                                                                                                              TP/B     MS          COM2
+
+
+                              SM113
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                             1 2 3 4 5 6 7 8 9 1011 121314
+
+
+
+
+
+                                                                                                                            5    4    6    7    2    1    3   PE
+
+
+
+
+
+                                                                                                                P5   P4          MS  TP/B COM
+
+
+                                                                                                                                                                                                                       MS           TP/B            COM2
+
+
+                                                                                                SM113
+                                                                                              1   2   3   4   5  6   7   8   9  10  11  12 13  14
+                                                                                M
+                                                                                                                                                        3.3Kȍ        COM1                                                                                      B/S-L        B/S-H          PT-100
+
+                                                                                M
+
+
+                                                                                                                                                                                                                                                                                                                            4514
+
+                                                                                                                                                 +T  +T  +T                                                                                                                                                                                                                                                                                                                            9586
+                                                                                                                                                                                                                                                                                                                            TM05
+
+           Fig. 117  Standard wiring of IO 113 and SM 113 - inside pump
+
+
+
+
+
+      46

@@ -1,0 +1,55 @@
+8.2.2 Low-voltage connection
+                                                                                                                                                                                             (GB)
+                                                                                                                                                                                                                                                                                                                                           English
+                                                                                                                                            4614
+                                                                                                                                            2671
+                                                                                                                                            TM06
+
+                                   -
+                                                                                                                                            4514
+                                                                                                                                            2506
+                                                                                                                                            TM06
+
+  Fig. 14 Terminal board, low voltage
+
+8.2.3 High-voltage connection
+
+
+
+
+
+                                                                                                                                            4514
+                                                                                                                                            2508
+                                                                                                                                            TM06
+
+                                   -
+                                                                                                                                            4514
+                                                                                                                                            2507
+                                                                                                                                            TM06
+
+  Fig. 15 Terminal board, high voltage
+
+8.3 Symbols used in the wiring diagrams
+
+   Symbol    Description
+
+
+              Thermal switch
+
+
+     M       Moisture switch
+
+
+    T        Pt100 sensor
+
+
+                Earth conductor
+
+
+        WIO    Water-in-oil sensor
+
+
+
+
+
+                                                                                                   11

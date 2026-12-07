@@ -1,0 +1,160 @@
+10. Service
+
+10.1 General information
+
+Service must be carried out by specially trained persons. Before
+carrying out maintenance and service, make sure that the pump
+
+Warning
+
+Before starting work on the pump, make sure that
+
+the mains switch has been locked in position 0.
+All rotating parts must have stopped moving.
+
+has been thoroughly flushed with clean water. Rinse the pump
+parts with water after dismantling.
+
+Before assembly:
+
+Clean and check all parts.
+
+Replace defective parts with new parts.
+
+Order the necessary service kits.
+
+Always replace gaskets and O-rings when overhauling the
+
+pump.
+
+During assembly:
+
+Lubricate and tighten screws and nuts to the correct torque as
+
+stated in section 7. Tightening torques and lubricants.
+
+10.2 Overhaul
+
+For pumps in long-term operation, we strongly recommend
+preventive maintenance at regular intervals.
+
+For pumps installed in storm water pumping stations, service
+must be performed before and after the main working periods.
+For pumps in specific applications or operating conditions,
+service must be performed more frequently.
+
+Grundfos’ sales companies may offer service contracts in
+accordance with a preventive maintenance schedule.
+
+All service work must be carried out by specially trained persons.
+
+10.3 Inspection
+Pumps running in normal operating conditions must be inspected
+
+twice a year.
+
+Check the following points during inspection:
+
+Inspection
+
+Remedy
+
+Visible parts of
+
+Replace or fix worn and damaged parts.
+Make sure that all screws, bolts and nuts are
+
+pump and tightened.
+
+installation Check the condition of lifting bracket/eye bolts,
+chains and wire rope.
+
+Pump wear Replace worn parts if they impair function.
+
+ring and Check clearance between the
+
+propeller/ propeller/impeller and the wear ring. It must not
+
+impeller exceed 0.078 inches (20 mm).
+Warning: |f there has been a leakage through
+the seal, the oil chamber may be under
+
+Pumped liquid pressure. Always unscrew the oil plug slowly in
+
+in oil chamber
+
+order to allow pressure to equalise, and
+preferably hold a rag over the inspection cover
+when unscrewing the screw to prevent spillage.
+
+Liquid in the
+stator housing
+
+If there is water in the stator housing, the cause
+may be as follows:
+
+— An O-ring is damaged.
+
+— The cable entry is leaking.
+If there is oil in the stator housing, the cause
+may be as follows:
+
+— The inner seal is damaged.
+
+— An O-ring is damaged.
+
+Cable entry is
+leaking
+
+— Make sure that the cable clamps are tight.
+
+— Make sure that the cable entry is
+tightened.
+
+— Cut off a piece of the cable so that the
+sealing sleeve will close around a new
+position on the cable.
+
+— Replace the sealing sleeve.
+
+— Check that the sealing sleeve and the
+washers correspond to the outside
+diameter of the cables.
+
+Replace the cable if the outer sheath is
+damaged.
+Make sure there is no slack in the cable
+
+Power cable suspension, and that the cable is fixed securely
+to the cable suspension and is unable to swing
+during operation.
+
+Starter If faulty, contact an electrician.
+
+equipment
+If the propeller/impeller does not rotate
+
+Direction of clockwise, interchange two phases.
+
+rotation Check the direction of rotation every time the
+
+pump is reconnected.
+
+Pipes, valves
+
+criphoral Repair the faulty equipment.
+equipment
+Use an insulation resistance tester set to 1000
+Insulation VDC. Check phase-to-phase and
+resistance of phase-to--earth resistance.
+the stator The test result must be over 10 MQ.
+Check the power cable insulation resistance
+according to the starting method of the pump.
+Oil in oil Inspect pumps in intermittent operation once a
+chamber year and pumps in constant operation every six
+
+months.
+
+15
+
+English (GB)

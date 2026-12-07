@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 34,
+  "label": "Fig. 89",
+  "box": [
+    0.07240336442194065,
+    0.04313540062258759,
+    0.4741512522977941,
+    0.22404215398140587
+  ],
+  "title": "Fig. 89 Impeller, KWM, high head",
+  "quality": "accepted",
+  "caption": "The diagram shows a high-head impeller for a centrifugal pump.",
+  "candidates": [
+    "The diagram shows a high-head impeller for a centrifugal pump."
+  ],
+  "geometry": null
+}

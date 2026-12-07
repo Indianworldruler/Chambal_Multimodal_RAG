@@ -1,0 +1,86 @@
+(aD) ysi16ug
+
+7. Tightening torques and lubricants
+
+The following instructions will not contain information regarding
+torques for bolts and nuts. When assembling the pump, identify
+the size and class of the bolts and nuts used in the pump and
+then use the torque table below to determine the right torque.
+
+Stainless steel
+
+Property class 70-80
+
+8. Electrical connection
+
+All electrical work must be carried out by an authorised
+electrician.
+
+Warning
+Make sure that the earth conductor is completely
+connected after testing.
+
+All control panels must be earthed. If they are not
+properly earthed, this may cause lethal
+
+Size of thread [Nm] accidents.
+M4 27 Switch off the power supply and control circuit and lock the main
+_ switch in position "0".
+M5 5.4
+Lead colours
+M6 9.0
+M8 22.0 Earth (green)
+M10 44.0
+M12 76.0 W1 (black) +
+M16 187.0 ; =
+M20 364.0 V1 (white) 3
+&
+©
+M24 629.0 U1 (red) S
+M30 1240.0 r
+Fig. 8 Lead colours, 3-phase power cable.
+Fig.6 Torque table
+The table is for lubricated hexagon head screws Earth (green)
+or hexagon socket head cap screws.
+9 P W2 (black)
+Lubricants V2 (white)
+If nothing else is specified, all O-rings are to be lubricated with U2 (red)
+Rocol Sapphire Aqua-Sil. ¢
+W1 (black) 5
+P P =
+roduct roduct number V4 (white) 3
+Rocol Sapphire Aqua-Sil (1 kg) RM2924 U1 (red) gs
+Castrol Optimol Paste White T (0.5 kg) 6001176 e
+Power-lock® Fig.9 Lead colours, 6-phase power cable
+The table below gives information about the Power-lock® keyless
+locking device.
+Description Thread Screws Torque
+[Nm] 2
+M06.DR200-30x55 M6 12 17 5
+Pa
+M06.DR200-35x60 M6 12 17 &
+MO06.DR200-40x65 M6 14 17 8-wire sensor cable 11-wire sensor cable =
+M08.DR200-50x80 M8 12 37 Fig. 10 Sensor cables
+M08.DR200-60x90 M8 14 37
+M08.DR400-50x80 M8 9 a1 The sensor wires are numbered from 1 to 11. The use of 8-core
+and 11-core sensor cables will depend on the sensors used. See
+M08.DR400-60x90 M8 10 41 figs 20-23.
+M10.DR400-70x110 M10 11 83
+M10.DR400-75x115 M10 11 83 .
+Warning
+M10.DR400-80x120 M10 12 83 The earth conductor is green and marked "PE".
+M10.DR400-90x130 M10 13 83
+M12.DR400-100x145 M12 12 145 Insulation measurement
+M12.DR400-110x155 M12 13 145 After installing the pump, make sure that the power cable
+insulation is intact. Make an insulation test between each of the
+M12.DR400-120x165 M12 15 146 phases (U, V, W) and (U, V, W) and PE. See fig. 11.
+M14.DR400-130x180 M14 13 230
+M14.DR400-140x190 M14 15 230
+M14.DR400-150x200 M14 16 230
+M14.DR400-160x210 M14 16 230
+
+Fig. 7 Power-lock® torque table
+
+TMO6 2854 4714 - TMO6 2853 4714
+
+Fig. 11 Measuring insulation of power cables

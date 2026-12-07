@@ -1,0 +1,123 @@
+(aD) ysi16ug
+
+12.2 Removing the power cable/sensor cable
+
+Removing the cable clamps
+1. Loosen and remove the screws (pos.180a). See section
+22. Exploded views.
+
+2. Remove the cable clamps. See fig. 37.
+
+1 power cable
+1 control cable
+
+2 power cables
+1 control cable
+
+Fig. 37 Cable clamps.
+
+KPL 500-600
+
+3. Loosen and remove the screw (pos. 181a). See fig. 38.
+
+4. Lift the cable entry 10-15 cm and cut both power wires and
+sensor wires close to wire joints with the side cutter (pos. M).
+
+KPL 650-800, KWM 600-700
+
+1. Loosen and remove the screws (pos. 166).
+
+2. Remove the terminal box cover (pos. 164).
+
+3. Disconnect the power cable and sensor cable from the
+terminal board (pos. 176a).
+
+4. Loosen and remove the screws (pos. 181a).
+5. Lift away the cables.
+
+Fig. 39 Cable entry, sensor cable
+
+20
+
+TMO6 2826 4614 - TMO6 2827 4614
+
+TMO6 2291 3914 - TMO6 2668 4514
+
+TMO6 2292 3914 - TMO6 2668 4514
+
+12.3 Removing the cable entries
+KPL 500-800, KWM 600-700
+
+Power cable, see fig. 38
+
+1. Remove the power cable entry from the terminal box cover
+(pos. 164a). See section 12.2 Removing the power
+cable/sensor cable.
+
+2. Place the cable entry (pos. 168) in a vice.
+
+Unscrew the lower cable entry (pos. 168a).
+
+4. Push the cable together with rubber seal (pos. 198) out of
+plug.
+
+5. Remove rubber seals (pos. 198) from the cable.
+
+6. Pull and remove the cable (pos. 181) from the cable entry.
+
+2
+
+Sensor cable, see fig. 39
+
+1. Remove the sensor cable entry from the terminal box cover
+(pos. 164a). See section 12.2 Removing the power
+cable/sensor cable.
+
+2. Place the cable entry (pos. 250a) in a vice.
+
+Unscrew the lower cable entry (pos. 168b).
+
+4. Push the cable together with rubber seals (pos. 250b) out of
+plug.
+
+5. Remove the rubber seals (pos. 250b) from the cable.
+
+6. Pull and remove the sensor cable (pos. 252) from the cable
+entry.
+
+2
+
+12.4 Removing the motor top cover
+
+KPL 500-600
+1. Remove the cables with the cable entry.
+2. Remove the screw (pos. 178).
+
+3. Lift away the motor top cover (pos. 164a) by the lifting bracket
+(pos. 190).
+
+4. Disconnect the moisture switch (pos. 520), the Pt100 bearing
+temperature sensor (pos. 288) and the PVS 3 (pos. 528)
+sensor wire from SM 113, if SM 113 fitted.
+
+5. Loosen and remove the moisture switch, the Pt100 bearing
+temperature sensor and the PVS 3 sensor. See fig. 41.
+
+»
+
+!
+
+SX
+
+INN
+
+<I
+Sj
+
+SS
+
+178
+
+TMO6 2828 4614
+
+Fig. 40 Top cover details, KPL 500-600.

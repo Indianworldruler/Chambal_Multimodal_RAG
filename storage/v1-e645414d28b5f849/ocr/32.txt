@@ -1,0 +1,107 @@
+(aD) ysi16ug
+
+14.2 Removing the power cable/sensor cable
+KPL 900-1800, KWM 800-1600
+
+1. Loosen and remove the screws (pos.180a). See fig. 79.
+2. Remove the cable clamps.
+
+2 power cables
+1 control cable
+
+1 power cable
+1 control cable
+
+Fig. 79 Cable clamps.
+
+1. Loosen and remove the screw (pos. 166). See fig. 82.
+
+2. Remove the terminal box cover (pos. 164).
+
+3. Disconnect the power cable and the sensor cable from the
+terminal board (pos. 176a).
+
+4. Loosen and remove the screws (pos. 181a).
+
+5. Remove the cables.
+
+Fig. 81 Cable entry, sensor cable
+
+32
+
+TMO06 2826 4614 - TMO6 2827 4614
+
+TMO06 2291 3914 - TMO6 2668 4514
+
+TMO6 2292 3914 - TMO6 2668 4514
+
+14.3 Removing the cable entry
+KPL 900-1800, KWM 800-1600
+Power cable
+
+1.
+
+2
+
+6.
+
+Remove the power cable entry from the motor top cover (pos.
+164a).
+
+Place the cable entry (pos. 168) in a vice.
+Unscrew the lower cable entry (pos. 168a).
+
+Push the cable and the rubber seal (pos. 198) out of the cable
+entry (pos. 168).
+
+Remove the rubber seal (pos. 198) and washers from the
+cable. See figs 38 and 39.
+
+Pull and remove the cable (pos. 181) from the cable entry.
+
+Sensor cable
+
+1.
+
+2
+
+Remove the sensor cable entry from the motor top cover (pos.
+164a).
+
+Place the cable entry (pos. 250a) in a vice.
+
+Unscrew the lower cable entry (pos. 168b).
+
+Push the cable and the rubber seal (pos. 250b) out of cable
+entry (pos. 250a).
+
+Remove the rubber seal (pos. 250b) and washers from the
+cable.
+
+Pull and remove the sensor cable (pos. 252) from the cable
+entry.
+
+14.4 Removing the motor top cover
+KPL 900-1800, KWM 800-1600
+
+. Remove the cables from the motor top cover.
+
+Remove the screw (pos. 178). See fig. 82.
+
+Lift away the motor top cover (pos. 164a) by the lifting bracket
+(pos. 190).
+
+Disconnect the motor cable from the terminal board (pos.
+176a).
+
+Disconnect the moisture switch (pos. 520), the Pt100 bearing
+temperature sensor (pos. 288), the PVS 3 (pos. 528) sensor
+wire from SM 113, that is if SM 113 is fitted.
+
+Loosen and remove the moisture switch, the Pt100 bearing
+temperature sensor and the PVS 3 sensor. See fig. 83.
+Loosen and remove the screws (pos. 176b).
+
+Remove the terminal board (pos. 176a).
+
+TMO6 2293 3914

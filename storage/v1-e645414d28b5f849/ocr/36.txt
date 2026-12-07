@@ -1,0 +1,118 @@
+(aD) ysi16ug
+
+14.12 Removing the upper bearing and the bearing
+bracket
+
+KPL900-1800, KWM 800-1600
+
+The upper bearing is a "separable bearing" type,
+
+meaning that the inner and outer rings can be
+
+removed individually.
+
+When you lift the rotor from the stator housing, the inner ring of
+
+the upper bearing will follow the shaft, and the outer ring with
+
+cage and rollers will stay in the upper bearing bracket (pos. 61c).
+
+1. Remove the inner ring of the upper bearing (pos. 154)
+mounted on the shaft (pos. 172), using a puller.
+
+2. Remove the seal sleeve (pos. 154d) from the shaft (pos. 172),
+using a puller.
+
+3. Loosen and remove the screw (pos. 182b) and remove the
+upper bearing cover (pos. 62).
+
+4. Remove the upper bearing bracket (pos. 61c) from the stator
+housing (pos. 55).
+
+5. Knock out the seal ring (pos. 154b) from the upper bearing
+bracket, using a punch.
+
+6. Remove the outer ring of the bearing (pos. 154), using a
+puller.
+
+62 61d 182b  198e 168c 181c 178
+\ \ \ H / /
+
+/
+
+183 1572 157.«61e.—«154c.« 154d 172
+
+TMO6 2298 4514
+
+“1684p “154.55
+
+Fig. 96 Sectional view of the upper bearing bracket
+
+;—168c
+
+[—198e
+
+TMO6 2325 3914
+
+Fig. 97 Cable bushing on the upper bearing bracket
+
+36
+
+15. Assembling KPL 900-1800, KWM 800-1600
+
+Before assembling
+
+* Clean and check all parts.
+
++ Replace defective parts with new parts.
++ Order the necessary service kits.
+
++ Always replace gaskets and O-rings.
+During assembling
+
++ Lubricate and tighten screws, nuts and O-rings according to
+section 7. Tightening torques and lubricants.
+
+15.1 Mounting the bearings and the lower bearing
+bracket
+
+KPL 900-1800, KWM 800-1600
+
+7. Place the lower bearing bracket cover (pos. 60) on the shaft.
+
+8. Heat up the bearings (pos. 153, 153a) to 120 °C one at a time
+and mount them on the shaft, let the shaft and bearing cool
+down between each mounting.
+
+9. Fit the lock washer (pos. 271) on the shaft.
+
+10. Fit the lock nut (pos. 270) on the shaft and tighten the nut.
+
+11. Heat up the bearing bracket (pos. 155) to 150 °C and press
+the shaft with bearings into the bracket.
+
+12. Fit the screws (pos. 182b) in the lower bearing cover (pos. 60)
+and tighten them according to section 7. Tightening torques
+and lubricants.
+
+13.Mount the moisture switch (pos. 521).
+
+14. Mount the WIO sensor bracket (pos. 522d) and WIO sensor
+(pos. 523).
+
+Make sure the WIO sensor is placed correctly in
+relation to the direction of rotation. See fig. 98.
+
+TMO6 3112 4914
+
+Fig. 98 Correct position of WIO sensor
+
+15. Mount the cable gland (pos. 523a) and take the WIO sensor
+cable through the cable gland, making sure that the cable
+length on the sensor side is correct. It must not interfere with
+the shaft seal.
+
+16. Tighten the cable gland (pos. 523a).
+
+17.Prepare the sensor wires with connectors, according to the
+sensor wiring diagrams. See 8. Electrical connection.

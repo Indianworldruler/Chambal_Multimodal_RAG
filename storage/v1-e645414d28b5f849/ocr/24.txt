@@ -1,0 +1,110 @@
+(aD) ysi16ug
+
+12.11 Removing the lower bearings
+
+KPL 500-800, KWM 600-700
+
+Place the rotor with bearing bracket in vertical position on a
+suitable, stable workbench.
+
+1. Loosen the cable gland (pos. 523a) from both sides of the
+lower bearing bracket (pos. 155).
+
+2. Disconnect the WIO sensor from the transient protector and
+
+cut off the cable terminals of the WIO sensor (pos. 523).Then
+
+pull the cable of the WIO sensor out of the bearing bracket.
+
+184 521 288 172 60
+
+\ A
+
+U
+
+182b 523a 55
+
+a
+
+KY | BQ
+‘2 i ©:
+
+A wd 187 154a 154b 523 522d 72
+
+Fig. 57 Lower bearing, KPL 500-800, KWM 600-700
+
+3. Loosen and remove the screw for the WIO sensor bracket
+(pos. 522d) and remove the WIO sensor with bracket.
+
+4. Loosen and remove the lower bearing temperature sensor
+(pos. 288).
+
+5. Loosen and remove the screws (pos. 521b) for the moisture
+switch (pos. 521).
+
+6. Mount three eyebolts, placed at 120 ° angles. Connect three
+wires from the eyebolts to a shackle. Insert a crane hook into
+the shackle.
+
+7. Loosen and remove the screws (pos. 182b) for the bearing
+cover (pos. 60).
+
+8. Heat up the bearing cover carefully until the bracket can be
+removed.
+
+9. Gently lift the bearing bracket away from the bearings.
+
+10. Let the shaft with bearings cool down.
+
+11. Remove the circlip (pos. 187).
+
+12. Loosen the set screw in the shaft sleeve (pos. 154a). See fig.
+
+57.
+13. Press out the bearings (pos. 153) in a press.
+
+14. Knock out the seal ring (pos. 154b) from the bearing bracket
+(pos.155) using a hammer and a punch.
+
+24
+
+TMO6 2301 3914
+
+12.12 Removing the upper bearing and bearing
+
+bracket
+
+KPL 500-800, KWM 600-700
+
+1.
+
+Oana
+
+Lift the rotor from the stator housing. Both inner and outer ring
+of the upper bearing will follow the shaft.
+
+Remove the upper bearing (pos. 154) from the shaft using a
+puller.
+
+Place the stator housing (pos. 55) in vertical position with the
+upper bearing bracket upwards. See fig. 36.
+
+Loosen and remove the screw (pos. 181c) and remove the
+cable entries for the stator housing (pos. 168c).
+
+Pull out the cable gland (pos. 198e, 198f).
+
+Loosen and remove the screw (pos. 183) and lift out the
+bearing bracket (pos. 61c) while carefully guiding all cables
+through the cable bushing.
+
+181c 198e 168c 183
+
+\
+
+178 187 61c 172
+
+TMO6 2297 4614
+
+154 157a 55
+Fig. 58 Upper bearing, KPL 500-800, KWM 600-700

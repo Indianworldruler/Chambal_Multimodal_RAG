@@ -1,0 +1,1 @@
+Figure 10: Sensor cables. The sensor wires are numbered from 1 to 11. The use of 8-core and 11-core sensor cables will depend on the sensors used. See figs. 20-23.

@@ -1,0 +1,93 @@
+(aD) ysi16ug
+
+15.8 Mounting the sensors
+1. Mount the sensors according to fig. 111.
+
+2. Mount the terminal board (pos. 176a), fit the screws (pos.
+176b) and tighten them according to section 7. Tightening
+torques and lubricants.
+
+15.9 Mounting the motor top cover
+
+1. Connect the sensor wires to the terminal board (pos. 176a)
+according to the wiring diagram. See section 8. Electrical
+connection.
+
+2. Connect the stator wires to the terminal board.
+
+3. Lubricate and fit the O-ring (pos. 157) on the upper bearing
+bracket (pos. 61c).
+
+4. Mount the motor top cover (pos. 164a) and the screws (pos.
+
+178) and tighten them according to section 7. Tightening
+torques and lubricants.
+
+TMO06 2324 4414
+
+TMO6 2829 4614
+
+5. Lubricate and fit the O-rings (pos. 157d) on the cable entries
+
+(pos. 168).
+
+6. Connect the power cables and sensor wires to the terminal
+board according to the wiring diagram. See section
+8. Electrical connection.
+
+7. Fit the O-ring (pos. 165) to the motor top cover.
+
+8. Mount the terminal box cover (pos. 164), fit the screws (pos.
+
+166) and tighten them according to section 7. Tightening
+torques and lubricants.
+
+Turbulence optimiser
+1. Fit the turbulence optimiser (pos. 117a).
+
+2. Mount the screws (pos. 117b) and tighten them according to
+
+section 7. Tightening torques and lubricants. See fig. 112.
+Discharge casing protector
+
+1. Fit the discharge casing protector (pos. 117c) and mount the
+
+screws (pos. 117d) and tighten them according to section
+7. Tightening torques and lubricants. See fig. 112.
+
+40
+
+/A1Ta
+
+117
+
+Pale
+
+~ 1176
+
+TMO6 2304 3914
+
+Fig. 112 Turbulence optimiser and discharge casing protector
+
+TMO6 2293 3914
+
+Fig. 113 Top cover details, column 650-1800
+
+15.10 Mounting the cable entry
+
+1. Push the cable through the cable entry.
+2. Mount the washer/rubber seal/washer (pos. 198) on the cable.
+
+The inner diameter of the washer needs to fit with
+
+the outer diameter of the cable in order to avoid
+deformation of the rubber seal (pos. 198).
+
+3. Mount the cable entry in a vice.
+
+Lubricate the rubber seal well with Rocol
+Sapphire Aqua-Sil.
+4. Mount the lower cable entry (pos. 168a) and screw it
+
+completely home, so the tension on the washer/rubber seals
+is optimal.

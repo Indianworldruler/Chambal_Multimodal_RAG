@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 58,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "1. Component Material DIN ASTM\n2. Suction casing Steel G25\n3. Screw Stainless steel XCIN-189-14301\n4. Wear KPLM Stainless steel XCIN-189-14301\n5. Wear KWINM Stainless steel XCIN-189-14301\n6. Wear KWINM Stainless steel XCIN",
+  "candidates": [
+    "1. Component Material DIN ASTM\n2. Suction casing Steel G25\n3. Screw Stainless steel XCIN-189-14301\n4. Wear KPLM Stainless steel XCIN-189-14301\n5. Wear KWINM Stainless steel XCIN-189-14301\n6. Wear KWINM Stainless steel XCIN"
+  ],
+  "geometry": null
+}

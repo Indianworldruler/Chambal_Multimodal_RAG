@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 21,
+  "label": "Fig. 45",
+  "box": [
+    0.5145882229845063,
+    0.31491683271322,
+    0.9163360852153362,
+    0.5053023748329869
+  ],
+  "title": "Fig. 45 Suction casing, KWM, medium head",
+  "quality": "accepted",
+  "caption": "Suction casing, KWM, medium head.",
+  "candidates": [
+    "Suction casing, KWM, medium head."
+  ],
+  "geometry": null
+}

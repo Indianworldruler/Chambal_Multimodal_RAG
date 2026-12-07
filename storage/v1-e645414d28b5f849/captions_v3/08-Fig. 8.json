@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 8,
+  "label": "Fig. 8",
+  "box": [
+    0.5090420250131302,
+    0.10161519900070516,
+    0.8177915941767332,
+    0.34461159604179037
+  ],
+  "title": "Fig. 8 Lead colours, 3-phase power cable.",
+  "quality": "accepted",
+  "caption": "Earth (green), W1 (black), V1 (white), U1 (red).",
+  "candidates": [
+    "Earth (green), W1 (black), V1 (white), U1 (red)."
+  ],
+  "geometry": null
+}

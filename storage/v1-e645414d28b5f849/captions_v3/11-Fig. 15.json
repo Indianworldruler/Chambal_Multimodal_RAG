@@ -1,0 +1,54 @@
+{
+  "schema": "enhanced-v3",
+  "page": 11,
+  "label": "Fig. 15",
+  "box": [
+    0.04628403607536765,
+    0.28156532414452196,
+    0.47778151055344015,
+    0.502949186855144
+  ],
+  "title": "Fig. 15 Terminal board, high voltage",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "Terminal board, high voltage",
+    "TM06 250 4514 5414 250 4514 5414"
+  ],
+  "geometry": {
+    "count": 6,
+    "orientation": "rows",
+    "rows": [
+      3,
+      3
+    ],
+    "description": "6 large circular outlines in 2 staggered rows of 3",
+    "strip_side": "left",
+    "centres": [
+      [
+        0.3585,
+        0.36464
+      ],
+      [
+        0.4078,
+        0.36464
+      ],
+      [
+        0.30925,
+        0.36464
+      ],
+      [
+        0.38315,
+        0.39787
+      ],
+      [
+        0.43246,
+        0.39787
+      ],
+      [
+        0.33388,
+        0.39787
+      ]
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 32,
+  "label": "Fig. 81",
+  "box": [
+    0.06605041888581605,
+    0.5605463313376818,
+    0.4565831288570116,
+    0.7249939979680077
+  ],
+  "title": "Fig. 81 Cable entry, sensor cable",
+  "quality": "accepted",
+  "caption": "The diagram shows a cable entry, sensor cable.",
+  "candidates": [
+    "The diagram shows a cable entry, sensor cable."
+  ],
+  "geometry": null
+}

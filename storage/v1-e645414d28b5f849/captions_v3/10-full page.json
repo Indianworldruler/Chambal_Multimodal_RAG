@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 10,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "WO fault finding table. Multimaster connection. Wire connection. KPL 500-600.",
+  "candidates": [
+    "WO fault finding table. Multimaster connection. Wire connection. KPL 500-600."
+  ],
+  "geometry": null
+}

@@ -1,0 +1,1 @@
+Figure 41. Position of sensors, KPL 650-800, KWM 600-700, KPL 500-600. 1. Remove the cables from the motor top cover. 2. Remove the screw (pos. 178). 3. Lift away the motor top cover (pos. 164a) by the lifting bracket (pos. 190). 4. Disconnect the moisture switch (pos. 520), the PT100 bearing sensor wire from SM 113,

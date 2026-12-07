@@ -1,0 +1,15 @@
+{
+  "schema": "enhanced-v4",
+  "previous": "7f67b03557c042d8a0d25ebe1baf8be9",
+  "captions": 188,
+  "accepted": 102,
+  "rejected": 86,
+  "legacy": 0,
+  "M1_rows": 1008,
+  "M2_rows": 1260,
+  "clip_reused": true,
+  "code_records": 48,
+  "spatial_figures": 4,
+  "spatial_labels": 294,
+  "captions_reused": true
+}

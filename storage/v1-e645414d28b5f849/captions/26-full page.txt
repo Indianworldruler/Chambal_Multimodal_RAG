@@ -1,0 +1,17 @@
+| Figure | Component Label | Position |
+|----------|--------------|----------|
+| P | P | P |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+| S | S | S |
+|

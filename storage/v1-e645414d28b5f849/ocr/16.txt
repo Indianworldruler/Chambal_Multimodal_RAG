@@ -1,0 +1,138 @@
+(aD) ysi16ug
+
+10.3.1 Oil level and oil condition
+
+Check the oil level after one month of operation if the pump is
+new or the shaft seals have been replaced. The oil must be
+changed if it contains water.
+
+If the pump has a WIO sensor, you can ignore the
+above requirement.
+
+Warning
+If there has been leakage through the seal, the oil
+chamber may be under pressure.
+Always unscrew the oil plug slowly in order to
+allow pressure to equalise, and preferably hold a
+rag over the inspection cover when unscrewing
+the screw to prevent spillage.
+Completely pump out the used oil, making sure that the removal
+tube goes all the way to the bottom of the oil chamber. For
+complete drainage, the pump must be tilted 60 °. After refilling,
+tighten the oil plug to torque 80 Nm, 59 ft-lb.
+
+Dispose of used oil in accordance with local
+regulations.
+10.3.2 Cable entry
+Make sure that the cable entry is waterproof and that the cables
+are not sharply bent or pinched.
+10.3.3 Propeller/impeller clearance
+Check the propeller/impeller clearance.
+
+10.3.4 Pump parts
+
+Check the suction and discharge casing for possible wear.
+Replace defective parts.
+
+10.3.5 Bearings
+
+Check the shaft for noisy or heavy operation by turning the shaft
+by hand. Replace defective ball bearings.
+
+A general overhaul of the pump is usually required in case of
+defective ball bearings or poor motor function. This work must be
+carried out by an authorised service workshop.
+
+We recommend inspection of the bearings after
+
+one week of operation when the pump is new or
+the shaft seals have been replaced.
+
+Regular inspection and preventive maintenance
+
+ensure a more reliable operation.
+
+10.4 Propeller/impeller clearance
+
+When the clearance exceeds the values mentioned in the table
+below, we recommend a change of wear ring.
+
+Clearance
+
+Column pipe diameter KPL KWM
+[mm] [mm]
+
+DN 500 0.40 -
+DN 600 0.40 1.00
+
+DN 650 0.40 :
+DN 700 0.50 1.00
+DN 800 0.50 1.00
+DN 900 0.50 1.00
+DN 1000 0.75 1.50
+DN 1200 1.00 1.50
+DN 1400 1.00 1.50
+
+DN 1500 1.00 :
+DN 1600 1.25 1.50
+
+DN 1800 1.50 :
+
+16
+
+10.5 Oil check and oil change
+
+The oil chamber is filled with oil acting as lubricant and coolant for
+the mechanical shaft seal.
+
+Check the oil regularly to avoid damage to and
+breakdown of the pump.
+Low oil level may indicate that the upper mechanical shaft seal is
+
+defective. Contact an authorised service workshop for further
+overhaul of the pump and repair, if required.
+
+Warning
+
+Lack of oil may cause overheating and damage of
+the mechanical shaft seals. The WIO sensor in
+the oil chamber will trip the alarm if the oil quality
+is poor or there is not enough oil in the oil
+chamber.
+
+Use oil with viscosity grade SAE 10 W 30 or SAE
+[Note | 39 w ao.
+
+Oil quantity [litres]
+
+Column pipe diameter
+
+KPL KWM
+DN 500 1.7 :
+DN 600 2.2 8
+DN 650 4.5 :
+DN 700 6.0 9
+DN 800 6.0 15
+DN 900 12.0 17
+DN 1000 13.0 20
+DN 1200 24.0 24
+DN 1400 34.0 30
+DN 1500 36.0 :
+DN 1600 37.0 -
+DN 1800 - :
+
+Oil to be used: Castrol Hyspin AWS 32 or Shell Ondina X420
+
+10.5.1 KPL 500-600
+
+Proceed as follows:
+
+1. Place the pump in vertical position and remove plug A.
+2. Fit the drain pipe with valve. See fig. 27
+
+3. Then turn the pump in horizontal position so that drain pipe is
+pointing downwards.
+
+TMO6 2595 4414
+
+Fig. 26 Sectional view of pump showing oil plugs

@@ -1,0 +1,61 @@
+14. Dismantling KPL 900-1800, KWM 800-1600
+                                                                                                                                                                                             (GB)       1               2               3                   4               5
+                                                                                                                                                                                                                                                                                                                                           English
+
+
+
+
+
+       6                   7                       8                        9
+
+
+
+
+
+                                                                       12
+
+
+
+
+           10                               11
+
+
+
+
+                                                                                                                                                                                                                                                                                                         4414
+                                                                                                                                                                                                                                                                                                         2623
+                                                                                                                                                                                                                                                                                                         TM06
+
+  Fig. 78 Assembly order column 900 to 1800
+
+
+                  If service includes oil change or removing the
+   Caution   shaft seal, you must remove the oil at the
+          beginning of the service job.
+Position numbers of parts refer to section 20. Drawings, 21. List
+of materials and 22. Exploded views. Position letters of tools refer
+to section 6. Service tools.
+
+         Make sure the capacity of the lifting equipment is
+   Caution   sufficient for lifting the pump. See pump weight
+         on the nameplate of the pump.
+
+14.1 Removing the cables and the motor top cover
+If it is necessary to dismantle the cable entry, skip this part and go
+to section 14.2 Removing the power cable/sensor cable.
+
+KPL 900-1800, KWM 800-1600
+1. Loosen and remove the screw (pos. 166).
+2. Remove the terminal box cover (pos. 164).
+3. Disconnect the power cable and sensor cables from the
+   terminals (pos. 176a).
+4. Remove the screw (pos. 178).
+5. Disconnect the earth conductors.
+6.  Lift away the motor top cover (pos. 164a) by the lifting bracket
+   (pos. 190).
+
+
+
+
+
+                                                                                                   31

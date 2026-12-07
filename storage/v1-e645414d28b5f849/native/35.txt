@@ -1,0 +1,52 @@
+KPL 900-1800, KWM 800-1600                                14.11 Removing the lower bearings
+1. Mount two shackles with lifting straps in the anti-rotation        KPL 900-1800, KWM 800-1600    brackets/lifting brackets and connect them to a crane hook.                                                                                                          (GB)                                                                              1. Place the rotor with bearing cover in vertical position on a
+2. Loosen and remove the screws (pos. 184a).                             suitable, stable workbench.
+3.  Lift away the discharge casing (pos. 117).                             2. Loosen the cable gland (pos. 523a) from both sides of the
+                                                                      lower bearing bracket (pos. 155). See fig. 95.                                                                                                                                                                                                                                                                                                                                           English
+                                                                              3. Disconnect the WIO sensor from the transient protector, cut
+                                                                                            off the spade connectors of the water-in-oil sensor (pos. 523)
+                                                             and pull out the cable through the cable glands.
+                                                                              4. Loosen and remove the screw for the WIO sensor bracket
+                                                                           (pos. 522d) and remove the WIO sensor with bracket.
+                                                                              5. Loosen and remove the screws (pos. 521b) for the moisture
+                                                                        switch (pos. 521).
+                                                                              6. Mount three eyebolts on the lower bearing bracket (pos. 155),
+                                                                    placed at 120 ° angles.
+                                                                                                                                            3914       7.  Fit straps into the eyebolts and place a crane hook in all three
+                                                                                                                                            2307          straps
+                                                                                                                                            TM06       8. Loosencover (pos.and 60).remove the screws (pos. 182b) for the bearing
+  Fig. 93 Discharge casing, KWM                                        9.  Gently lift the lower bearing bracket (pos. 155) free of the
+                                                                      bearings and the shaft.
+                                                                     10. Unlock the lock washer (pos. 271), loosen and remove the
+                                                                      bearing lock nut (pos. 270).
+                                                                         11. Remove the bearings (pos. 153, 153a) using a press, and by
+                                                                       pressing on the inner ring of the bearings.
+                                                                     12. Remove the bearing bracket cover (pos. 60) of the lower
+                                                                      bearing bracket from the shaft.
+
+
+                                                                                                                                            3914
+                                                                                                                                            2306
+                                                                                                                                            TM06
+
+  Fig. 94 Discharge casing, KPL
+
+14.10 Removing the rotor with bearings
+
+KPL 900-1800, KWM 800-1600
+1. Mount an eyebolt in the drive end of the shaft and place a
+   crane hook in the eyebolt.
+2. Loosen and remove the screw (pos. 184).
+3.  Gently lift the rotor up 10-15 cm, so as to get access to the                                                                                                                                                                3914
+   cables and the moisture switch (pos. 521).                                                                                                                                                                                                    2302
+4. Disconnect the following sensor wires:
+•  moisture switch                                                                                                                                                                                                                                                                TM06
+•  bearing temperature sensor                                                                          Fig. 95 Lower bearing bracket, column 900-1800
+•  WIO sensor with transient protector, if fitted.
+5.   Lift away the rotor with bearing bracket.
+
+
+
+
+
+                                                                                                   35

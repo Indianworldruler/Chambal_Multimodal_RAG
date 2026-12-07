@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 37,
+  "label": "Fig. 99",
+  "box": [
+    0.0703865564170004,
+    0.27085510398882867,
+    0.47526050215007876,
+    0.49575283748237087
+  ],
+  "title": "Fig. 99 Upper bearing, KPL 900-1800, KWM 800-1600",
+  "quality": "accepted",
+  "caption": "183 157a 157 61c 154c 154d 172 154b 154 55 TM00-2388",
+  "candidates": [
+    "183 157a 157 61c 154c 154d 172 154b 154 55 TM00-2388"
+  ],
+  "geometry": null
+}

@@ -1,0 +1,60 @@
+       14.12 Removing the upper bearing and the bearing        15. Assembling KPL 900-1800, KWM 800-1600
+            bracket                                                                    Before assembling
+       KPL900-1800, KWM 800-1600                                                      •  Clean and check all parts.English                The upper bearing is a "separable bearing" type,         •  Replace defective parts with new parts.
+(GB)         Note    meaningremoved thatindividually.the inner and outer rings can be             ••  OrderAlwaysthereplacenecessarygasketsserviceand O-rings.kits.
+      When you lift the rotor from the stator housing, the inner ring of       During assembling
+        the upper bearing will follow the shaft, and the outer ring with                                                                                                          •  Lubricate and tighten screws, nuts and O-rings according to
+       cage and rollers will stay in the upper bearing bracket (pos. 61c).                                                                                  section 7. Tightening torques and lubricants.
+         1. Remove the inner ring of the upper bearing (pos. 154)
+          mounted on the shaft (pos. 172), using a puller.                 15.1 Mounting the bearings and the lower bearing
+         2. Remove the seal sleeve (pos. 154d) from the shaft (pos. 172),         bracket
+           using a puller.                                                      KPL 900-1800, KWM 800-1600
+         3. Loosen and remove the screw (pos. 182b) and remove the                                                                                       7. Place the lower bearing bracket cover (pos. 60) on the shaft.
+           upper bearing cover (pos. 62).
+                                                                                       8. Heat up the bearings (pos. 153, 153a) to 120 °C one at a time
+         4. Remove the upper bearing bracket (pos. 61c) from the stator                                                                    and mount them on the shaft, let the shaft and bearing cool
+           housing (pos. 55).                                                               down between each mounting.
+         5. Knock out the seal ring (pos. 154b) from the upper bearing                                                                                       9.  Fit the lock washer (pos. 271) on the shaft.
+            bracket, using a punch.
+                                                                              10. Fit the lock nut (pos. 270) on the shaft and tighten the nut.
+         6. Remove the outer ring of the bearing (pos. 154), using a
+                                                                                  11. Heat up the bearing bracket (pos. 155) to 150 °C and press
+              puller.
+                                                                                 the shaft with bearings into the bracket.
+                                                                              12. Fit the screws (pos. 182b) in the lower bearing cover (pos. 60)
+                                                                    and tighten them according to section 7. Tightening torques
+                                                                    and lubricants.
+                                                                              13. Mount the moisture switch (pos. 521).
+                                                                              14. Mount the WIO sensor bracket (pos. 522d) and WIO sensor
+                                                                                   (pos. 523).
+
+                                                                   Make sure the WIO sensor is placed correctly in
+                                                                                     Note                                                                                           relation to the direction of rotation. See fig. 98.
+
+
+                                                                                                                                                               4514
+                                                                                                                                                               2298
+                                                                                                                                                               TM06
+
+           Fig. 96 Sectional view of the upper bearing bracket
+
+                                                                                                                                                                                                                                                                                                                            4914
+                                                                                                                                                                                                                                                                                                                            3112
+                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                                   Fig. 98 Correct position of WIO sensor
+
+                                                                              15. Mount the cable gland (pos. 523a) and take the WIO sensor
+                                                                              cable through the cable gland, making sure that the cable
+                                                                                  length on the sensor side is correct. It must not interfere with
+                                                                                                                                                               3914         the shaft seal.                                                                              16. Tighten the cable gland (pos. 523a).
+                                                                                                                                                               2325      17. Prepare the sensor wires with connectors, according to the
+                                                                                                                                                               TM06         sensor wiring diagrams. See 8. Electrical connection.
+
+           Fig. 97 Cable bushing on the upper bearing bracket
+
+
+
+
+
+      36

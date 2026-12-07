@@ -1,0 +1,80 @@
+        10.3.1 Oil level and oil condition                              10.5 Oil check and oil change
+       Check the oil level after one month of operation if the pump is        The oil chamber is filled with oil acting as lubricant and coolant for
+      new or the shaft seals have been replaced. The oil must be            the mechanical shaft seal.
+       changed if it contains water.English                                                                   Check the oil regularly to avoid damage to and
+                                                                                     Note                              If the pump has a WIO sensor, you can ignore the               breakdown of the pump.
+            Note                above requirement.(GB)                                                         Low oil level may indicate that the upper mechanical shaft seal is
+                                                                                   defective. Contact an authorised service workshop for further
+                Warning                                               overhaul of the pump and repair, if required.
+                              If there has been leakage through the seal, the oil
+                chamber may be under pressure.                            Warning
+                Always unscrew the oil plug slowly in order to                 Lack of oil may cause overheating and damage of
+                   allow pressure to equalise, and preferably hold a                 the mechanical shaft seals. The WIO sensor in
+                  rag over the inspection cover when unscrewing                  the oil chamber will trip the alarm if the oil quality
+                   the screw to prevent spillage.                                           is poor or there is not enough oil in the oil
+                                                                           chamber.
+        Completely pump out the used oil, making sure that the removal
+        tube goes all the way to the bottom of the oil chamber. For                                                                    Use oil with viscosity grade SAE 10 W 30 or SAE
+        complete drainage, the pump must be tilted 60 °. After refilling,             Note                                                                           10 W 40.
+         tighten the oil plug to torque 80 Nm, 59 ft-lb.
+
+                                                                                                                      Oil quantity [litres]                 Dispose of used oil in accordance with local
+            Note    regulations.                                    Column pipe diameter                                                                               KPL       KWM
+        10.3.2 Cable entry
+                                                         DN 500                  1.7                      -
+      Make sure that the cable entry is waterproof and that the cables
+                                                         DN 600                  2.2             8
+        are not sharply bent or pinched.
+                                                         DN 650                  4.5                      -
+        10.3.3 Propeller/impeller clearance
+                                                         DN 700                  6.0             9
+       Check the propeller/impeller clearance.
+                                                         DN 800                  6.0            15
+        10.3.4 Pump parts
+                                                         DN 900                12.0            17
+       Check the suction and discharge casing for possible wear.
+                                                         DN 1000                13.0            20
+       Replace defective parts.
+                                                         DN 1200                24.0            24
+        10.3.5 Bearings
+                                                         DN 1400                34.0            30
+       Check the shaft for noisy or heavy operation by turning the shaft
+                                                         DN 1500                36.0                      -       by hand. Replace defective ball bearings.
+      A general overhaul of the pump is usually required in case of             DN 1600                37.0                      -
+         defective ball bearings or poor motor function. This work must be           DN 1800                          -                        -
+         carried out by an authorised service workshop.
+                                                                                        Oil to be used: Castrol Hyspin AWS 32 or Shell Ondina X420
+             We recommend inspection of the bearings after                                                                             10.5.1 KPL 500-600
+                one week of operation when the pump is new or
+                                                                   Proceed as follows:
+            Note    the shaft seals have been replaced.
+                                                                                       1. Place the pump in vertical position and remove plug A.                  Regular inspection and preventive maintenance
+                 ensure a more reliable operation.                          2.  Fit the drain pipe with valve. See fig. 27
+                                                                                       3. Then turn the pump in horizontal position so that drain pipe is
+       10.4 Propeller/impeller clearance                                    pointing downwards.
+      When the clearance exceeds the values mentioned in the table
+        below, we recommend a change of wear ring.
+                                                                                         B
+                                             Clearance
+          Column pipe diameter        KPL       KWM
+                                     [mm]          [mm]
+             DN 500                 0.40                     -
+             DN 600                 0.40            1.00
+             DN 650                 0.40                     -
+             DN 700                 0.50            1.00
+             DN 800                 0.50            1.00
+             DN 900                 0.50            1.00
+            DN 1000                0.75            1.50
+            DN 1200                1.00            1.50
+            DN 1400                1.00            1.50
+            DN 1500                1.00                     -                                                                                                                                                                            4414
+            DN 1600                1.25            1.50                                                A             2595
+            DN 1800                1.50                     -                                                                                                                                                                            TM06
+
+                                                                                   Fig. 26 Sectional view of pump showing oil plugs
+
+
+
+
+
+      16

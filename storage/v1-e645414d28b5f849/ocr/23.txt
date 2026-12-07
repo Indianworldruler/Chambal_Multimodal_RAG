@@ -1,0 +1,92 @@
+KPL 600-800, KWM 600-700
+
+1. Gently remove the seal ring (pos. 104).
+
+2. Loosen the screw (pos. 105f) and engage the shaft seal locks
+(pos. 105e), then tighten the screw (pos. 105f) again. See fig.
+51).
+
+3. Loosen the set screws (pos. 104b).
+4. Loosen and remove the screws (pos. 105d).
+5. Mount the screws (pos. 105d) in the dismantling threads
+
+placed next to their normal position. See fig. 51. Tighten the
+screws equally until the cartridge comes loose.
+
+6. Remove the shaft seal (pos. 105).
+
+105e
+
+104
+104b
+
+TMO6 2309 3914
+
+Fig. 53 Shaft seal, KPL, KWM 600-1800
+
+12.9 Removing the discharge casing
+
+If the turbulence optimiser and/or the discharge casing protector
+are worn down or defective, Grundfos recommend a change of
+these. See fig. 54 for a more detailed view.
+
+Removing the turbulence optimiser
+
+1. Loosen and remove the screw (pos. 117b).
+
+2. Lift away the turbulence optimiser (pos. 117a). See fig. 54.
+Removing the discharge casing protector
+
+1. Loosen and remove the screw (pos. 117d).
+
+2. Remove the discharge casing protector (pos.117c). See fig.
+54.
+
+TMO6 2303 4614
+
+Fig. 54 Turbulence optimiser and discharge casing protector
+
+KPL 500-800, KWM 600-700
+
+1. Mount 3 or 4 eyebolts in the threads where the suction casing
+screws (pos. 26) were mounted.
+
+2. Mount a wire in each of the three eyebolts and in the hook of a
+crane.
+
+3. Loosen and remove the screws (pos. 184a).
+
+4. Lift away the pump discharge casing.
+
+mea]
+
+TMO6 2307 3914
+
+TMO6 2306 3914
+
+Fig. 56 Discharge casing, KPL
+
+12.10 Removing the rotor with bearings
+
+KPL 500-800, KWM 600-700
+1. Mount an eyebolt in the drive end of the shaft and fit the hook
+of a crane in it.
+
+2. Loosen and remove the screw (pos. 184).
+
+3. Gently lift up the rotor making it possible to gain access to the
+cables and the moisture switch (pos. 521).
+
+4. Disconnect the following wires:
+
++ moisture switch
+
++ bearing temperature sensor
+
++ WIO sensor with transient protector, if fitted.
+
+5. Lift away the rotor.
+
+23
+
+English (GB)

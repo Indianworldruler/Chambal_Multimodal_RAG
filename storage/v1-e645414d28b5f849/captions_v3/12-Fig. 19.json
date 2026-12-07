@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 12,
+  "label": "Fig. 19",
+  "box": [
+    0.523462683413209,
+    0.4748693543205352,
+    0.8530317034040179,
+    0.8476993805439059
+  ],
+  "title": "Fig. 19 Star-delta starting (Y/D), one power cable",
+  "quality": "accepted",
+  "caption": "Control cable L1 L2 L3 PE",
+  "candidates": [
+    "Control cable L1 L2 L3 PE"
+  ],
+  "geometry": null
+}

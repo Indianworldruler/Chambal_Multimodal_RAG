@@ -1,0 +1,52 @@
+12. Dismantling KPL 500-800, KWM 600-700
+
+Fig. 36 Assembly order, column pipe diameter 500 to 800
+
+If service includes oil change or removal of the
+
+shaft seal, the oil must be removed at the
+
+beginning of the service job.
+
+Position numbers of parts refer to section 20. Drawings, 21. List
+of materials and 22. Exploded views. Position letters of tools refer
+to section 6. Service tools.
+
+12.1 Removing the cables and the motor top cover
+
+If it is necessary to remove the cable entry, skip this part and go
+to section 12.2 Removing the power cable/sensor cable.
+
+KPL 500-600
+
+1. Loosen and remove the screw (pos. 178). See fig. 40.
+
+2. Lift the motor top cover (pos. 164a) 15 cm and cut both power
+wires and sensor wires close to the wire joints with the side
+cutter (pos. M).
+
+3. Disconnect the earth cable from the motor top cover.
+
+Remember to mark the wires before cutting.
+
+4. Lift away the motor top cover.
+
+KPL 650-800, KWM 600-700
+
+1. Loosen and remove the screws (pos. 166). See fig. 42.
+2. Remove the terminal box cover (pos. 164).
+
+3. Disconnect the power cables and sensor cables from the
+terminal board (pos. 176a).
+
+4. Remove the screw (pos. 178).
+5. Disconnect the earth conductors.
+
+6. Lift away the motor top cover (pos. 164a) by the lifting bracket
+(pos. 190).
+
+TMO6 2128 3714
+
+19
+
+English (GB)

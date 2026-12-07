@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 17,
+  "label": "Fig. 29",
+  "box": [
+    0.5037983357405462,
+    0.48270784137934236,
+    0.9289412298122374,
+    0.6955660641051811
+  ],
+  "title": "Fig. 29 Pipe connection, column 700-800",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "TM09 2584 4414",
+    "TM09 2584 4414."
+  ],
+  "geometry": null
+}

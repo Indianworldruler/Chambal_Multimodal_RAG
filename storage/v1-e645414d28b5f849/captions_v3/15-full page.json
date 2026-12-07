@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 15,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "10. Service Information:\n- Warning: Before starting work on the pump, make sure that all rotating parts have stopped moving.\n- 10.1. Service:\n- Service:\n- 10.2. Inspection:\n- 10.3. Inspection:\n- 10.4. Inspection:\n- 10.5. Inspection:\n- 10.6. Inspection:\n- 10.7.",
+  "candidates": [
+    "10. Service Information:\n- Warning: Before starting work on the pump, make sure that all rotating parts have stopped moving.\n- 10.1. Service:\n- Service:\n- 10.2. Inspection:\n- 10.3. Inspection:\n- 10.4. Inspection:\n- 10.5. Inspection:\n- 10.6. Inspection:\n- 10.7."
+  ],
+  "geometry": null
+}

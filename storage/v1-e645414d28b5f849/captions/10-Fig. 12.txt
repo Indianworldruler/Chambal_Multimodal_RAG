@@ -1,0 +1,1 @@
+Figure 12. Wire KPL 500-600 pumps. This type of connection is only possible in KPL 500-600 pumps. The correct KPL 500-600 pumps can be connected to the power grid in three different ways: through a low-voltage terminal board, through a high-voltage terminal board, or through a direct wire connection.

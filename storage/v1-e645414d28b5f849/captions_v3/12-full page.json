@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 12,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "Control cable L1 L2 L3 PE. Direct-online-starting (DOL) three power cables.",
+  "candidates": [
+    "Control cable L1 L2 L3 PE. Direct-online-starting (DOL) three power cables."
+  ],
+  "geometry": null
+}

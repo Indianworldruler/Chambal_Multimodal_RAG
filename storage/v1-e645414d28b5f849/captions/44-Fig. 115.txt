@@ -1,0 +1,10 @@
+Pump manual illustration for retrieval. Table headings and arrows:
+| Pump | Standard Wiring |
+|------|-------------------|
+| I/O 113 | SM113 |
+| I/O 113 | SM113 |
+| I/O 113 | SM113 |
+| I/O 113 | SM113 |
+| I/O 113 | SM113 |
+| I/O 113 | SM113 |
+| I/O 113 | SM113 |

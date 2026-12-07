@@ -1,0 +1,62 @@
+                                                                                                                                                                                             (GB)
+      198e                                                                                                                                                                                                                                                                                                                    English
+
+                                                        529                                                                                                                                                                                                                                                                                                         4414
+
+       198f                                                        288                                                                                                                                                                             2502
+                                                        520
+                                                        528                                                                                                                                                                             TM06                                                                                                                                            4414
+                                                                                                                                            2324         Fig. 86 Suction casing, KWM, high head
+                                                                                                                                            TM06     14.6 Removing the wear ring
+                                                 KPL 900-1800, KWM 800-1600
+                                                                              1. Place the suction casing on two wooden beams with the wear
+                                                                                ring facing downwards. Make sure the beams are placed in
+                                                                such way that there is access to all set screws (pos. 46a).
+                                                                              2. Loosen and remove the set screws (pos. 46a).
+                                                                              3.  Lift the suction casing, and the wear ring will separate from
+                                                                        the suction casing. If not, lift the suction casing slightly over
+                                                                        the beams and loosen the wear ring using a hammer.
+
+                                                           14.7 Removing the propeller/impeller
+
+                                                 KPL 900-1800, KWM 800-1600
+                                                                                                                                            4614                                                                              1. Loosen and remove the screw (pos. 67a).
+                                                                                                                                            2829       2. Remove the cap (pos. 66).
+                                                                                                                                            TM06       3. KPL propeller only: Loosen and remove the support screw                                                                           (pos. 67) and Power-lock® cover (pos. 66a). See fig. 87.
+  Fig. 83 Position of sensors, column 650-1800.                        4. Loosen and remove Power-lock® (pos. 118). See section
+                                                                            11. Power-lock®.
+14.5 Removing the suction casing
+                                                                              5.  Lift away the propeller/impeller using lifting straps.
+KPL 900-1800, KWM 800-1600
+1. Mount shackles in the suction casing (pos. 12a), and mount
+   crane hooks with lifting straps in the shackles.
+2. Loosen and remove the screws (pos. 26).
+3.  Lift away the suction casing with the crane.
+
+
+
+
+
+                                                                                                                   49
+                                                                                                                                                                                                                                                                                                         3914
+                                                                                                                                            3914                                                                                                                                                                                                                                                                                                         2313
+                                                                                                                                            2315                                                                                                                                                                                                                                                                                                         TM06
+                                                                                                                                            TM06                                                                          Fig. 87 Propeller, KPL 700-1800
+  Fig. 84 Suction casing, KPL
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                         3914
+                                                                                                                                            3914                                                                                                                                                         2312
+                                                                                                                                            2316                                                                                                                                                         TM06
+                                                                                                                                            TM06         Fig. 88 Impeller, KWM, medium head
+
+  Fig. 85 Suction casing, KWM, medium head
+
+
+
+
+
+                                                                                                   33

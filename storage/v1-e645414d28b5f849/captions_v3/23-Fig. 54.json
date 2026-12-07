@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 23,
+  "label": "Fig. 54",
+  "box": [
+    0.08037018335166098,
+    0.5504988355478029,
+    0.478846548384979,
+    0.8384377667569775
+  ],
+  "title": "Fig. 54 Turbulence optimiser and discharge casing protector",
+  "quality": "accepted",
+  "caption": "Turbulence optimiser and discharge casing protector.",
+  "candidates": [
+    "117c",
+    "Turbulence optimiser and discharge casing protector."
+  ],
+  "geometry": null
+}

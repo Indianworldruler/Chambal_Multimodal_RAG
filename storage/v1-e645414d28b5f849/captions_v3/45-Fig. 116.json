@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 45,
+  "label": "Fig. 116",
+  "box": [
+    0.0803697473862592,
+    0.26244653262321854,
+    0.9040252429096639,
+    0.7745884693716597
+  ],
+  "title": "Fig. 116 FPV wiring of IO 113 and SM 113 - outside pump",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "UNKNOWN",
+    "Fig. 116."
+  ],
+  "geometry": null
+}

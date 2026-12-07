@@ -1,0 +1,10 @@
+**Cable Clamps**
+- **1. Loose and remove the screw (pos. 166). See fig. 82.**
+- **2. Remove the terminal box cover (pos. 164).**
+- **3. Disconnect the power cable and the sensor cable from the terminal board (pos. 176a).**
+- **4. Loosen and remove the screws (pos. 181a).**
+- **5. Remove the cables.**
+
+**Cable Entry, Power Cable**
+- **Fig. 80**
+-

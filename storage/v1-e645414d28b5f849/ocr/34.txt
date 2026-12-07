@@ -1,0 +1,107 @@
+(aD) ysi16ug
+
+TMO6 2314 3914
+
+Fig. 89 Impeller, KWM, high head
+
+14.8 Removing the shaft seal
+KPL 900-1800
+
+1.
+
+Turn the pump upside down so that the upper bearing bracket
+is facing down, and place it on two wooden beams.
+
+Gently pull and remove the seal ring (pos. 104). See fig. 91.
+Loosen the screw (pos. 105f) and engage the shaft seal locks
+(pos. 105e). Then tighten the screw (pos. 105f) again. See fig.
+90.
+
+lo—
+\
+lo
+
+TMO6 2501 4414
+
+Disengaged
+
+Fig. 90 Shaft seal locks
+
+a
+
+Loosen the set screws (pos. 104b).
+Loosen and remove the screws (pos. 105d).
+
+Mount the screws (pos. 105d) in the dismantling threads
+placed next to the normal position of the screws (pos. 105d).
+See fig. 90. Tighten the screws equally until shaft seal is
+loose.
+
+Remove the shaft seal (pos. 105).
+
+105b
+
+TMO6 2309 3914
+
+Fig. 91 Shaft seal, column 600-1800
+
+34
+
+KWM 800-1600
+
+1.
+
+N
+
+9.
+
+Turn the pump upside down so that the upper bearing bracket
+is facing down, and place it on two wooden beams.
+
+Loosen the screw (pos. 26a) and remove the water chamber
+(pos. 77).
+
+Pull off intermediate ring (pos. 110).
+Gently pull and remove the seal ring (pos. 104).
+
+. Loosen the screw (pos. 105f) and engage the shaft seal locks
+
+(pos. 105e). Then tighten the screw (pos. 105f) again. See fig.
+90.
+
+. Loosen the set screws (pos. 104b). See fig. 91.
+. Loosen and remove the screws (pos. 105d).
+. Mount the screws (pos. 105d) in the dismantling threads
+
+placed next to the normal position of the screws (pos. 105d)
+and tighten the screws equally until the shaft seal is loose.
+
+Remove the shaft seal (pos. 105) by pulling it off the shaft.
+
+14.9 Removing the discharge casing
+
+If the turbulence optimiser or/and the discharge casing protectors
+are worn down or defect, we recommend to replace them. See
+fig. 92 for a more detailed view.
+
+Turbulence optimiser
+
+1.
+2.
+
+Loosen and remove the screw (pos. 117b).
+Lift away the turbulence optimiser (pos. 117a). See fig. 92.
+
+Discharge casing protector
+
+1.
+2.
+
+Loosen and remove the screw (pos. 117d).
+
+Remove the discharge casing protector (pos.117c). See fig.
+92.
+
+TMO6 2304 4614
+
+Fig. 92 Turbulence optimiser and discharge casing protector

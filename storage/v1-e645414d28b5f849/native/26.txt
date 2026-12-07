@@ -1,0 +1,58 @@
+       13.4 Mounting the shaft seal
+
+      KPL 500
+         1. Make sure the shaft seal locks (pos. 105e) are engaged. SeeEnglish            fig. 63.
+         2.  Lubricate and fit the O-rings (pos. 105b and 105c).
+         3. Push the shaft seal (pos. 105) on to the shaft.(GB)
+               Make sure the shaft seal is engaged with the seal                                                                                                                                                           4414            Note                   bracket. See fig. 61.
+                                                                                                                                                                                                                                                                                                                            2501
+                                                                       Engaged                 Disengaged                        TM06
+
+                                                                                   Fig. 63 Shaft seal locks
+
+                                                      KPL 600-800, KWM 600-700
+                                                                                       1. Make sure the shaft seal locks (pos. 105e) are engaged. See
+                                                                                                              fig. 63.
+                                                                                       2.  Lubricate and fit the O-rings (pos. 105b, 105c and 106a).
+                                                                                       3. Push the shaft seal (pos. 105) into place on the shaft.
+                                                                                       4. Mount the screws (pos. 105d) and tighten them according to
+                                                                                  section 7. Tightening torques and lubricants.
+                                                                                       5. Disengage the shaft seal locks (pos. 105e) and retighten the
+                                                                       screw (pos. 105f). See fig. 63.
+                                                                                       6.  Tighten the set screws (pos. 104b) according to section
+                                                                                          7. Tightening torques and lubricants so that the shaft seal
+                                                                                                  liner is engaged with the shaft.
+                                                                                       7.  Lubricate and fit the O-rings (pos. 104a and 49a) in the seal
+                                                                                         ring (pos. 104).
+                                                                                       8.  Fit the seal ring (pos. 104).
+                                                                                                                                                               4414
+                                                                                                                                                               2622
+                                                                                                                                                               TM06
+
+           Fig. 61 KPL 500 seal bracket
+
+         4.  Fit the circlip (pos. 77a) with the circlip pliers (C).
+         5. Disengage the shaft seal locks (pos. 105e) and retighten the
+          screw (pos. 105f). See fig. 63.
+         6.  Tighten the set screws (pos. 104b) according to section                                                                                                                                                                        3914
+             7. Tightening torques and lubricants so that the shaft seal
+              liner is engaged with the shaft.                                                                                                                                                                                                                              2309
+         7.  Lubricate and fit the O-rings (pos. 104a and 49a) in the seal                                                                                                                                                              TM06
+             ring (pos. 104).
+         8.  Fit the seal ring (pos. 104).                                           Fig. 64 Shaft seal, column 600-1800
+
+
+
+
+
+                                                                                                                                                               3914
+                                                                                                                                                               2308
+                                                                                                                                                               TM06
+
+           Fig. 62 Shaft seal, KPL 500
+
+
+
+
+
+      26

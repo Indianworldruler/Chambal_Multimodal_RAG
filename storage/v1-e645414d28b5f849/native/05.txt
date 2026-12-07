@@ -1,0 +1,80 @@
+5. Type key
+All KPL and KWM pumps are identified by the type designation stated in the order confirmation and in other documentation supplied withthe pump.                                                                                                                                                                                (GB)
+
+   Code   Example                 KPL        .1800       .600      .16     .T     .50     .17      .L     .40     .Z
+        Pump type                                                                                                                                                                                                                                                                                  English
+   KPL    Submersible axial-flow pump
+  KWM   Submersible mixed-flow pump
+
+         Column pipe diameter
+    500   DN 500
+    600   DN 600
+    700   DN 700
+    800   DN 800
+    900   DN 900
+   1000   DN 1000
+   1200   DN 1200
+   1400   DN 1400
+   1500   DN 1500
+   1600   DN 1600
+   1800   DN 1800
+
+          Motor power [kW]
+
+         Number of poles
+     4      4-pole
+     6      6-pole
+     8      8-pole
+    10     10-pole
+    12     12-pole
+    14     14-pole
+    16     16-pole
+    18     18-pole
+
+         Number of phases
+    T     Three-phase motor
+
+          Frequency
+    50    50 Hz
+    60    60 Hz
+
+           Hydraulic properties
+         KPL (propeller pitch angle):
+     9     9 degrees
+     11     11 degrees
+    13    13 degrees
+    15    15 degrees
+    17    17 degrees
+    19    19 degrees
+    21    21 degrees
+
+       KWM (actual impeller diameter): [mm]
+
+        Pump range/pressure
+    H   KWM - High head
+   M   KWM - Medium head
+     L    KPL - Low head
+    E    KPL - Extra low head
+
+           Voltage [V]
+    23    230
+    38    380
+    40    400
+    41    415
+    46    460
+    57    575
+    66    660
+    69    690
+    3H    3300
+    4H    4160
+    6H    6000
+    7H    6600
+
+           Product variant
+    Z      Custom-built variant
+
+
+
+
+
+                                                                                                    5

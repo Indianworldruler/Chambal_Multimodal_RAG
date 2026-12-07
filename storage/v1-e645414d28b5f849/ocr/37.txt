@@ -1,0 +1,118 @@
+15.2 Mounting the upper bearing bracket
+
+1. Place the stator housing (pos. 55) on two wooden beams.
+
+2. Press the seal sleeve (pos. 154b) into place in the upper
+bearing bracket (pos. 61c). See fig. 99.
+
+3. Lubricate and fit the O-ring (pos. 154c) in the bearing bush.
+
+4. Press the outer ring of the upper bearing (pos. 154) into place
+in the upper bearing bracket (pos. 61c).
+
+Make sure that the O-ring (pos. 154c) is not
+pinched while mounting the outer bearing ring.
+5. Lubricate and fit the O-ring (pos. 61d) on the upper bearing
+cover (pos. 62).
+6. Fit the upper bearing cover (pos. 62).
+
+7. Fit the screws (pos. 182b) and tighten them according to
+section 7. Tightening torques and lubricants.
+
+8. Lubricate and fit the O-ring (pos. 157a) to the upper bearing
+bracket (pos. 61c).
+
+62 61d 182b 198e 168c 181c 178
+
+/\
+V/ WLELELE
+
+183 157a 157 61c 154c 154d 172
+
+g
+s
+=
+g
+a
+&
+
+TMO6 2298 4414
+
+Fig. 99 Upper bearing, KPL 900-1800, KWM 800-1600
+
+9. Take the correct number of wires through each cable bushing
+(pos. 198e, 198f, 199), so it fits the correct cable gland.
+
+10. Mount the bearing bracket (pos. 61c) on the stator housing
+(pos. 55) and tighten the screws (pos. 183).
+
+11. Fit the correct cable glands (pos. 198e) and cable entries
+(pos. 168c). See fig. 97.
+
+12. Fit the screws (pos. 181c) and tighten them according to
+section 7. Tightening torques and lubricants.
+
+13. Turn the stator housing (pos. 55) with upper bearing bracket
+(pos. 61c) upside down.
+
+15.3 Mounting the shaft into the stator
+
+1. Lift the shaft (pos. 172) with bearing bracket (pos. 155) above
+the stator housing (pos. 55).
+
+2. Lower the shaft (pos. 172) with lower bearing bracket (pos.
+155) until there is a gap of 15-20 cm between stator housing
+(pos. 55) and the lower bearing bracket (pos. 155).
+
+3. Connect the sensor wires according to the wiring diagrams.
+See 8. Electrical connection.
+
+4. Lower the shaft into place in the stator housing, making sure
+the upper bearing is centred in relation to the upper bearing
+bracket while lowering it into place.
+
+5. Mount the screws (pos. 184) and tighten them according to
+section 7. Tightening torques and lubricants.
+
+Do not pinch the sensor wires while lowering
+
+down the shaft.
+
+15.4 Mounting the discharge casing
+
+1.
+
+2
+
+Lubricate and fit the O-ring (pos. 72a) on the lower bearing
+bracket (pos. 155).
+
+Mount the non-return valve (pos. 196) in the discharge casing.
+Lower the discharge casing (pos. 117) into place.
+
+Mount the screws (pos. 184a) and tighten them according to
+section 7. Tightening torques and lubricants. See figs 100 and
+101.
+
+KWM 800-1600 only: Lubricate and mount the O-ring (pos.
+488) on the discharge casing (pos.117). See fig. 100.
+
+The turbulence optimiser and the discharge
+casing protector will be mounted at the end of the
+assembling procedure.
+
+\
+|
+\
+
+TMO6 2307 3914
+
+TMO6 2306 3914
+
+Fig. 101
+
+Discharge casing, KPL
+
+37
+
+English (GB)

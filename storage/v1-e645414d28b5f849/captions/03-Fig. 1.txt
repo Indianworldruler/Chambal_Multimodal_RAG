@@ -1,0 +1,14 @@
+| Description | Position | Label |
+|----------|--------|--------|
+| Warning | Main switch | 0 |
+| Warning | Main switch | 1 |
+| Warning | Main switch | 2 |
+| Warning | Main switch | 3 |
+| Warning | Main switch | 4 |
+| Warning | Main switch | 5 |
+| Warning | Main switch | 6 |
+| Warning | Main switch | 7 |
+| Warning | Main switch | 8 |
+| Warning | Main switch | 9 |
+| Warning | Main switch | 10 |
+| Warning |

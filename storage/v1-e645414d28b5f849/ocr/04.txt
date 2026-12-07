@@ -1,0 +1,79 @@
+(aD) ysi16ug
+
+3.2 Storing the pump
+
+Do not remove the protection from the free end of
+
+the power cable or sensor cable until the
+
+electrical connection is to be made.
+
+Whether protected or not, the free cable end must
+never be exposed to moisture or water.
+
+Non-compliance may involve the risk of damage
+
+to the motor.
+
+During long periods of storage, the pump must
+
+be protected against moisture and heat.
+
+4. Identification
+
+4.1 Nameplate
+
+The nameplate is fixed to the side of the stator housing near the
+cable entry to the motor.
+
+Attach the additional nameplate supplied with the pump to the
+cable end in the control cabinet.
+
+C€ GRUNDFos™
+
+The pump is frost-proof as long as it is operating or immersed in 1 Model:
+the liquid. 2 Serial No:
+. 3 Prod. No Tmax °C 4
+If the pit has been pumped dry, and the pump has been exposed 5 Hmax: m| Qmax: mit—s—— 6
+to the atmosphere, let the pump be immersed in the liquid for a 7 m IP6B. ST
+, - 9 Motor: P : mint —S—— 1
+short period before starting. 12 DOL V ee 40 o
+This will eliminate the possibility of a frozen propeller/impeller. 13 Y- Vv Als &
+14 P41 kW] P2 kwe-e++— 15 ne
+Never use an open flame to thaw out the pump. 16 Cos: insul.class: Ba 17 =
+If the pump is stored dry, rotate the propeller/impeller by hand at 18 year week] wt: kg-——— 19
+least every two months to prevent the seals from seizing up. =
+If the pump is submerged, operate it for 30 seconds every month.
+If the pump cannot be turned by hand, contact an Pos. Description
+authorised service workshop. 1 Type designation
+During storage, pay special attention to the condition of the seals 2 Serial number
+and the cable entry. Clean the pump regularly and spray it with 3 Product number
+corrosion-inhibiting oil. Always store the pump under cover in a - 7
+protected area not exposed to direct sunlight. 4 Maximum ambient temperature
+5 Maximum head
+Storage temperature 6 Maximum flow rate
+Normal -25 °C - +55 °C 7 Maximum installation depth
+For short periods not exceeding 24 hours +70 °C 8 Enclosure class according to IEC 60529
+
+9 Number of poles
+
+10 Frequency
+
+11 Rated speed
+
+12 Voltage/current, delta connection
+
+13 Voltage/current, star-delta connection
+
+14 Input power
+
+15 Shaft power
+
+16 Power factor
+
+17 Insulation class
+
+18 Production code, year/week
+
+19 Pump weight
+

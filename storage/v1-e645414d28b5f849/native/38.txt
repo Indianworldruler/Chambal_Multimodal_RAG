@@ -1,0 +1,53 @@
+       15.5 Mounting the shaft seal                               15.6 Mounting the propeller/impeller
+         1. Make sure the shaft seal locks (pos. 105e) are engaged. See      Place the pump in a horizontal position. See fig. 78, drawing 8.
+                fig. 103.                                                      KPL 900-1800English      2.  Lubricate and fit the O-rings (pos. 105b, 105c and 106a).            1.  Fit the propeller (pos. 49).
+         3. Push the shaft seal (pos. 105) into place on the shaft.                                                                                       2.  Fit Power-lock®. See section 11. Power-lock®.
+         4. Mount the screws (pos. 105d) and tighten them according to(GB)                                                                                    3. Force the propeller into position using a rectangular piece of
+            section 7. Tightening torques and lubricants.                                                                             metal in order to make sure that the impeller is mounted
+         5.  Tighten the screws (pos. 104b) according to section                      correctly. See fig. 104.
+             7. Tightening torques and lubricants so that the shaft seal
+              liner is engaged with the shaft.
+         6. Disengage the shaft seal locks (pos. 105e) and retighten the
+          screw (pos. 105f). See fig. 103.
+         7.  Lubricate and fit the O-rings (pos. 104a and 49a) in the seal
+             ring (pos. 104).
+         8.  Fit the seal ring (pos. 104).
+
+
+                                                                                                                                                                                                                                                                                                                            4414
+                                                                                                                                                                                                                                                                                                                            2505
+                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                                   Fig. 104 Mount of propeller/impeller
+
+                                                                                                                                                               3914       4.  Tighten Power-lock® according to section 11. Power-lock®.
+                                                                                       5.  Lubricate and fit the O-ring (pos. 66b) on the Power-lock®                                                                                                                                                               2309                                                                            cover (pos. 66a). See fig. 105.
+                                                                                                                                                               TM06       6.  Lubricate and fit the O-ring (pos. 67c) on the support screw
+                                                                                   (pos. 67).
+           Fig. 102  Shaft seal, column 600-1800                                                                                       7. Mount Power-lock® cover (pos. 66a) and fit the support screw
+                                                                                   (pos. 67) and tighten it according to section 7. Tightening
+                                                                              torques and lubricants.
+                                                                                       8. Mount the propeller cap (pos. 66), the O-ring (pos. 66c), the
+                                                                       screw (pos. 67a), the O-ring (pos.67b) and tighten the screw
+                                                                             according to section 7. Tightening torques and lubricants.
+
+
+                                                                                                                                                               4414
+                                                                                                                                                               2501
+               Engaged                 Disengaged                        TM06
+
+           Fig. 103  Shaft seal locks
+
+
+                                                                                                                           49
+                                                                                                                                                                                                                                                                                                                            3914
+                                                                                                                                                                                                                                                                                                                            2313
+                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                                   Fig. 105  Propeller, KPL 700-1800
+
+
+
+
+
+      38

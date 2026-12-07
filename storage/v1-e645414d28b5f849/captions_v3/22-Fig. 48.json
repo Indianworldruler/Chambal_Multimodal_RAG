@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 22,
+  "label": "Fig. 48",
+  "box": [
+    0.07058823529411765,
+    0.508602151395023,
+    0.4723360975249475,
+    0.7210021392749777
+  ],
+  "title": "Fig. 48 Propeller, KPL 700-1800",
+  "quality": "accepted",
+  "caption": "A diagram of a propeller is shown.",
+  "candidates": [
+    "A diagram of a propeller is shown."
+  ],
+  "geometry": null
+}

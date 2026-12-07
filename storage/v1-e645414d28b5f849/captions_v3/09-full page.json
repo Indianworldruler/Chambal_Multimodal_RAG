@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 9,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "1. Sensor fault finding table.\n2. Multimeter connection.\n3. Fault finding table.",
+  "candidates": [
+    "1. Sensor fault finding table.\n2. Multimeter connection.\n3. Fault finding table."
+  ],
+  "geometry": null
+}

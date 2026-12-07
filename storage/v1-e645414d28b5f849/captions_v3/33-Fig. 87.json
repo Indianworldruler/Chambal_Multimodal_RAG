@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 33,
+  "label": "Fig. 87",
+  "box": [
+    0.5136806968881302,
+    0.46960572448875443,
+    0.91542855911896,
+    0.6851584826399199
+  ],
+  "title": "Fig. 87 Propeller, KPL 700-1800",
+  "quality": "accepted",
+  "caption": "The diagram shows a propeller with a 66 cm diameter.",
+  "candidates": [
+    "The diagram shows a propeller with a 66 cm diameter."
+  ],
+  "geometry": null
+}

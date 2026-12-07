@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 39,
+  "label": "Fig. 110",
+  "box": [
+    0.5136806968881302,
+    0.6239429754769151,
+    0.91542855911896,
+    0.7861320151286001
+  ],
+  "title": "Fig. 110 Suction casing, KWM, high head",
+  "quality": "accepted",
+  "caption": "Diagram showing suction casing, KWM, high head.",
+  "candidates": [
+    "Diagram showing suction casing, KWM, high head."
+  ],
+  "geometry": null
+}

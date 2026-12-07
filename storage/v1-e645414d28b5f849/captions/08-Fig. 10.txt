@@ -1,0 +1,15 @@
+Fig. 9 Lead colours, 6-phase power cable.
+8-wire sensor cable
+11-wire sensor cable
+Fig. 10 Sensor cables.
+The sensor wires are numbered from 1 to 11. The use of 8-core
+
+### Table of Contents
+1. Introduction
+2. Sensor cables
+3. 8-wire sensor cable
+4. 11-wire sensor cable
+5. 8-core sensor cable
+6. 11-core sensor cable
+7. 8-core sensor cable
+8. 11-core sensor cable

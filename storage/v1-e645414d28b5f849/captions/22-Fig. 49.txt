@@ -1,0 +1,8 @@
+Fig. 48 shows a pump, labeled as "Propeller, KPL 700-1800". The pump is depicted in a cross-sectional view, with the impeller and the medium head labeled as follows:
+- **Propeller, KPL 700-1800**
+- **Impelter, KWM, medium head**
+
+### Detailed Description:
+1. **Propeller, KPL 700-1800**:
+   - **Propeller**: Located at the top of the pump.
+   - **Impelter, KW

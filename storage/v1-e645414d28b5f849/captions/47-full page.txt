@@ -1,0 +1,15 @@
+| Pump | FVP Wiring of IO 113 and SM 113 inside pump |
+|------|--------------------------------------|
+| P | P | P |
+| S | S | S |
+| I | I | I |
+| V | V | V |
+| W | W | W |
+| E | E | E |
+| F | F | F |
+| G | G | G |
+| H | H | H |
+| J | J | J |
+| K | K | K |
+| L | L | L |
+| M | M

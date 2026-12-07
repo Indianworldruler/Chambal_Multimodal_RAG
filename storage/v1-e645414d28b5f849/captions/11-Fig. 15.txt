@@ -1,0 +1,12 @@
+| Symbol | Description |
+|--------|---------------|
+| 8.3 High voltage connection | Terminal board, low voltage |
+| 15 Terminal board, high voltage | |
+| 16 Terminal board, high voltage | |
+| 17 Terminal board, high voltage | |
+| 18 Terminal board, high voltage | |
+| 19 Terminal board, high voltage | |
+| 20 Terminal board, high voltage | |
+| 21 Terminal board, high voltage | |
+| 22 Terminal board, high voltage | |
+| 23 Terminal board

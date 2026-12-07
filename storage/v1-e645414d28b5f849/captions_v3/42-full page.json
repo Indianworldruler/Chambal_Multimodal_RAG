@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 42,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "Fault finding checklist.",
+    "Fault Finding."
+  ],
+  "geometry": null
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 8,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "7. Tightening torques and lubricants. 8. Electrical connection. 9. Table. 10. Figure. 11. Fig. 1. 12. Fig. 2. 13. Fig. 3. 14. Fig. 4. 15. Fig. 5. 16. Fig. 6. 17. Fig. 7. 18. Fig. 8",
+  "candidates": [
+    "7. Tightening torques and lubricants. 8. Electrical connection. 9. Table. 10. Figure. 11. Fig. 1. 12. Fig. 2. 13. Fig. 3. 14. Fig. 4. 15. Fig. 5. 16. Fig. 6. 17. Fig. 7. 18. Fig. 8"
+  ],
+  "geometry": null
+}

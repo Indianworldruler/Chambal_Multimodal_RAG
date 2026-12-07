@@ -1,0 +1,67 @@
+       14.2 Removing the power cable/sensor cable              14.3 Removing the cable entry
+
+      KPL 900-1800, KWM 800-1600                           KPL 900-1800, KWM 800-1600
+         1. Loosen and remove the screws (pos.180a). See fig. 79.         Power cableEnglish      2. Remove the cable clamps.                                             1. Remove the power cable entry from the motor top cover (pos.
+(GB)                                                                                    2.  164a).Place the cable entry (pos. 168) in a vice.
+                                                                                       3. Unscrew the lower cable entry (pos. 168a).
+                                                                                       4. Push the cable and the rubber seal (pos. 198) out of the cable
+                                                                                                                                                               4614          entry (pos. 168).
+                                                                                       5. Remove the rubber seal (pos. 198) and washers from the
+                                                                                                                                                               2827          cable. See figs 38 and 39.
+                                                                                                                                                               TM06       6.  Pull and remove the cable (pos. 181) from the cable entry.
+                                        -     Sensor cable
+                                                                                                                                                               4614       1. Remove the sensor cable entry from the motor top cover (pos.
+              2 power cables              1 power cable                    2826         164a).                                                                                       2. Place the cable entry (pos. 250a) in a vice.
+              1 control cable              1 control cable                   TM06       3. Unscrew the lower cable entry (pos. 168b).
+           Fig. 79 Cable clamps.                                                   4. Push the cable and the rubber seal (pos. 250b) out of cable
+                                                                                    entry (pos. 250a).
+         1. Loosen and remove the screw (pos. 166). See fig. 82.               5. Remove the rubber seal (pos. 250b) and washers from the
+         2. Remove the terminal box cover (pos. 164).                             cable.
+         3. Disconnect the power cable and the sensor cable from the           6.  Pull and remove the sensor cable (pos. 252) from the cable
+            terminal board (pos. 176a).                                                 entry.
+         4. Loosen and remove the screws (pos. 181a).
+                                                                  14.4 Removing the motor top cover
+         5. Remove the cables.
+                                                      KPL 900-1800, KWM 800-1600
+                                                                                       1. Remove the cables from the motor top cover.
+                                                                                                                                                               4514       2. Remove the screw (pos. 178). See fig. 82.
+                                                                                                                                                               2668       3.  Lift away the motor top cover (pos. 164a) by the lifting bracket                                                                                   (pos. 190).
+                                                                                                                                                               TM06       4. Disconnect the motor cable from the terminal board (pos.
+
+                                        -                                                                               176a).
+                                                                                                                                                               3914       5. Disconnect the moisture switch (pos. 520), the Pt100 bearing
+                                                                                                                                                               2291         temperature sensor (pos. 288), the PVS 3 (pos. 528) sensor
+                                                                                 wire from SM 113, that is if SM 113 is fitted.
+                                                                                                                                                               TM06       6. Loosen and remove the moisture switch, the Pt100 bearing
+                                                                            temperature sensor and the PVS 3 sensor. See fig. 83.
+           Fig. 80 Cable entry, power cable
+                                                                                       7. Loosen and remove the screws (pos. 176b).
+                                                                                       8. Remove the terminal board (pos. 176a).
+
+                                                                                                                                                               4514
+                                                                                                                                                               2668
+                                                                                                                                                               TM06                                        -        181
+                                                                                                                                  252
+                                                                                                                                                               3914        198
+                                                                                                                                  190                                                                              168                                                                                                                                                               2292
+                                                                                                                                                               TM06       181a                                                 250a
+
+           Fig. 81 Cable entry, sensor cable                                                                                        250b
+
+
+                                                                             168a
+
+                                                                                                                                   168b
+                                                                                                                                   176a
+
+                                                                                                                                                                                                                                                                                                                            3914
+                                                                                                                                                                                                                                                                                                                            2293
+                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                                   Fig. 82 Top cover details, column 650-1800
+
+
+
+
+
+      32

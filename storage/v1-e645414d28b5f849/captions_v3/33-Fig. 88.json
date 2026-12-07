@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 33,
+  "label": "Fig. 88",
+  "box": [
+    0.5092436974789916,
+    0.6909263773938539,
+    0.9108907234768907,
+    0.8719994914220235
+  ],
+  "title": "Fig. 88 Impeller, KWM, medium head",
+  "quality": "accepted",
+  "caption": "The diagram shows a medium head impeller, labeled KWM.",
+  "candidates": [
+    "The diagram shows a medium head impeller, labeled KWM."
+  ],
+  "geometry": null
+}

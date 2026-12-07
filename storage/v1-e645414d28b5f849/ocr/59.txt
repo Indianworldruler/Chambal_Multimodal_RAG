@@ -1,0 +1,79 @@
+Pos. Component Material DIN ASTM
+154c O-ring NBR rubber
+
+154d Sleeve (top bearing)
+
+155 Bearing bracket, lower Cast iron GG25 A48-CL35
+157 O-ring NBR rubber
+
+157a O-ring NBR rubber
+
+157d O-ring NBR rubber
+
+157e O-ring NBR rubber
+
+164 Terminal box cover Cast iron GG25 A48-CL35
+164a Motor top cover Cast iron GG25 A48-CL35
+165 O-ring NBR rubber
+
+166 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+166a Washer Stainless steel X5CrNi-189-1.4301 A276-304
+168 Cable entry Stainless steel G-X6Cr-Ni-189 A743-CF-8
+168a cable entry, lower, power Cast iron G6G25 A48-CL35
+168b cable entry, lower, sensor Cast iron GG25 A48-CL35
+168c Cable entry, stator housing Stainless steel G-X6Cr-Ni-189 A743-CF-8
+172 — Shaft with rotor Stainless steel X10Cr13 A276-410
+173 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+173 Connection
+
+176a_ Terminal board
+
+176b Screw Stainless steel X5CrNi-189-1.4301 A276-304
+176c Washer Stainless steel X5CrNi-189-1.4301 A276-304
+177c Cable gland NBR rubber
+
+178 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+178a Washer Stainless steel X5CrNi-189-1.4301 A276-304
+180 Cable clamp Stainless steel X5CrNi-189-1.4301 A276-304
+180a Screw Stainless steel X5CrNi-189-1.4301 A276-305
+180b Screw Stainless steel X5CrNi-189-1.4301 A276-306
+181 Cable PNCT
+
+181a Screw Stainless steel X5CrNi-189-1.4301 A276-304
+181b Washer Stainless steel X5CrNi-189-1.4301 A276-304
+181c Screw Stainless steel X5CrNi-189-1.4301 A276-304
+182b Screw Stainless steel X5CrNi-189-1.4301 A276-304
+182c Washer Stainless steel X5CrNi-189-1.4301 A276-304
+183 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+184 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+184a Screw Stainless steel X5CrNi-189-1.4301 A276-304
+184c Washer Stainless steel X5CrNi-189-1.4301 A276-304
+186 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+186a_ Seal bracket Cast iron GG25 A48-CL35
+187 — Circlip
+
+190 Lifting bracket Stainless steel G-X6Cr-Ni-189 A7T43-CF-8
+190b Screw Stainless steel X5CrNi-189-1.4301 A276-304
+193 Plug Stainless steel X5CrNi-189-1.4301 A276-304
+193a Plug Stainless steel X5CrNi-189-1.4301 A276-304
+193b Non-return valve
+
+194 O-ring NBR rubber
+
+195 Plug
+
+195a O-ring
+
+196 Non-return valve
+
+198 Washer/rubber seal/washer Stainless steel/NBR rubber
+
+198e Cable gland NBR rubber
+
+198f Cable gland NBR rubber
+
+199 Cable gland NBR rubber/steel
+
+199a Screw Stainless steel X5CrNi-189-1.4301 A276-304
+
+English (GB)

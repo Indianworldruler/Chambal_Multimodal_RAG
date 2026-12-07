@@ -1,0 +1,48 @@
+       13.6 Mounting the suction casing and the wear ring        13.7 Mounting the sensors
+         1. Place the suction casing (pos. 12a) on two wooden beams.          1. Mount the sensors according to fig. 72 or 73.
+         2. Lower and fit the wear ring (pos. 46) into its place. See figs          2. KPL 650-800, KWM 600-700 only: Mount the terminal boardEnglish        69-71.                                                                 (pos. 176a) and fit the screws (pos. 176b) and tighten them
+         3. Tap new threaded holes and mount the set screws (pos. 46a)          according to section 7. Tightening torques and lubricants.
+          and tighten them according to section 7. Tightening torques(GB)          and lubricants.
+         4. Turn the pump to correct upright position and fit the pump in
+            the suction casing (pos. 12a). See fig. 36, drawings no 6 and
+             7.
+         5. Mount the screws (pos. 26) and tighten them according to
+            section 7. Tightening torques and lubricants.
+
+
+                                                                                                                                                                                                                                                                                                                            4614
+                                                                                                                                                                                                                                                                                                                            2830
+                                                                                                                                                                                                                                                                                                                            TM06
+                                                                                                                                                               3914                                                                                   Fig. 72 Position of sensors, KPL 500-600
+                                                                                                                                                               2315
+                                                                                                                                                               TM06
+
+           Fig. 69 Suction casing, KPL
+
+
+
+
+
+                                                                                                                                                                                                                                                                                                                            4614
+                                                                                                                                                                                                                                                                                                                            2831
+                                                                                                                                                               3914
+                                                                                                                                                                                                                                                                                                                            TM06                                                                                                                                                               2316
+                                                                                                                                                               TM06         Fig. 73 Position of sensors, column 650-1800
+
+           Fig. 70 Suction casing, KWM, medium head
+
+
+
+
+
+                                                                                                                                                               4414
+                                                                                                                                                               2502
+                                                                                                                                                               TM06
+
+           Fig. 71 Suction casing, KWM, high head
+
+
+
+
+
+      28

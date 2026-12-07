@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 3,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "1. Warning: Pump installation in pits must be carried out by specially trained persons.\n2. Handling and storage: The handling of the pump is very important to ensure the right equipment rating must be under no circumstances be exceeded.\n3. Handling: Always lift the pump by the lifting brackets or by cables of a truck-trailer, never by means of the cables.",
+  "candidates": [
+    "1. Warning: Pump installation in pits must be carried out by specially trained persons.\n2. Handling and storage: The handling of the pump is very important to ensure the right equipment rating must be under no circumstances be exceeded.\n3. Handling: Always lift the pump by the lifting brackets or by cables of a truck-trailer, never by means of the cables."
+  ],
+  "geometry": null
+}

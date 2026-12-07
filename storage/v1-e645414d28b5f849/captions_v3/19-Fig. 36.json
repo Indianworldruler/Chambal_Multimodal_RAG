@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 19,
+  "label": "Fig. 36",
+  "box": [
+    0.0803697473862592,
+    0.06738004888321611,
+    0.8561882980731355,
+    0.44252195380928966
+  ],
+  "title": "Fig. 36 Assembly order, column pipe diameter 500 to 800",
+  "quality": "accepted",
+  "caption": "Assembly order, column pipe diameter 500 to 800.",
+  "candidates": [
+    "1 2 3 4 5 6 7 8 9",
+    "Assembly order, column pipe diameter 500 to 800."
+  ],
+  "geometry": null
+}

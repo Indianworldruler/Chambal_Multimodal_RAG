@@ -1,0 +1,1 @@
+Standard wiring of I/O 113 and SM 113 - inside pump.

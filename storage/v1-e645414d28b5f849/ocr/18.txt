@@ -1,0 +1,143 @@
+(aD) ysi16ug
+
+1
+
+1. Power-lock®
+
+Warning
+
+Before removing Power-lock®, place the pump in
+
+1
+
+horizontal position, and secure the impeller by
+means of a strap and a crane
+
+Warning
+
+Before removing Power-lock®, make sure that
+there is no thrust on the propeller/impeller.
+
+1.1 Removing Power-lock®
+
+MxxDR200
+
+1.
+
+Loosen the screws evenly in a diagonal pattern and in
+sequence according to the table in section 18. Power-lock®.
+
+If possible, remove Power-lock® from the hub. If this is not
+possible, continue from point 3 below.
+
+Carefully clean the hub and the shaft and lightly tap
+Power-lock® with a rubber hammer.
+
+Insert the screws into the dismantling threads and
+cross-tighten gradually and regularly, until the rings are loose.
+If Power-lock® is still stuck, find the root cause for this. It
+might be deformation or wrong assembly.
+
+CMa,
+
+rar
+
+Top ring Bottom ring
+
+TMO6 2506 4414
+
+Middle ring
+
+Fig. 31 MxxDR200
+
+MxxDR400
+
+1.
+
+2
+
+4
+
+1
+
+Loosen and remove all screws.
+
+. Use half of the screws just removed and mount them in the
+dismantling threads of the top ring. See fig. 34. Cross-tighten
+the screws gradually and regularly until the top ring comes
+loose and can be removed.
+
+Mount the other half of the screws in the dismantling threads
+of the middle ring. Cross-tighten the screws gradually and
+regularly until the middle ring comes loose and can be
+removed.
+
+. Remove the bottom ring.
+
+Top ring Bottom ring
+
+Middle ring
+
+TMO6 2504 4414
+
+Fig. 32 MxxDR400
+
+8
+
+aa,
+
+LESS
+
+MxxDR200
+
+TMO06 2503 4414 - TMO6 2504 4414
+
+Fig. 33 Sectional view Power-lock® DR200 / DR400
+
+11.2 Mounting Power-lock®
+1. Check the condition of Power-lock®.
+
+2. Carefully clean the hub and shaft surfaces and apply a light oil
+film.
+
+Do not use any oil with molybdenum bisulphate,
+
+high-pressure additives or grease because this
+
+will reduce the friction coefficient.
+
+3. Carefully clean the screws and Power-lock® and apply a thin
+layer of oil.
+
+4. Insert Power-lock® into the propeller/impeller hub.
+
+5. Mount a straight piece of metal with a hole in the middle, and
+
+tighten down the propeller/impeller. See fig. 35.
+
+Cross-tighten gradually 1/4 - 1/2 - 1/1 of the torque, see
+
+example in fig. 34, and as section 18. Power-lock@ illustrates
+
+until correct torque has been reached. See fig. 7 for tightening
+
+torque for Power-lock®.
+
+2
+
+x
+3
+%
+2 8
+Threaded hole $
+M14.DR400-150x200 =
+Fig. 34 Example of tightening sequence.
++
+=
+8
+a
+8
+=
+=
+
+Fig. 35 Tool for keeping propeller/impeller in place

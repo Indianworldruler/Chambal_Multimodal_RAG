@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 8,
+  "label": "Fig. 6",
+  "box": [
+    0.06605041888581605,
+    0.10617572847851099,
+    0.4922016560530462,
+    0.3525926313604142
+  ],
+  "title": "Fig. 6 Torque table",
+  "quality": "accepted",
+  "caption": "Size of thread Property class 70-80 [Nm]",
+  "candidates": [
+    "Size of thread Property class 70-80 [Nm]"
+  ],
+  "geometry": null
+}

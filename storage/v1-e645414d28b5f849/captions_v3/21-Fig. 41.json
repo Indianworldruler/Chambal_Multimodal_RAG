@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 21,
+  "label": "Fig. 41",
+  "box": [
+    0.0707899141712349,
+    0.04313540062258759,
+    0.4721344763491334,
+    0.24912528357426514
+  ],
+  "title": "Fig. 41 Position of sensors, KPL 500-600",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "Position of sensors, KPL 500-600",
+    "Position of sensors."
+  ],
+  "geometry": null
+}

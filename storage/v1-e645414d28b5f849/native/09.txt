@@ -1,0 +1,87 @@
+8.1 Sensor fault finding
+                                                                 PVS3 fault finding table
+When the pump is connected to an IO 113 with or without an SM113 module, it is possible to identify faults by means of its display.                                         Measure between            (GB)
+See instruction and operating instructions for IO 113.                                                           these points:*
+If you require a more detailed fault finding, such as size of mA in       Multimeter connection            SM 113
+                                                                                                              Wire no.
+WIO, use PC Tool.                                                                                                terminal                                                                                                                                                                                                                                                                                                                                           EnglishBy means of a multimeter (pos. G) you can make fault finding of                                             1         10
+the following sensors and switches:                                                          Measured value: 0 mA                           Fault
+•   water-in-oil sensor
+                                                          Measured value: 4-20 mA                  Sensor OK
+•   oil level sensor
+•  thermal switch in stator (PTC and Klixon)                                 *  When fault finding 4-20 mA sensors, change the test leads
+                                                                                  into the correct sockets of the multimeter so it can measure
+•  bearing temperature sensor
+                                                                              current. See user instructions for the multimeter.
+•  moisture switches
+                                                                        8.1.2 SM 113 placed inside the pump
+•  pump vibration sensor (PVS3).
+                                                                        Fault finding analog sensors with a multimeter is only possible ifFor the location of the different sensors and switches, see section
+                                                            you have access to the terminal box. Otherwise use the display of9. Pump protection.
+                                                             IO 113. Fault finding switches (ON/OFF) is still possible when the
+8.1.1 SM 113 placed outside the pump                      pump is submerged.
+Moisture switch:
+                                                                          Moisture switch fault finding table1. Disconnect wires 2 and 3 from the IO 113 terminal.
+2. Connect the multimeter to wires 2 and 3                                                          Measure between
+3.   If there is connection between wires 2 and 3 through the                                                 these two wires on IO
+                                                                     Multimeter connection
+   multimeter, both moisture switches are OK. If not, one of them                                                 113
+   has been activated and needs to be changed. Find the reason                                            2         3
+    for this before starting up again.                                                    One moisture switch is faulty            No connection
+                                                                   Moisture switches are OK                  Connection            Moisture switch fault finding table
+
+                                    Measure between
+                                                                      Thermal switch fault finding table                                       these two wires on IO
+ Multimeter connection                                           113                                                 Measure between
+                                      2         3                                                 these two wires on IO
+                                                                     Multimeter connection                                                                                                        113
+ One moisture switch is faulty            No connection
+                                                                                                  1         3
+ Moisture switches are OK                  Connection
+                                                    One thermal switch is faulty            No connection
+            Thermal switch fault finding table                  Thermal switches are OK                   Connection
+
+                                    Measure between
+                                                                            Pt100 fault finding table**                                      these two wires on IO
+ Multimeter connection                                           113                                                 Measure between
+                                      1         3                                                these two points on SM
+                                                                                                                       113:*
+ One thermal switch is faulty            No connection                                                                     Multimeter connection
+                                                                      SM 113
+ Thermal switches are OK                   Connection                                                           Wire no.
+                                                                                                                  terminal
+                                                                                                  5       12, 13, 14
+                 Pt100 fault finding table
+                                                               Wires 5 and 12 - Lower bearing sensor
+                                    Measure between                                           See section
+                                                               Wires 5 and 13 - Upper bearing sensor
+                                      these two wires on SM                                               23. Resistance table for
+ Multimeter connection                                             113*               Wires 5 and 14 - Temperature sensor      the Pt100 sensor
+                                                                                   in stator
+                                      5      4 or 6 or 7
+ Wires 5 and 4 - Lower bearing sensor                                       *  When fault finding Pt100 sensors, set the multimeter to
+                                    See section             measure resistance [Ω].
+ Wires 5 and 7 - Upper bearing sensor
+                                        23. Resistance table for                                                                                   ** Access to SM 113 in the terminal box is necessary.
+ Wires 5 and 6 - Temperature sensor in     the Pt100 sensor
+ stator
+
+*  When fault finding Pt100 sensors, set the multimeter to
+  measure resistance [Ω].
+
+              WIO fault finding table
+
+                                   Measure between
+                                          these points:*
+ Multimeter connection            SM 113
+                                                Wire no.
+                                           terminal
+                                      4         8
+ Measured value: 0 mA                           Fault
+ Measured value: 3.5 mA                Low oil level
+ Measured value: 22 mA                Water content high
+ Measured value: 4-20 mA               0-20 % water in oil
+
+
+
+                                                                                                    9

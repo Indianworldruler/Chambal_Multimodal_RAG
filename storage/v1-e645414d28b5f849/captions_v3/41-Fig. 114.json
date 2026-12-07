@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 41,
+  "label": "Fig. 114",
+  "box": [
+    0.06605041888581605,
+    0.6567208115675104,
+    0.8096638655462185,
+    0.7321170616602954
+  ],
+  "title": "Fig. 114 Jerk direction",
+  "quality": "accepted",
+  "caption": "Trapped air can be removed from the pump. Housing by tilting the pump by means of the lifting chain when the pump is in operation.",
+  "candidates": [
+    "Trapped air can be removed from the pump. Housing by tilting the pump by means of the lifting chain when the pump is in operation."
+  ],
+  "geometry": null
+}

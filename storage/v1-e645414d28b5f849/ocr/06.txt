@@ -1,0 +1,37 @@
+(aD) ysi16ug
+
+6. Service tools
+
+Service of a KPL, KWM pump requires, besides standard and special tools, sufficient lifting equipment and, if possible, some pallets to put
+for instance the suction casing, discharge casing, propeller or motor on, when they have been removed from the pump.
+
+6.1 Standard tools
+
+A B c D
+
+Standard tools
+
+Pos. Range Designation Description Part number
+A All Pinch bar - $V5201
+B All Screwdriver Straight slot -
+
+c All Circlip pliers - $V2014
+D All Plastic hammer - SV0349
+KM18-20 -
+KM21-23 -
+KM24-27 -
+E Hook spanner (FAG)
+KM28-30 -
+KM31-34 -
+KM36-40 -
+All Heat gun - -
+G All Multimeter - -
+All Ratchet handle 1/2" - 96777072
+4mm $V0414
+M6 -5mm SV0296
+. M8 -6 mm SV0297
+I All Hexagon head driver
+M10-8mm $v0298
+M12 -10 mm $v0299
+M16 - 12 mm - 1/2" SV0394
+

@@ -1,0 +1,182 @@
+8.1 Sensor fault finding
+
+When the pump is connected to an IO 113 with or without an SM
+113 module, it is possible to identify faults by means of its display.
+See instruction and operating instructions for 1O 113.
+
+If you require a more detailed fault finding, such as size of mA in
+WIO, use PC Tool.
+
+By means of a multimeter (pos. G) you can make fault finding of
+the following sensors and switches:
+
++ water-in-oil sensor
+
+* oil level sensor
+
++ thermal switch in stator (PTC and Klixon)
+
+* bearing temperature sensor
+
+* moisture switches
+
+* pump vibration sensor (PVS3).
+
+For the location of the different sensors and switches, see section
+9. Pump protection.
+
+8.1.1 SM 113 placed outside the pump
+
+Moisture switch:
+
+1. Disconnect wires 2 and 3 from the IO 113 terminal.
+
+2. Connect the multimeter to wires 2 and 3
+
+3. If there is connection between wires 2 and 3 through the
+multimeter, both moisture switches are OK. If not, one of them
+has been activated and needs to be changed. Find the reason
+for this before starting up again.
+
+PVS3 fault finding table
+
+Measure between
+
+these points:*
+
+Multimeter connection SM 113 :
+. Wire no.
+terminal
+
+1 10
+Measured value: 0 mA Fault
+Measured value: 4-20 mA Sensor OK
+
+* When fault finding 4-20 mA sensors, change the test leads
+into the correct sockets of the multimeter so it can measure
+current. See user instructions for the multimeter.
+
+8.1.2 SM 113 placed inside the pump
+
+Fault finding analog sensors with a multimeter is only possible if
+you have access to the terminal box. Otherwise use the display of
+10 113. Fault finding switches (ON/OFF) is still possible when the
+pump is submerged.
+
+Moisture switch fault finding table
+
+Measure between
+
+. . these two wires on lO
+Multimeter connection 113
+
+2 3
+
+One moisture switch is faulty No connection
+
+Moisture switch fault finding table
+
+Measure between
+
+. . these two wires on lO
+Multimeter connection 113
+
+2 3
+
+One moisture switch is faulty No connection
+
+Moisture switches are OK Connection
+
+Thermal switch fault finding table
+
+Measure between
+
+. . these two wires on lO
+Multimeter connection 113
+
+1 3
+
+One thermal switch is faulty No connection
+
+Thermal switches are OK Connection
+
+Pt100 fault finding table
+
+Measure between
+
+. . these two wires on SM
+Multimeter connection 113*
+
+5 4or6or7
+
+Wires 5 and 4 - Lower bearing sensor
+
+See section
+23. Resistance table for
+the Pt100 sensor
+
+Wires 5 and 7 - Upper bearing sensor
+
+Wires 5 and 6 - Temperature sensor in
+stator
+
+When fault finding Pt100 sensors, set the multimeter to
+measure resistance [Q].
+
+WIO fault finding table
+
+Measure between
+these points:*
+
+Multimeter connection SM 113 .
+. Wire no.
+terminal
+4 8
+Measured value: 0 mA Fault
+Measured value: 3.5 mA Low oil level
+
+Measured value: 22 mA Water content high
+
+Measured value: 4-20 mA 0-20 % water in oil
+
+Moisture switches are OK Connection
+
+Thermal switch fault finding table
+
+Measure between
+
+. . these two wires on lO
+Multimeter connection 113
+
+1 3
+
+One thermal switch is faulty No connection
+
+Thermal switches are OK Connection
+
+Pt100 fault finding table**
+
+Measure between
+these two points on SM
+
+113:*
+Multimeter connection SM 113 ;
+. Wire no.
+terminal
+5 12, 13, 14
+Wires 5 and 12 - Lower bearing sensor
+See section
+
+Wires 5 and 13 - Upper bearing sensor 23. Resistance table for
+
+the Pt100 sensor
+
+Wires 5 and 14 - Temperature sensor
+in stator
+
+* When fault finding Pt100 sensors, set the multimeter to
+measure resistance [Q].
+
+** Access to SM 113 in the terminal box is necessary.
+
+English (GB)

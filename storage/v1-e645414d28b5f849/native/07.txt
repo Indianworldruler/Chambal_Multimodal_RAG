@@ -1,0 +1,55 @@
+   Pos.    Range   Designation                                                      Description           Part number
+                                                                                    8 mm             SV0273              (GB)
+                                                                                  10 mm             SV0083
+                                                                                  12 mm             SV0274
+                                                                                  16 mm             SV0185    J            All     Ring/open-end spanner                                                                                                                                                                                                                             English
+                                                                                  20 mm                            -
+                                                                                  24 mm             SV0122
+                                                                                  27 mm             SV0084
+                                                                                  30 mm             SV0073
+
+   K           All      Puller for bearing                                                                                      -               SV0335
+
+    L            All      Sliding gauge                                                     0-150 mm            SV0307
+
+   M           All     Side cutter                                                                                               -                                 -
+
+   N           All     Feeler gauge                                                                                            -                                 -
+
+6.2 Special tools
+
+          O                       P
+
+
+
+
+
+Special tools
+
+   Pos.    Range   Designation                                                    Description            Part number
+
+   O           All     Torque wrench                                                                                       -                                   -
+
+   P            All     Crimping tool                                                        0.5 - 6.0 mm2            98803499
+
+6.3 Lifting tools
+
+         Q                    R
+
+
+
+
+
+Lifting tools
+
+   Pos.    Designation                                                               Description            Part number
+
+   Q     Shackle                                                                                                All                                  -
+
+   R     Eyebolt                                                                                                 All                                  -
+
+
+
+
+
+                                                                                                    7

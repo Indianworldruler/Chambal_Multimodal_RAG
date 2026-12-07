@@ -1,0 +1,103 @@
+Warning
+
+When loosening plug A of the oil chamber, note
+that pressure may have built up in the chamber.
+Do not remove the screw until the pressure has
+been fully equalised.
+
+4. Place a clean container under the pump to collect all the
+drained-off oil. Drain the oil from the pump.
+
+5. Check the amount of drained oil and notice the condition of
+the oil. The oil becomes greyish white like milk if it contains
+water.
+
+— Clear oil can be reused.
+— Emulsified oil must be changed and disposed of.
+
+Dispose of used oil in accordance with local
+regulations.
+
+6. Remove the drain pipe and valve.
+7. Replace the O-ring on plug A and tighten securely.
+
+8. Fill the oil chamber with oil to the correct level. Refit plug B
+with a new O-ring and tighten securely. See fig. 27.
+
+TMO6 2587 4414
+
+Fig. 27 Drain and filling pipes for oil change, KPL 500-600.
+
+10.5.2 KPL 650, KWM 600
+
+Position numbers of parts refer to sections 20. Drawings, 21. List
+of materials and 22. Exploded views.
+
+Proceed as follows:
+
+1. Place the pump in horizontal position. See fig. 28.
+
+2. Loosen and remove both plugs (pos. 193a).
+
+3. Remove only the lower oil plug (pos. 193).
+4
+
+. Immediately mount a pipe with valve in the oil drain hole to
+avoid any unnecessary oil spillage. Make sure the valve is
+closed.
+
+Remove the upper oil plug (pos. 195).
+
+6. Place a clean container under the drain pipe to collect all the
+drained-off oil. Open the valve and drain the oil from the
+pump.
+
+7. Check the amount of drained oil and notice the condition of
+the oil. The oil becomes greyish white like milk if it contains
+water.
+
+— Clear oil can be reused.
+— Emulsified oil must be changed and disposed of.
+
+Dispose of used oil in accordance with local
+regulations.
+
+8. Remove the drain pipe and valve.
+
+a
+
+9. Replace the O-ring on the plug (pos.193) and tighten securely.
+
+10. Mount a pipe with funnel in the plug hole (pos. 195). See fig.
+28.
+
+11. Fill in the correct amount of oil.
+
+12. Replace the filling pipe with plug (pos. 195) and new O-ring
+(pos. 195a) and tighten the plug securely.
+
+Fig. 28 Drain and filling pipes, KPL 650 and KWM 600.
+
+10.5.3 KPL 700-1800, KWM 700-1600
+
+These pumps have an oil service kit which can be ordered in
+Grundfos. Use order no. 98887554.
+
+With this kit it is easy to check the oil level. Take an oil sample
+and change the oil, if necessary, without having to remove any
+part of the pump.
+
+Fig. 29 Pipe connection, column 700-800
+
+|
+Fig. 30 Pipe connection, column 900-1800
+
+TMO6 2844 4714
+
+TMO6 2584 4414
+
+TMO06 2583 4414
+
+17
+
+English (GB)

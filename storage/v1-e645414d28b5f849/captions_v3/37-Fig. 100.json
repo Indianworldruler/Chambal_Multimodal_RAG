@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 37,
+  "label": "Fig. 100",
+  "box": [
+    0.5091428612460609,
+    0.18584320720754158,
+    0.914521033022584,
+    0.4228543170557453
+  ],
+  "title": "Fig. 100 Discharge casing, KWM",
+  "quality": "accepted",
+  "caption": "Note: casing protector will be mounted at the end of the assembling procedure.",
+  "candidates": [
+    "Note: casing protector will be mounted at the end of the assembling procedure."
+  ],
+  "geometry": null
+}

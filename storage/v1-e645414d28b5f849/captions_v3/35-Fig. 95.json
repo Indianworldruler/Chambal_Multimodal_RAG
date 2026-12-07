@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 35,
+  "label": "Fig. 95",
+  "box": [
+    0.5121680508140757,
+    0.40147265798971943,
+    0.9170420414259454,
+    0.6550875774755047
+  ],
+  "title": "Fig. 95 Lower bearing bracket, column 900-1800",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "182b 60 172 288 521 55",
+    "182b 60 172 288 521 55"
+  ],
+  "geometry": null
+}

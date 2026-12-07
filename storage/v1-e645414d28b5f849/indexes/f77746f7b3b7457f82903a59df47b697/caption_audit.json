@@ -1,0 +1,3540 @@
+[
+  {
+    "schema": "enhanced-v3",
+    "page": 1,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL, KWM.",
+      "Service instructions."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 2,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Symbols used in this document. Page 1. Assembling KPL 900-1800, KWM 900-1600. 1. Safety. 2. Handling and storage. 3. Identification. 4. Nameplate. 5. Type. 6. Tools. 7. Starting up the pump. 8. Standard tools. 9. Standard tools. 10. Standard tools. 11",
+    "candidates": [
+      "Symbols used in this document. Page 1. Assembling KPL 900-1800, KWM 900-1600. 1. Safety. 2. Handling and storage. 3. Identification. 4. Nameplate. 5. Type. 6. Tools. 7. Starting up the pump. 8. Standard tools. 9. Standard tools. 10. Standard tools. 11"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 3,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "1. Warning: Pump installation in pits must be carried out by specially trained persons.\n2. Handling and storage: The handling of the pump is very important to ensure the right equipment rating must be under no circumstances be exceeded.\n3. Handling: Always lift the pump by the lifting brackets or by cables of a truck-trailer, never by means of the cables.",
+    "candidates": [
+      "1. Warning: Pump installation in pits must be carried out by specially trained persons.\n2. Handling and storage: The handling of the pump is very important to ensure the right equipment rating must be under no circumstances be exceeded.\n3. Handling: Always lift the pump by the lifting brackets or by cables of a truck-trailer, never by means of the cables."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 3,
+    "label": "Fig. 1",
+    "box": [
+      0.06750083731002167,
+      0.5261757821198597,
+      0.38833613035057774,
+      0.8695764972025312
+    ],
+    "title": "Fig. 1 Lifting brackets",
+    "quality": "accepted",
+    "caption": "Warning Always lift the pump by the lifting cables. Never lift the pump by the power cables. Never lift the pump by the power cables. result in electric short circuit and risk of shock. The cable and cable entry may be lead to loss of waterproofness. consequence severe damage to the cable.",
+    "candidates": [
+      "Warning Always lift the pump by the lifting cables. Never lift the pump by the power cables. Never lift the pump by the power cables. result in electric short circuit and risk of shock. The cable and cable entry may be lead to loss of waterproofness. consequence severe damage to the cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 3,
+    "label": "Fig. 2",
+    "box": [
+      0.515999981535583,
+      0.04313540062258759,
+      0.9173445501247374,
+      0.24320994759965112
+    ],
+    "title": "Fig. 2 Single-wire lift",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Single-wire lift",
+      "Single-wire lift"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 3,
+    "label": "Fig. 3",
+    "box": [
+      0.5117647058823529,
+      0.25026124786594417,
+      0.91310922318146,
+      0.38024039732871884
+    ],
+    "title": "Fig. 3 Two-wire lift",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Two-wire lift",
+      "Two-wire lift."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 3,
+    "label": "Fig. 4",
+    "box": [
+      0.5234640682444853,
+      0.3859845521614274,
+      0.8395142114462972,
+      0.5690763931093193
+    ],
+    "title": "Fig. 4 Two-wire lift",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Two-wire lift.",
+      "Two-wire lift."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 3,
+    "label": "Fig. 5",
+    "box": [
+      0.5234640682444853,
+      0.5747031168813094,
+      0.8551260811941964,
+      0.7208575250983521
+    ],
+    "title": "Fig. 5 Do not lift the pump like this",
+    "quality": "accepted",
+    "caption": "Fig. 5 Do not lift the pump like this",
+    "candidates": [
+      "Fig. 5 Do not lift the pump like this"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 4,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "1. Nameplate\n2. Storing the pump\n3. Identification\n4. Description\n5. Description\n6. Description\n7. Description\n8. Description\n9. Description\n10. Description\n11. Description\n12. Description\n13. Description\n14. Description\n15. Description\n16. Description\n17. Description\n18. Description\n19. Description",
+      "Pump."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 5,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Type key, KPL, 1800, 1000, 500, 400, 300, 200, 100, 80, 60, 40, 20, 10, 9, 15, 17, 15, 15, 15, 15, 15, 15, 1",
+      "Example."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 6,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Service tools, Standard tools, Position, Range, Designation, Description, Part number, Hook spanner (FAG), Heat gun, Multimeter, Hexagon head driver, Screwdriver, Plastic hammer, Straight skid, Crimp gizers, 4 mm, 96777072, M.G. 5 mm, S2398, M11 - 8 mm, S2398, M16 - 1",
+    "candidates": [
+      "Service tools, Standard tools, Position, Range, Designation, Description, Part number, Hook spanner (FAG), Heat gun, Multimeter, Hexagon head driver, Screwdriver, Plastic hammer, Straight skid, Crimp gizers, 4 mm, 96777072, M.G. 5 mm, S2398, M11 - 8 mm, S2398, M16 - 1"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 7,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "All Ringopen-end spanners. Part number: 10 mm, 12 mm, 24 mm, 27 mm, 30 mm, 35 mm, 40 mm, 45 mm, 50 mm, 55 mm, 60 mm, 65 mm, 70 mm, 75 mm, 80 mm, 85 mm, 90 mm, 95 mm",
+      "All Ringopen-end spanners."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "7. Tightening torques and lubricants. 8. Electrical connection. 9. Table. 10. Figure. 11. Fig. 1. 12. Fig. 2. 13. Fig. 3. 14. Fig. 4. 15. Fig. 5. 16. Fig. 6. 17. Fig. 7. 18. Fig. 8",
+    "candidates": [
+      "7. Tightening torques and lubricants. 8. Electrical connection. 9. Table. 10. Figure. 11. Fig. 1. 12. Fig. 2. 13. Fig. 3. 14. Fig. 4. 15. Fig. 5. 16. Fig. 6. 17. Fig. 7. 18. Fig. 8"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "Fig. 6",
+    "box": [
+      0.06605041888581605,
+      0.10617572847851099,
+      0.4922016560530462,
+      0.3525926313604142
+    ],
+    "title": "Fig. 6 Torque table",
+    "quality": "accepted",
+    "caption": "Size of thread Property class 70-80 [Nm]",
+    "candidates": [
+      "Size of thread Property class 70-80 [Nm]"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "Fig. 7",
+    "box": [
+      0.06605041888581605,
+      0.3601425062165974,
+      0.49210081982011555,
+      0.8787689571425921
+    ],
+    "title": "Fig. 7 Power-lock® torque table",
+    "quality": "accepted",
+    "caption": "Description: Three lead screws. Torque 12 Nm. M06. DR200-30X55. M06. DR200-30X65. M06. DR200-60X65. M08. DR200-50X80. M08. DR200-60X90. M08. DR200-75",
+    "candidates": [
+      "Description: Three lead screws. Torque 12 Nm. M06. DR200-30X55. M06. DR200-30X65. M06. DR200-60X65. M08. DR200-50X80. M08. DR200-60X90. M08. DR200-75"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "Fig. 8",
+    "box": [
+      0.5090420250131302,
+      0.10161519900070516,
+      0.8177915941767332,
+      0.34461159604179037
+    ],
+    "title": "Fig. 8 Lead colours, 3-phase power cable.",
+    "quality": "accepted",
+    "caption": "Earth (green), W1 (black), V1 (white), U1 (red).",
+    "candidates": [
+      "Earth (green), W1 (black), V1 (white), U1 (red)."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "Fig. 9",
+    "box": [
+      0.5090420250131302,
+      0.34983372631661963,
+      0.8136909036075368,
+      0.5126398589435496
+    ],
+    "title": "Fig. 9 Lead colours, 6-phase power cable",
+    "quality": "accepted",
+    "caption": "Earth (green), W2 (black), V2 (white), U2 (red), W1 (black), V1 (white), U1 (red),",
+    "candidates": [
+      "Earth (green), W2 (black), V2 (white), U2 (red), W1 (black), V1 (white), U1 (red),"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "Fig. 10",
+    "box": [
+      0.5090420250131302,
+      0.5178622429274606,
+      0.910487378545168,
+      0.6493860095243839
+    ],
+    "title": "Fig. 10 Sensor cables",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Sensor cables.",
+      "Sensor cables."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 8,
+    "label": "Fig. 11",
+    "box": [
+      0.5094453699448529,
+      0.695700747383462,
+      0.9509243492318803,
+      0.9563686343666493
+    ],
+    "title": "Fig. 11 Measuring insulation of power cables",
+    "quality": "accepted",
+    "caption": "Warning The earth conductor is green and marked \"PE\". Insulation measurement. After installing the pump, make sure that the power cable insulation is intact. Make an insulation test between each of the phases (U, V, W) and (U, V, W) and PE. See fig. 11.",
+    "candidates": [
+      "Warning The earth conductor is green and marked \"PE\". Insulation measurement. After installing the pump, make sure that the power cable insulation is intact. Make an insulation test between each of the phases (U, V, W) and (U, V, W) and PE. See fig. 11."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 9,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "1. Sensor fault finding table.\n2. Multimeter connection.\n3. Fault finding table.",
+    "candidates": [
+      "1. Sensor fault finding table.\n2. Multimeter connection.\n3. Fault finding table."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 10,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "WO fault finding table. Multimaster connection. Wire connection. KPL 500-600.",
+    "candidates": [
+      "WO fault finding table. Multimaster connection. Wire connection. KPL 500-600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 10,
+    "label": "Fig. 12",
+    "box": [
+      0.06665546192842371,
+      0.528907359071129,
+      0.4678991494058561,
+      0.8565363578162114
+    ],
+    "title": "Fig. 12 Wire connection, KPL 500-600.",
+    "quality": "accepted",
+    "caption": "Figure 12 shows a wire connection diagram for KPL 500-600.",
+    "candidates": [
+      "Figure 12 shows a wire connection diagram for KPL 500-600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 10,
+    "label": "Fig. 13",
+    "box": [
+      0.4972336200105042,
+      0.06080050253245157,
+      0.9179832137933298,
+      0.8029490128832022
+    ],
+    "title": "Fig. 13 How to join cables, KPL 500-600",
+    "quality": "accepted",
+    "caption": "Fig. 13 How to join cables, KPL 500-600",
+    "candidates": [
+      "Fig. 13 How to join cables, KPL 500-600"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 11,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Symbols used in the wiring diagrams.",
+    "candidates": [
+      "Symbols used in the wiring diagrams."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 11,
+    "label": "Fig. 14",
+    "box": [
+      0.06746218384814863,
+      0.05928739062963925,
+      0.4768739331670168,
+      0.2707169412717117
+    ],
+    "title": "Fig. 14 Terminal board, low voltage",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "TM094 297414",
+      "TM094 297414"
+    ],
+    "geometry": {
+      "count": 3,
+      "orientation": "horizontal",
+      "rows": [
+        3
+      ],
+      "description": "3 large circular outlines in a horizontal row",
+      "strip_side": null,
+      "centres": [
+        [
+          0.41124,
+          0.15701
+        ],
+        [
+          0.34474,
+          0.15701
+        ],
+        [
+          0.27824,
+          0.15701
+        ]
+      ]
+    }
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 11,
+    "label": "Fig. 15",
+    "box": [
+      0.04628403607536765,
+      0.28156532414452196,
+      0.47778151055344015,
+      0.502949186855144
+    ],
+    "title": "Fig. 15 Terminal board, high voltage",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Terminal board, high voltage",
+      "TM06 250 4514 5414 250 4514 5414"
+    ],
+    "geometry": {
+      "count": 6,
+      "orientation": "rows",
+      "rows": [
+        3,
+        3
+      ],
+      "description": "6 large circular outlines in 2 staggered rows of 3",
+      "strip_side": "left",
+      "centres": [
+        [
+          0.3585,
+          0.36464
+        ],
+        [
+          0.4078,
+          0.36464
+        ],
+        [
+          0.30925,
+          0.36464
+        ],
+        [
+          0.38315,
+          0.39787
+        ],
+        [
+          0.43246,
+          0.39787
+        ],
+        [
+          0.33388,
+          0.39787
+        ]
+      ]
+    }
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 12,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Control cable L1 L2 L3 PE. Direct-online-starting (DOL) three power cables.",
+    "candidates": [
+      "Control cable L1 L2 L3 PE. Direct-online-starting (DOL) three power cables."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 12,
+    "label": "Fig. 16",
+    "box": [
+      0.08037015770663734,
+      0.08857476966114905,
+      0.43493390764508927,
+      0.4581986379736676
+    ],
+    "title": "Fig. 16 Direct-online-starting (DOL), one power cable",
+    "quality": "accepted",
+    "caption": "Direct-online-starting (DOL), one power cable",
+    "candidates": [
+      "Direct-online-starting (DOL), one power cable"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 12,
+    "label": "Fig. 17",
+    "box": [
+      0.08037015770663734,
+      0.474085501990239,
+      0.44047405339088763,
+      0.8449916522463257
+    ],
+    "title": "Fig. 17 Direct-online-starting (DOL), two power cables",
+    "quality": "accepted",
+    "caption": "Direct-online-starting (DOL), two power cables",
+    "candidates": [
+      "Direct-online-starting (DOL), two power cables"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 12,
+    "label": "Fig. 18",
+    "box": [
+      0.523462683413209,
+      0.08622324891441509,
+      0.8936825022977941,
+      0.4588392896493653
+    ],
+    "title": "Fig. 18 Direct-online-starting (DOL), three power cables",
+    "quality": "accepted",
+    "caption": "Control cable L1 L2 L3 PE",
+    "candidates": [
+      "Control cable L1 L2 L3 PE"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 12,
+    "label": "Fig. 19",
+    "box": [
+      0.523462683413209,
+      0.4748693543205352,
+      0.8530317034040179,
+      0.8476993805439059
+    ],
+    "title": "Fig. 19 Star-delta starting (Y/D), one power cable",
+    "quality": "accepted",
+    "caption": "Control cable L1 L2 L3 PE",
+    "candidates": [
+      "Control cable L1 L2 L3 PE"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 13,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Sensor cables. Fig 20. Standard sensor connection, SM 113 outside the pump. See also Fig 115. Fig 21. FPV sensor connection, SM 113 outside the pump. See also Fig 116.",
+    "candidates": [
+      "Sensor cables. Fig 20. Standard sensor connection, SM 113 outside the pump. See also Fig 115. Fig 21. FPV sensor connection, SM 113 outside the pump. See also Fig 116."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 13,
+    "label": "Fig. 20",
+    "box": [
+      0.08037015770663734,
+      0.18551070333376632,
+      0.917445386357668,
+      0.28646466397899345
+    ],
+    "title": "Fig. 20 Standard sensor connection, SM 113 outside the pump. See also fig. 115.",
+    "quality": "accepted",
+    "caption": "Standard sensor connection, SM 113 outside the pump. See also fig. 115.",
+    "candidates": [
+      "Standard sensor connection, SM 113 outside the pump. See also fig. 115."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 13,
+    "label": "Fig. 21",
+    "box": [
+      0.0803701192391019,
+      0.42670308382664046,
+      0.757154653853729,
+      0.49511037359894594
+    ],
+    "title": "Fig. 21 FPV sensor connection, SM 113 outside the pump. See also fig. 116.",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 21.",
+      "Fig. 21."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 13,
+    "label": "Fig. 22",
+    "box": [
+      0.0803701192391019,
+      0.495830110019856,
+      0.7752605021500788,
+      0.7239231281778875
+    ],
+    "title": "Fig. 22 Standard sensor connection, SM 113 inside the pump. See also fig. 117.",
+    "quality": "accepted",
+    "caption": "Standard sensor connection, SM 113 inside the pump. See also fig. 117.",
+    "candidates": [
+      "Standard sensor connection, SM 113 inside the pump. See also fig. 117."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 13,
+    "label": "Fig. 23",
+    "box": [
+      0.08037145278033088,
+      0.7257188085705537,
+      0.7762689157694328,
+      0.9541603505186683
+    ],
+    "title": "Fig. 23 FPV sensor connection, SM 113 inside the pump. See also fig. 118.",
+    "quality": "accepted",
+    "caption": "FIG. 23 FPV sensor connection, SM 113 inside the pump. See also fig. 118.",
+    "candidates": [
+      "FIG. 23 FPV sensor connection, SM 113 inside the pump. See also fig. 118."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 14,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "9. Pump protection.",
+      "9. Pump protection."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 14,
+    "label": "Fig. 24",
+    "box": [
+      0.06605041888581605,
+      0.09427554024086995,
+      0.49159663865546216,
+      0.7053242228093453
+    ],
+    "title": "Fig. 24 Switches and sensors of KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Sensor Type Standard FPV (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty) (Qty",
+      "Fig. 24."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 14,
+    "label": "Fig. 25",
+    "box": [
+      0.5090420250131302,
+      0.04313540062258759,
+      0.9180504037552522,
+      0.4800039549621437
+    ],
+    "title": "Fig. 25 Switches and sensors of KWM",
+    "quality": "accepted",
+    "caption": "SWITCHES AND SENSORS OF KWM",
+    "candidates": [
+      "SWITCHES AND SENSORS OF KWM"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 15,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "10. Service Information:\n- Warning: Before starting work on the pump, make sure that all rotating parts have stopped moving.\n- 10.1. Service:\n- Service:\n- 10.2. Inspection:\n- 10.3. Inspection:\n- 10.4. Inspection:\n- 10.5. Inspection:\n- 10.6. Inspection:\n- 10.7.",
+    "candidates": [
+      "10. Service Information:\n- Warning: Before starting work on the pump, make sure that all rotating parts have stopped moving.\n- 10.1. Service:\n- Service:\n- 10.2. Inspection:\n- 10.3. Inspection:\n- 10.4. Inspection:\n- 10.5. Inspection:\n- 10.6. Inspection:\n- 10.7."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 16,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Oil level and oil condition. 10.5 oil check and oil change. 10.6 oil level and oil condition. 10.7 oil level and oil condition. 10.8 oil level and oil condition. 10.9 oil level and oil condition. 11.0 oil level and oil condition. 11.1 oil level and oil condition. 11.2 oil level and oil condition. 11.3 oil",
+      "Oil to be used."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 16,
+    "label": "Fig. 26",
+    "box": [
+      0.06605041888581605,
+      0.6034203753618617,
+      0.9112471893054097,
+      0.8980794802414267
+    ],
+    "title": "Fig. 26 Sectional view of pump showing oil plugs",
+    "quality": "accepted",
+    "caption": "Column pipe diameter KPL, KWM, DN 500, DN 600, DN 700, DN 800, DN 900, DN 1000, DN 1200, DN 1400, DN 1500, DN 1600, DN 1800.",
+    "candidates": [
+      "Column pipe diameter KPL, KWM, DN 500, DN 600, DN 700, DN 800, DN 900, DN 1000, DN 1200, DN 1400, DN 1500, DN 1600, DN 1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 17,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Fig. 27. Drain and filling pipes for oil change. KPL 600-1600.",
+    "candidates": [
+      "Warning: When loosening plug A of the oil chamber, note that the oil has been fully equalized. Do not remove the screw until the pressure has been equalized. Do not remove the screw until the pressure has been equalized. Do not remove the screw until the pressure has been equalized. Do not remove the screw until the pressure has been equalized. Do not remove the screw until the pressure has been equalized. Do not remove the screw until the pressure has been equalized.",
+      "Fig. 27. Drain and filling pipes for oil change. KPL 600-1600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 17,
+    "label": "Fig. 27",
+    "box": [
+      0.07117483315347624,
+      0.29712823790779025,
+      0.4958623293067227,
+      0.6013593877579424
+    ],
+    "title": "Fig. 27 Drain and filling pipes for oil change, KPL 500-600.",
+    "quality": "accepted",
+    "caption": "Drain and filling pipes for oil change.",
+    "candidates": [
+      "Drain and filling pipes for oil change."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 17,
+    "label": "Fig. 28",
+    "box": [
+      0.5113613609506302,
+      0.06161165577215707,
+      0.9127058782497374,
+      0.39763338718731445
+    ],
+    "title": "Fig. 28 Drain and filling pipes, KPL 650 and KWM 600.",
+    "quality": "accepted",
+    "caption": "Drain and filling pipes, KPL 650 and KWM 600.",
+    "candidates": [
+      "Drain and filling pipes, KPL 650 and KWM 600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 17,
+    "label": "Fig. 29",
+    "box": [
+      0.5037983357405462,
+      0.48270784137934236,
+      0.9289412298122374,
+      0.6955660641051811
+    ],
+    "title": "Fig. 29 Pipe connection, column 700-800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "TM09 2584 4414",
+      "TM09 2584 4414."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 17,
+    "label": "Fig. 30",
+    "box": [
+      0.5138823693539916,
+      0.7008551010892963,
+      0.9129075507155987,
+      0.9416230625324747
+    ],
+    "title": "Fig. 30 Pipe connection, column 900-1800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Pipe connection, column 900-1800",
+      "Pipe connection, column 900-1800"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 18,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "11. Power-lock**\n2. **Mutating**\n3. **Mutating**\n4. **Mutating**\n5. **Mutating**\n6. **Mutating**\n7. **Mutating**\n8. **Mutating**\n9. **Mutating**\n10. **Mutating**\n11. **Mutating**\n12. **Mutating**",
+      "Fig. 38."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 18,
+    "label": "Fig. 31",
+    "box": [
+      0.06786554801363905,
+      0.33950011917078016,
+      0.4460168149290966,
+      0.5534003250955686
+    ],
+    "title": "Fig. 31 MxxDR200",
+    "quality": "accepted",
+    "caption": "Might be deformation or wrong assembly.",
+    "candidates": [
+      "Might be deformation or wrong assembly."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 18,
+    "label": "Fig. 32",
+    "box": [
+      0.06605041888581605,
+      0.7004085731053296,
+      0.5097411596474527,
+      0.8946581770292087
+    ],
+    "title": "Fig. 32 MxxDR400",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 32 MxxDR400",
+      "Bottom ring."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 18,
+    "label": "Fig. 33",
+    "box": [
+      0.5090420250131302,
+      0.03951190939425289,
+      0.9410016741071429,
+      0.19347209432062798
+    ],
+    "title": "Fig. 33 Sectional view Power-lock® DR200 / DR400",
+    "quality": "accepted",
+    "caption": "Fig. 33 Sectional view Power-lock® DR200 / DR400",
+    "candidates": [
+      "Fig. 33 Sectional view Power-lock® DR200 / DR400"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 18,
+    "label": "Fig. 34",
+    "box": [
+      0.522252084427521,
+      0.4208788656565469,
+      0.9068570689994748,
+      0.7250639491862753
+    ],
+    "title": "Fig. 34 Example of tightening sequence.",
+    "quality": "accepted",
+    "caption": "Fig. 34 shows a tightening sequence.",
+    "candidates": [
+      "Fig. 34 shows a tightening sequence."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 18,
+    "label": "Fig. 35",
+    "box": [
+      0.5234622730928309,
+      0.7303563206326084,
+      0.8592013318999475,
+      0.9201000512637322
+    ],
+    "title": "Fig. 35 Tool for keeping propeller/impeller in place",
+    "quality": "accepted",
+    "caption": "Tool for keeping propeller/impeller in place",
+    "candidates": [
+      "Tool for keeping propeller/impeller in place"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 19,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "12. Dismantling KPL 500-800, KWM 600-700.",
+      "12. Dismantling KPL 500-800, KWM 600-700."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 19,
+    "label": "Fig. 36",
+    "box": [
+      0.0803697473862592,
+      0.06738004888321611,
+      0.8561882980731355,
+      0.44252195380928966
+    ],
+    "title": "Fig. 36 Assembly order, column pipe diameter 500 to 800",
+    "quality": "accepted",
+    "caption": "Assembly order, column pipe diameter 500 to 800.",
+    "candidates": [
+      "1 2 3 4 5 6 7 8 9",
+      "Assembly order, column pipe diameter 500 to 800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 20,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "12.2 Removing the power cable/sensor cable. 12.3 Removing the cable clamps. 12.4 Exploded views. 12.5 Fig. 38. 12.6 Fig. 39. 12.7 Fig. 38. 12.8 Fig. 39. 12.9 Fig. 38. 12.10 Fig. 39.",
+    "candidates": [
+      "12.2 Removing the power cable/sensor cable. 12.3 Removing the cable clamps. 12.4 Exploded views. 12.5 Fig. 38. 12.6 Fig. 39. 12.7 Fig. 38. 12.8 Fig. 39. 12.9 Fig. 38. 12.10 Fig. 39."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 20,
+    "label": "Fig. 37",
+    "box": [
+      0.0453781512605042,
+      0.26822269104438834,
+      0.5,
+      0.30922077387358965
+    ],
+    "title": "Fig. 37 Cable clamps.",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Cable clamps.",
+      "Cable clamps."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 20,
+    "label": "Fig. 38",
+    "box": [
+      0.06605041888581605,
+      0.4700475044884761,
+      0.466105844193146,
+      0.634496040978511
+    ],
+    "title": "Fig. 38 Cable entry, power cable",
+    "quality": "accepted",
+    "caption": "Fig. 38 Cable entry, power cable.",
+    "candidates": [
+      "Cable entry, power cable.",
+      "Fig. 38 Cable entry, power cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 20,
+    "label": "Fig. 39",
+    "box": [
+      0.06605041888581605,
+      0.6397862377755715,
+      0.4565865140001313,
+      0.8042349554863791
+    ],
+    "title": "Fig. 39 Cable entry, sensor cable",
+    "quality": "accepted",
+    "caption": "The diagram shows a cable entry, sensor cable.",
+    "candidates": [
+      "The diagram shows a cable entry, sensor cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 20,
+    "label": "Fig. 40",
+    "box": [
+      0.5091428612460609,
+      0.49815629610256457,
+      0.9199663947610294,
+      0.8212640540333656
+    ],
+    "title": "Fig. 40 Top cover details, KPL 500-600.",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Top cover details, KPL 500-600.",
+      "Top cover details."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Fig. 44 Suction casing, KPM, medium head.",
+    "candidates": [
+      "1. Remove the cables from the motor top cover.\n2. Remove the screws on the lifting arm.\n3. Remove the screws on the lifting arm.\n4. Remove the screws on the lifting arm.\n5. Remove the screws on the lifting arm.\n6. Remove the screws on the lifting arm.\n7. Remove the screws on the lifting arm.\n8. Remove the screws on the lifting arm.\n9. Remove the screws on the lifting arm.",
+      "Fig. 44 Suction casing, KPM, medium head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "Fig. 41",
+    "box": [
+      0.0707899141712349,
+      0.04313540062258759,
+      0.4721344763491334,
+      0.24912528357426514
+    ],
+    "title": "Fig. 41 Position of sensors, KPL 500-600",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Position of sensors, KPL 500-600",
+      "Position of sensors."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "Fig. 42",
+    "box": [
+      0.0694789918530889,
+      0.41131707778169535,
+      0.4711260627297794,
+      0.702332412828459
+    ],
+    "title": "Fig. 42 Top cover details, KPL, KWM 650-1800",
+    "quality": "accepted",
+    "caption": "Top cover details, KPL, KWM 650-1800",
+    "candidates": [
+      "Top cover details, KPL, KWM 650-1800"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "Fig. 43",
+    "box": [
+      0.06988235601857931,
+      0.7076247117864831,
+      0.4712268989627101,
+      0.9250161358976025
+    ],
+    "title": "Fig. 43 Position of sensors KPL, KWM 650-1800",
+    "quality": "accepted",
+    "caption": "Position of sensors KPL, KWM 650-1800",
+    "candidates": [
+      "Position of sensors KPL, KWM 650-1800"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "Fig. 44",
+    "box": [
+      0.5127731195017069,
+      0.14410922306450416,
+      0.914521033022584,
+      0.30962554859152314
+    ],
+    "title": "Fig. 44 Suction casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Suction casing, KPL",
+      "Suction casing, KPL"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "Fig. 45",
+    "box": [
+      0.5145882229845063,
+      0.31491683271322,
+      0.9163360852153362,
+      0.5053023748329869
+    ],
+    "title": "Fig. 45 Suction casing, KWM, medium head",
+    "quality": "accepted",
+    "caption": "Suction casing, KWM, medium head.",
+    "candidates": [
+      "Suction casing, KWM, medium head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 21,
+    "label": "Fig. 46",
+    "box": [
+      0.5136806968881302,
+      0.5107838682777242,
+      0.91542855911896,
+      0.6729742852072818
+    ],
+    "title": "Fig. 46 Suction casing, KWM, high head",
+    "quality": "accepted",
+    "caption": "Diagram of suction casing for KWM, high head.",
+    "candidates": [
+      "Diagram of suction casing for KWM, high head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "1. Removing the propellerimpleter\n2. Locking and removing the propellers\n3. Lifting the propellers\n4. Removing the propellers\n5. Removing the propellers\n6. Removing the propellers\n7. Removing the propellers\n8. Removing the propellers\n9. Removing the propellers\n10. Removing the propellers\n11. Removing the propellers\n12. Removing the propellers\n13. Removing the prop",
+      "Fig. 48 Propeller: KPL 700-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "Fig. 47",
+    "box": [
+      0.07058823529411765,
+      0.20245129365535927,
+      0.4723360975249475,
+      0.3927117209536446
+    ],
+    "title": "Fig. 47 Propeller, KPL 500-650",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Propeller, KPL 500-650",
+      "Propeller."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "Fig. 48",
+    "box": [
+      0.07058823529411765,
+      0.508602151395023,
+      0.4723360975249475,
+      0.7210021392749777
+    ],
+    "title": "Fig. 48 Propeller, KPL 700-1800",
+    "quality": "accepted",
+    "caption": "A diagram of a propeller is shown.",
+    "candidates": [
+      "A diagram of a propeller is shown."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "Fig. 49",
+    "box": [
+      0.06615126153000263,
+      0.7267695990990573,
+      0.4677983131729254,
+      0.9077720370258685
+    ],
+    "title": "Fig. 49 Impeller, KWM, medium head",
+    "quality": "accepted",
+    "caption": "The diagram shows a medium head impeller, labeled KWM.",
+    "candidates": [
+      "The diagram shows a medium head impeller, labeled KWM."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "Fig. 50",
+    "box": [
+      0.5154958003709296,
+      0.04313540062258759,
+      0.9172437138918067,
+      0.22404244393464223
+    ],
+    "title": "Fig. 50 Impeller, KWM, high head",
+    "quality": "accepted",
+    "caption": "The diagram shows a high-head impeller, KWM, with a length of 67a.",
+    "candidates": [
+      "The diagram shows a high-head impeller, KWM, with a length of 67a."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "Fig. 51",
+    "box": [
+      0.5127731195017069,
+      0.3847268437546392,
+      0.914521033022584,
+      0.5571079208845198
+    ],
+    "title": "Fig. 51 Shaft seal locks",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 51 Shaft seal locks",
+      "Fig. 51 Shaft seal locks."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 22,
+    "label": "Fig. 52",
+    "box": [
+      0.5136806968881302,
+      0.562517832124035,
+      0.91542855911896,
+      0.7775113429706056
+    ],
+    "title": "Fig. 52 Shaft seal, KPL 500",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "52 Shaft seal, KPL 500",
+      "Shaft seal, KPL 500."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 23,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "1. Remove the rotor with bearings.\n2. Mount an eyeball in the drive end of the shaft and lift it in a crane.\n3. Remove the shaft seal (pos. 105).\n4. Remove the shaft seal (pos. 105).\n5. Remove the shaft seal (pos. 105).\n6. Remove the shaft seal (pos. 105).\n7. Remove the shaft seal (",
+    "candidates": [
+      "1. Remove the rotor with bearings.\n2. Mount an eyeball in the drive end of the shaft and lift it in a crane.\n3. Remove the shaft seal (pos. 105).\n4. Remove the shaft seal (pos. 105).\n5. Remove the shaft seal (pos. 105).\n6. Remove the shaft seal (pos. 105).\n7. Remove the shaft seal ("
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 23,
+    "label": "Fig. 53",
+    "box": [
+      0.06978151337439273,
+      0.19140139328329128,
+      0.4714285714285714,
+      0.38843708536687205
+    ],
+    "title": "Fig. 53 Shaft seal, KPL, KWM 600-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows a shaft seal, KPL, KWM 600-1800.",
+    "candidates": [
+      "The diagram shows a shaft seal, KPL, KWM 600-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 23,
+    "label": "Fig. 54",
+    "box": [
+      0.08037018335166098,
+      0.5504988355478029,
+      0.478846548384979,
+      0.8384377667569775
+    ],
+    "title": "Fig. 54 Turbulence optimiser and discharge casing protector",
+    "quality": "accepted",
+    "caption": "Turbulence optimiser and discharge casing protector.",
+    "candidates": [
+      "117c",
+      "Turbulence optimiser and discharge casing protector."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 23,
+    "label": "Fig. 55",
+    "box": [
+      0.5127731195017069,
+      0.14045131801143113,
+      0.914521033022584,
+      0.33057706203143555
+    ],
+    "title": "Fig. 55 Discharge casing, KWM",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Diagram.",
+      "Figure 55."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 23,
+    "label": "Fig. 56",
+    "box": [
+      0.5136806968881302,
+      0.32548932508165085,
+      0.91542855911896,
+      0.49896167746065917
+    ],
+    "title": "Fig. 56 Discharge casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Discharge casing, KPL",
+      "Figure 56."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 24,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "12.1 Removing the lower bearings. 12.2 Removing the upper bearing and bearing bracket. 12.3 Loosening the cable gland 155. 12.4 Loosening the cable gland 155. 12.5 Loosening the cable gland 155. 12.6 Loosening the cable gland 155. 12.7 Loosening the cable gland 1",
+    "candidates": [
+      "12.1 Removing the lower bearings. 12.2 Removing the upper bearing and bearing bracket. 12.3 Loosening the cable gland 155. 12.4 Loosening the cable gland 155. 12.5 Loosening the cable gland 155. 12.6 Loosening the cable gland 155. 12.7 Loosening the cable gland 1"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 24,
+    "label": "Fig. 57",
+    "box": [
+      0.07058823529411765,
+      0.16952492901944774,
+      0.4723360975249475,
+      0.40126294931153506
+    ],
+    "title": "Fig. 57 Lower bearing, KPL 500-800, KWM 600-700",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "184 521 288 172 60 182 523 55",
+      "Lower bearing, KPL 500-800, KWM 600-700."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 24,
+    "label": "Fig. 58",
+    "box": [
+      0.523462683413209,
+      0.24541569435681412,
+      0.8960671817555147,
+      0.45962444676922504
+    ],
+    "title": "Fig. 58 Upper bearing, KPL 500-800, KWM 600-700",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Upper bearing, KPL 500-800, KWM 600-700.",
+      "Upper bearing, KPL 500-800, KWM 600-700."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 25,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Assembling KPL 500-800, KWM 600-700. Make sure the WIO sensor is placed correctly in relation to the direction of rotation. Make sure the cable gland is correctly connected to the WIO sensor. Make sure the cable gland is correctly connected to the WIO sensor. Make sure the cable gland is correctly connected to the WIO sensor. Make sure the cable gland is correctly connected to the WIO sensor. Make sure",
+      "FIG. 60."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 25,
+    "label": "Fig. 59",
+    "box": [
+      0.07058823529411765,
+      0.6608551097878934,
+      0.4723360975249475,
+      0.8925945798461624
+    ],
+    "title": "Fig. 59 Lower bearing, KPL 500-800, KWM 600-700",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "184 521 288 172 60 182b 523a 55",
+      "Lower bearing, KPL 500-800, KWM 600-700."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 25,
+    "label": "Fig. 60",
+    "box": [
+      0.5091428612460609,
+      0.04539188919611045,
+      0.9152268866530987,
+      0.26373450489904987
+    ],
+    "title": "Fig. 60 Correct position of the WIO sensor",
+    "quality": "accepted",
+    "caption": "Note: Make sure the WIO sensor is placed correctly in relation to the direction of rotation. See fig. 60.",
+    "candidates": [
+      "Note: Make sure the WIO sensor is placed correctly in relation to the direction of rotation. See fig. 60."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 26,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Mounting the shaft seal. Engage the shaft seals. Push the shaft seals onto the shaft. Disengage the shaft seals. Lubricate the shaft seals.",
+    "candidates": [
+      "Mounting the shaft seal. Engage the shaft seals. Push the shaft seals onto the shaft. Disengage the shaft seals. Lubricate the shaft seals."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 26,
+    "label": "Fig. 61",
+    "box": [
+      0.06605041888581605,
+      0.13211400265365203,
+      0.4712268989627101,
+      0.4885557269823523
+    ],
+    "title": "Fig. 61 KPL 500 seal bracket",
+    "quality": "accepted",
+    "caption": "Note: Make sure the shaft seal is engaged with the seal bracket. See fig. 61.",
+    "candidates": [
+      "Note: Make sure the shaft seal is engaged with the seal bracket. See fig. 61."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 26,
+    "label": "Fig. 62",
+    "box": [
+      0.07058823529411765,
+      0.6133253953802331,
+      0.4723360975249475,
+      0.828175886792978
+    ],
+    "title": "Fig. 62 Shaft seal, KPL 500",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "105b.",
+      "Shaft seal, KPL 500."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 26,
+    "label": "Fig. 63",
+    "box": [
+      0.5127731195017069,
+      0.04532070567658848,
+      0.9106890510110294,
+      0.21442288287744954
+    ],
+    "title": "Fig. 63 Shaft seal locks",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 63 Shaft seal locks.",
+      "Fig. 63 Shaft seal locks."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 26,
+    "label": "Fig. 64",
+    "box": [
+      0.5127731195017069,
+      0.4202137854206873,
+      0.914521033022584,
+      0.6119054943818661
+    ],
+    "title": "Fig. 64 Shaft seal, column 600-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows a shaft seal, column 600-1800.",
+    "candidates": [
+      "The diagram shows a shaft seal, column 600-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 27,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "13.5 Mounting the propeller/implement. 110.1 Mount the intermediate ring (p. 110). 110.2 Mount the intermediate ring (p. 110). 110.3 Mount the intermediate ring (p. 110). 110.4 Mount the intermediate ring (p. 110). 110.5 Mount the intermediate ring (p. 1",
+      "Fig. 65."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 27,
+    "label": "Fig. 65",
+    "box": [
+      0.0803699781914719,
+      0.14266032674250298,
+      0.3377238297662815,
+      0.3367018892193067
+    ],
+    "title": "Fig. 65 Mounting of propeller/impeller",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Mounting of propeller/impeller",
+      "Mounting of propeller/impeller"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 27,
+    "label": "Fig. 66",
+    "box": [
+      0.07058823529411765,
+      0.43361879471078907,
+      0.4723360975249475,
+      0.6460377745277242
+    ],
+    "title": "Fig. 66 Propeller, KPL 700-1800",
+    "quality": "accepted",
+    "caption": "A diagram of a propeller is shown.",
+    "candidates": [
+      "A diagram of a propeller is shown."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 27,
+    "label": "Fig. 67",
+    "box": [
+      0.5092436974789916,
+      0.2930878482918275,
+      0.9108907234768907,
+      0.47408967006801145
+    ],
+    "title": "Fig. 67 Impeller, KWM, medium head",
+    "quality": "accepted",
+    "caption": "The diagram shows a medium head impeller, KWM.",
+    "candidates": [
+      "The diagram shows a medium head impeller, KWM."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 27,
+    "label": "Fig. 68",
+    "box": [
+      0.5154958003709296,
+      0.47938240395589,
+      0.9172437138918067,
+      0.6602179375510318
+    ],
+    "title": "Fig. 68 Impeller, KWM, high head",
+    "quality": "accepted",
+    "caption": "Fig. 68 Impeller, KWM, high head",
+    "candidates": [
+      "The diagram shows a high-head impeller for a centrifugal pump. The impeller is shown in cross-section. The impeller is shown in a cross-section. The impeller is shown in a cross-section. The impeller is shown in a cross-section. The impeller is shown in a cross-section. The impeller is shown in a cross-section. The impeller is shown in a cross-section. The impeller is shown in a cross-section",
+      "Fig. 68 Impeller, KWM, high head"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 28,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Mount the suction casing and the wear ring. 1. Place the suction casing (pos. 12a) on two wooden boards. 2. Insert the new threaded holes and mount the set screws (pos. 46a) and tighten them according to section 7. 3. Tighten the suction casings (pos. 12b) and tighten them according to section 7. 4. Mount the screws (pos. 26a)",
+    "candidates": [
+      "Mount the suction casing and the wear ring. 1. Place the suction casing (pos. 12a) on two wooden boards. 2. Insert the new threaded holes and mount the set screws (pos. 46a) and tighten them according to section 7. 3. Tighten the suction casings (pos. 12b) and tighten them according to section 7. 4. Mount the screws (pos. 26a)"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 28,
+    "label": "Fig. 69",
+    "box": [
+      0.06978151337439273,
+      0.20615196681079276,
+      0.4714285714285714,
+      0.37169040127208286
+    ],
+    "title": "Fig. 69 Suction casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Suction casing, KPL",
+      "Suction casing, KPL"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 28,
+    "label": "Fig. 70",
+    "box": [
+      0.07149579985802915,
+      0.37698335262488863,
+      0.4732436749113708,
+      0.5673672275135466
+    ],
+    "title": "Fig. 70 Suction casing, KWM, medium head",
+    "quality": "accepted",
+    "caption": "Suction casing, KWM, medium head.",
+    "candidates": [
+      "Suction casing, KWM, medium head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 28,
+    "label": "Fig. 71",
+    "box": [
+      0.07058823529411765,
+      0.5729216441972239,
+      0.4723360975249475,
+      0.7351102489190543
+    ],
+    "title": "Fig. 71 Suction casing, KWM, high head",
+    "quality": "accepted",
+    "caption": "Suction casing, KWM, high head.",
+    "candidates": [
+      "Suction casing, KWM, high head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 28,
+    "label": "Fig. 72",
+    "box": [
+      0.5138823693539916,
+      0.11204278723927405,
+      0.9152268866530987,
+      0.31803296014418797
+    ],
+    "title": "Fig. 72 Position of sensors, KPL 500-600",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Position of sensors, KPL 500-600",
+      "Position of sensors."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 28,
+    "label": "Fig. 73",
+    "box": [
+      0.5129747919675682,
+      0.32332540407883015,
+      0.914218524323792,
+      0.5407166832133313
+    ],
+    "title": "Fig. 73 Position of sensors, column 650-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows the position of sensors, a column, and a number of other objects.",
+    "candidates": [
+      "The diagram shows the position of sensors, a column, and a number of other objects."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 29,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL 500-600. Mounting the motor top cover. Lubricate the cable. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth. Connect the cable to the earth",
+      "Fig. 74."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 29,
+    "label": "Fig. 74",
+    "box": [
+      0.4962252063911502,
+      0.3660118846032512,
+      0.9109007763261555,
+      0.793471456423508
+    ],
+    "title": "Fig. 74 Joining of wires, KPL 500, 600.",
+    "quality": "accepted",
+    "caption": "Fig. 74 Joining of wires, KPL 500, 600.",
+    "candidates": [
+      "X4.",
+      "Fig. 74 Joining of wires, KPL 500, 600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 30,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Mount the cable entry in a vice. Mount the lower cable so the tensioner seal (seal pad) is in place. Mount the upper cable so the tensioner seal (seal pad) is in place. Connect the stator wires to the terminal board. Connect the O-ring-grip cable to the terminal board. Connect the O-ring-grip cable to the O-ring-grip cable. Connect the O-ring-grip cable to the O-",
+    "candidates": [
+      "Mount the cable entry in a vice. Mount the lower cable so the tensioner seal (seal pad) is in place. Mount the upper cable so the tensioner seal (seal pad) is in place. Connect the stator wires to the terminal board. Connect the O-ring-grip cable to the terminal board. Connect the O-ring-grip cable to the O-ring-grip cable. Connect the O-ring-grip cable to the O-"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 30,
+    "label": "Fig. 75",
+    "box": [
+      0.06605041888581605,
+      0.03733254838159702,
+      0.4768739331670168,
+      0.3443984079247699
+    ],
+    "title": "Fig. 75 Top cover details, column 500-600.",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Top cover details, column 500-600.",
+      "Top cover details, column 500-600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 30,
+    "label": "Fig. 76",
+    "box": [
+      0.07290756482036174,
+      0.6228265830286891,
+      0.4745545972295168,
+      0.9240184792996585
+    ],
+    "title": "Fig. 76 Top cover details, column 650-1800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Top cover details, column 650-1800",
+      "Top cover details, column 650-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 30,
+    "label": "Fig. 77",
+    "box": [
+      0.5234625295430673,
+      0.34840853367168945,
+      0.9251983899028361,
+      0.6363468124860823
+    ],
+    "title": "Fig. 77 Turbulence optimiser and discharge casing protector.",
+    "quality": "accepted",
+    "caption": "Turbulence optimiser and discharge casing protector.",
+    "candidates": [
+      "Turbulence optimiser and discharge casing protector."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 31,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Assembling KPL 900-1800, KWIP 800-1600.",
+      "14. Dismantling KPL 900-1800, KWIP 800-1600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 31,
+    "label": "Fig. 78",
+    "box": [
+      0.0803697473862592,
+      0.08105584731294536,
+      0.8787647920496323,
+      0.5773437934929855
+    ],
+    "title": "Fig. 78 Assembly order column 900 to 1800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "UNKNOWN",
+      "FIG. 78."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 32,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Removing the power cable/sensor cable.",
+    "candidates": [
+      "14.2 Removing the power cable/sensor cable. 14.3 Removing the cable entry. 14.4 Removing the terminal board. 14.5 Removing the terminal board. 14.6 Removing the terminal board. 14.7 Removing the terminal board. 14.8 Removing the terminal board. 14.9 Removing the terminal board. 14.10 Removing the terminal board. 14.11",
+      "Removing the power cable/sensor cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 32,
+    "label": "Fig. 79",
+    "box": [
+      0.0453781512605042,
+      0.25632228534182006,
+      0.5,
+      0.30123981104327496
+    ],
+    "title": "Fig. 79 Cable clamps.",
+    "quality": "accepted",
+    "caption": "2 power cables 1 control cable 1 control cable.",
+    "candidates": [
+      "2 power cables 1 control cable 1 control cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 32,
+    "label": "Fig. 80",
+    "box": [
+      0.06605041888581605,
+      0.3908075980505864,
+      0.4661024590500263,
+      0.555255047215985
+    ],
+    "title": "Fig. 80 Cable entry, power cable",
+    "quality": "accepted",
+    "caption": "The diagram shows a cable entry, power cable.",
+    "candidates": [
+      "The diagram shows a cable entry, power cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 32,
+    "label": "Fig. 81",
+    "box": [
+      0.06605041888581605,
+      0.5605463313376818,
+      0.4565831288570116,
+      0.7249939979680077
+    ],
+    "title": "Fig. 81 Cable entry, sensor cable",
+    "quality": "accepted",
+    "caption": "The diagram shows a cable entry, sensor cable.",
+    "candidates": [
+      "The diagram shows a cable entry, sensor cable."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 32,
+    "label": "Fig. 82",
+    "box": [
+      0.5125714470358456,
+      0.5700058382084138,
+      0.914218524323792,
+      0.8610266461225133
+    ],
+    "title": "Fig. 82 Top cover details, column 650-1800",
+    "quality": "accepted",
+    "caption": "Fig. 82 Top cover details, column 650-1800.",
+    "candidates": [
+      "Top cover details, column 650-1800",
+      "Fig. 82 Top cover details, column 650-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Suction casing, KPL, KWM, head, 14.6 Removing the wear ring, 14.7 Removing the propellers, 14.8 Removing the screws, 14.9 Removing the screws, 14.10 Removing the screws, 14.11 Removing the screws, 14.12 Removing the screws, 14.13 Removing the screws, 14.14 Removing the screws",
+    "candidates": [
+      "Suction casing, KPL, KWM, head, 14.6 Removing the wear ring, 14.7 Removing the propellers, 14.8 Removing the screws, 14.9 Removing the screws, 14.10 Removing the screws, 14.11 Removing the screws, 14.12 Removing the screws, 14.13 Removing the screws, 14.14 Removing the screws"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "Fig. 83",
+    "box": [
+      0.0803697473862592,
+      0.044323049078644594,
+      0.45307560768448,
+      0.44416091447771305
+    ],
+    "title": "Fig. 83 Position of sensors, column 650-1800.",
+    "quality": "accepted",
+    "caption": "The diagram shows the position of sensors, a column 650-1800.",
+    "candidates": [
+      "The diagram shows the position of sensors, a column 650-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "Fig. 84",
+    "box": [
+      0.07563025210084033,
+      0.5361045058153021,
+      0.4718319163602941,
+      0.6977727532103623
+    ],
+    "title": "Fig. 84 Suction casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Suction casing, KPL",
+      "Suction casing, KPL"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "Fig. 85",
+    "box": [
+      0.0740168082613905,
+      0.7031116621511283,
+      0.4689075630252101,
+      0.8924525027603548
+    ],
+    "title": "Fig. 85 Suction casing, KWM, medium head",
+    "quality": "accepted",
+    "caption": "Suction casing, KWM, medium head.",
+    "candidates": [
+      "Suction casing, KWM, medium head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "Fig. 86",
+    "box": [
+      0.5154958003709296,
+      0.04653213029802553,
+      0.9172437138918067,
+      0.2093645761811535
+    ],
+    "title": "Fig. 86 Suction casing, KWM, high head",
+    "quality": "accepted",
+    "caption": "Diagram shows suction casing, KWM, high head.",
+    "candidates": [
+      "Diagram shows suction casing, KWM, high head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "Fig. 87",
+    "box": [
+      0.5136806968881302,
+      0.46960572448875443,
+      0.91542855911896,
+      0.6851584826399199
+    ],
+    "title": "Fig. 87 Propeller, KPL 700-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows a propeller with a 66 cm diameter.",
+    "candidates": [
+      "The diagram shows a propeller with a 66 cm diameter."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 33,
+    "label": "Fig. 88",
+    "box": [
+      0.5092436974789916,
+      0.6909263773938539,
+      0.9108907234768907,
+      0.8719994914220235
+    ],
+    "title": "Fig. 88 Impeller, KWM, medium head",
+    "quality": "accepted",
+    "caption": "The diagram shows a medium head impeller, labeled KWM.",
+    "candidates": [
+      "The diagram shows a medium head impeller, labeled KWM."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 34,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 39. Eng. KWM 100-600. Eng. KWM 100-600. Eng. KWM 100-600. Eng. KWM 100-600. Eng. KWM 100-600. Eng. KWM 100-600. Eng. KWM 100-",
+      "KWMM 1600-1600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 34,
+    "label": "Fig. 89",
+    "box": [
+      0.07240336442194065,
+      0.04313540062258759,
+      0.4741512522977941,
+      0.22404215398140587
+    ],
+    "title": "Fig. 89 Impeller, KWM, high head",
+    "quality": "accepted",
+    "caption": "The diagram shows a high-head impeller for a centrifugal pump.",
+    "candidates": [
+      "The diagram shows a high-head impeller for a centrifugal pump."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 34,
+    "label": "Fig. 90",
+    "box": [
+      0.06978151337439273,
+      0.341971499336587,
+      0.4714285714285714,
+      0.5095767929548323
+    ],
+    "title": "Fig. 90 Shaft seal locks",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 90 Shaft seal locks",
+      "Fig. 90 Shaft seal locks."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 34,
+    "label": "Fig. 91",
+    "box": [
+      0.06978151337439273,
+      0.6084797693827939,
+      0.4714285714285714,
+      0.8055865000092785
+    ],
+    "title": "Fig. 91 Shaft seal, column 600-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows a shaft seal, which is a device used to seal shafts. The shaft seal consists of two parts: a shaft seal and a column. The shaft seal is attached to the shaft and is made of a material that is resistant to wear and corrosion. The column is attached to the shaft and is made of a material that is resistant to wear and corrosion. The shaft seal is connected to the column by a threaded connection.",
+    "candidates": [
+      "The diagram shows a shaft seal, which is a device used to seal shafts. The shaft seal consists of two parts: a shaft seal and a column. The shaft seal is attached to the shaft and is made of a material that is resistant to wear and corrosion. The column is attached to the shaft and is made of a material that is resistant to wear and corrosion. The shaft seal is connected to the column by a threaded connection."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 34,
+    "label": "Fig. 92",
+    "box": [
+      0.5234625808331145,
+      0.4202375615860674,
+      0.9219031069459034,
+      0.6659904715567473
+    ],
+    "title": "Fig. 92 Turbulence optimiser and discharge casing protector",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "TM09 2-304 4614",
+      "TM09 2034 4614"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 35,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "14.10 Removing the rotor with bearings.",
+    "candidates": [
+      "14.1 Removing the lower bearings. 14.2 Removing the upper bearings. 14.3 Removing the lower bearings with bearings. 14.4 Removing the lower bearings with bearings. 14.5 Removing the upper bearings. 14.6 Removing the lower bearings with bearings. 14.7 Removing the upper bearings. 14.8 Removing the lower bearings with bearings. 14.9 Removing the upper bearings. 1",
+      "14.10 Removing the rotor with bearings."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 35,
+    "label": "Fig. 93",
+    "box": [
+      0.06978151337439273,
+      0.11429927581279692,
+      0.4714285714285714,
+      0.31454148824877526
+    ],
+    "title": "Fig. 93 Discharge casing, KWM",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Diagram.",
+      "Figure 93."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 35,
+    "label": "Fig. 94",
+    "box": [
+      0.07058823529411765,
+      0.3215914837255047,
+      0.4723360975249475,
+      0.5019520739195182
+    ],
+    "title": "Fig. 94 Discharge casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Discharge casing, KPL",
+      "Figure 94."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 35,
+    "label": "Fig. 95",
+    "box": [
+      0.5121680508140757,
+      0.40147265798971943,
+      0.9170420414259454,
+      0.6550875774755047
+    ],
+    "title": "Fig. 95 Lower bearing bracket, column 900-1800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "182b 60 172 288 521 55",
+      "182b 60 172 288 521 55"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 36,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "1. Removing the upper bearing and the bearing bracket.\n2. Assembling KPL 900-1800, KWM 100-160.\n3. Mounting the cable gland on the sensor side.\n4. Tightening the cable gland (pads) to the sensor side.\n5. Preparing the sensor wires with connectors.",
+    "candidates": [
+      "1. Removing the upper bearing and the bearing bracket.\n2. Assembling KPL 900-1800, KWM 100-160.\n3. Mounting the cable gland on the sensor side.\n4. Tightening the cable gland (pads) to the sensor side.\n5. Preparing the sensor wires with connectors."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 36,
+    "label": "Fig. 96",
+    "box": [
+      0.06897479145466781,
+      0.33007123861063686,
+      0.47294116621257876,
+      0.5516191423647194
+    ],
+    "title": "Fig. 96 Sectional view of the upper bearing bracket",
+    "quality": "accepted",
+    "caption": "183 157a 157 61c 154d 154b 172 154a 155b 178",
+    "candidates": [
+      "183 157a 157 61c 154d 154b 172 154a 155b 178"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 36,
+    "label": "Fig. 97",
+    "box": [
+      0.07290756482036174,
+      0.5590973987715261,
+      0.4746554334624475,
+      0.7569875830426069
+    ],
+    "title": "Fig. 97 Cable bushing on the upper bearing bracket",
+    "quality": "accepted",
+    "caption": "Cable bushing on the upper bearing bracket",
+    "candidates": [
+      "Cable bushing on the upper bearing bracket"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 36,
+    "label": "Fig. 98",
+    "box": [
+      0.5091428612460609,
+      0.41536815942324823,
+      0.9152268866530987,
+      0.6337107026378785
+    ],
+    "title": "Fig. 98 Correct position of WIO sensor",
+    "quality": "accepted",
+    "caption": "The diagram shows a WIO sensor. The sensor is placed correctly in relation to the direction of rotation.",
+    "candidates": [
+      "The diagram shows a WIO sensor. The sensor is placed correctly in relation to the direction of rotation."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 37,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Mounting upper bearing bracket. Mounting upper bearing bracket. Mounting upper bearing bracket.",
+    "candidates": [
+      "Mounting upper bearing bracket. Mounting upper bearing bracket. Mounting upper bearing bracket."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 37,
+    "label": "Fig. 99",
+    "box": [
+      0.0703865564170004,
+      0.27085510398882867,
+      0.47526050215007876,
+      0.49575283748237087
+    ],
+    "title": "Fig. 99 Upper bearing, KPL 900-1800, KWM 800-1600",
+    "quality": "accepted",
+    "caption": "183 157a 157 61c 154c 154d 172 154b 154 55 TM00-2388",
+    "candidates": [
+      "183 157a 157 61c 154c 154d 172 154b 154 55 TM00-2388"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 37,
+    "label": "Fig. 100",
+    "box": [
+      0.5091428612460609,
+      0.18584320720754158,
+      0.914521033022584,
+      0.4228543170557453
+    ],
+    "title": "Fig. 100 Discharge casing, KWM",
+    "quality": "accepted",
+    "caption": "Note: casing protector will be mounted at the end of the assembling procedure.",
+    "candidates": [
+      "Note: casing protector will be mounted at the end of the assembling procedure."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 37,
+    "label": "Fig. 101",
+    "box": [
+      0.5136806968881302,
+      0.42990496492725655,
+      0.91542855911896,
+      0.6102649027264883
+    ],
+    "title": "Fig. 101 Discharge casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Discharge casing, KPL",
+      "Discharge casing, KPL"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 38,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "1. Mounting the shaft seal. 2. Mounting the propellers/impleter. 3. Engaged. 4. Disengaged. 5. Power-lock. 6. 104. 7. 105. 8. 106. 9. 107. 10. 108. 10. 109. 11. 10.",
+    "candidates": [
+      "1. Mounting the shaft seal. 2. Mounting the propellers/impleter. 3. Engaged. 4. Disengaged. 5. Power-lock. 6. 104. 7. 105. 8. 106. 9. 107. 10. 108. 10. 109. 11. 10."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 38,
+    "label": "Fig. 102",
+    "box": [
+      0.06978151337439273,
+      0.24605699842729364,
+      0.4714285714285714,
+      0.44309240055763804
+    ],
+    "title": "Fig. 102 Shaft seal, column 600-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows a shaft seal, column 600-1800.",
+    "candidates": [
+      "The diagram shows a shaft seal, column 600-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 38,
+    "label": "Fig. 103",
+    "box": [
+      0.06978151337439273,
+      0.4505700408138176,
+      0.4714285714285714,
+      0.6230215040918201
+    ],
+    "title": "Fig. 103 Shaft seal locks",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 103 Shaft seal locks",
+      "Fig. 103 Shaft seal locks."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 38,
+    "label": "Fig. 104",
+    "box": [
+      0.5234623756729254,
+      0.15812346034831504,
+      0.7963361467633928,
+      0.36107282117540085
+    ],
+    "title": "Fig. 104 Mount of propeller/impeller",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Mount of propeller/impeller",
+      "Mount of propeller/impeller"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 38,
+    "label": "Fig. 105",
+    "box": [
+      0.5136806968881302,
+      0.5078491790843973,
+      0.91542855911896,
+      0.7227819447279543
+    ],
+    "title": "Fig. 105 Propeller, KPL 700-1800",
+    "quality": "accepted",
+    "caption": "A diagram of a propeller is shown.",
+    "candidates": [
+      "A diagram of a propeller is shown."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 39,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Mount the water chamber (77) and the screws (12a) and tighten them according to section 7.2.1. Mount the intermediate ring (110) and the O-ring (111) and new thread for the screws (pos. 7). Force the impeller into position using a rectangular piece of metal to make sure that the impeller is mounted correctly. Lubricate the impeller and the O-ring (pos. 11",
+    "candidates": [
+      "Mount the water chamber (77) and the screws (12a) and tighten them according to section 7.2.1. Mount the intermediate ring (110) and the O-ring (111) and new thread for the screws (pos. 7). Force the impeller into position using a rectangular piece of metal to make sure that the impeller is mounted correctly. Lubricate the impeller and the O-ring (pos. 11"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 39,
+    "label": "Fig. 106",
+    "box": [
+      0.06615126153000263,
+      0.2930878482918275,
+      0.4677983131729254,
+      0.47408967006801145
+    ],
+    "title": "Fig. 106 Impeller, KWM, medium head",
+    "quality": "accepted",
+    "caption": "The diagram shows a medium head impeller, labeled KWM.",
+    "candidates": [
+      "The diagram shows a medium head impeller, labeled KWM."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 39,
+    "label": "Fig. 107",
+    "box": [
+      0.07240336442194065,
+      0.47938240395589,
+      0.4741512522977941,
+      0.6602179375510318
+    ],
+    "title": "Fig. 107 Impeller, KWM, high head",
+    "quality": "accepted",
+    "caption": "The diagram shows a high-head impeller for a centrifugal pump.",
+    "candidates": [
+      "The diagram shows a high-head impeller for a centrifugal pump."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 39,
+    "label": "Fig. 108",
+    "box": [
+      0.5127731195017069,
+      0.257173370578793,
+      0.914521033022584,
+      0.4227832785128415
+    ],
+    "title": "Fig. 108 Suction casing, KPL",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Suction casing, KPL",
+      "Suction casing, KPL."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 39,
+    "label": "Fig. 109",
+    "box": [
+      0.5145882229845063,
+      0.42807601240072,
+      0.9163360852153362,
+      0.6184601047543052
+    ],
+    "title": "Fig. 109 Suction casing, KWM, medium head",
+    "quality": "accepted",
+    "caption": "The diagram shows the suction casing of a KWM medium head.",
+    "candidates": [
+      "The diagram shows the suction casing of a KWM medium head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 39,
+    "label": "Fig. 110",
+    "box": [
+      0.5136806968881302,
+      0.6239429754769151,
+      0.91542855911896,
+      0.7861320151286001
+    ],
+    "title": "Fig. 110 Suction casing, KWM, high head",
+    "quality": "accepted",
+    "caption": "Diagram showing suction casing, KWM, high head.",
+    "candidates": [
+      "Diagram showing suction casing, KWM, high head."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 40,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "1. Mount the sensor to the terminal board. 2. Connect the sensor wires to the terminal board. 3. Mount the sensor to the terminal board. 4. Connect the sensor wires to the terminal board. 5. Mount the sensor to the terminal board. 6. Connect the sensor wires to the terminal board. 7. Connect the sensor wires to the terminal board. 8. Connect the sensor wires to the terminal board. 9. Connect the sensor wires",
+      "Mounting the sensors."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 40,
+    "label": "Fig. 111",
+    "box": [
+      0.08037015770663734,
+      0.1131591796875,
+      0.45307560768448,
+      0.5112152824492466
+    ],
+    "title": "Fig. 111 Position of sensors, column 650-1800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Position of sensors, column 650-1800.",
+      "Position of sensors, column 650-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 40,
+    "label": "Fig. 112",
+    "box": [
+      0.5234612985819328,
+      0.04313540062258759,
+      0.9315468667935924,
+      0.29252222201603323
+    ],
+    "title": "Fig. 112 Turbulence optimiser and discharge casing protector",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "117c",
+      "TM06 2014 3914"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 40,
+    "label": "Fig. 113",
+    "box": [
+      0.5125714470358456,
+      0.29781473843898454,
+      0.914218524323792,
+      0.5990063447567177
+    ],
+    "title": "Fig. 113 Top cover details, column 650-1800",
+    "quality": "accepted",
+    "caption": "The diagram shows the top cover details of column 650-1800.",
+    "candidates": [
+      "The diagram shows the top cover details of column 650-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 41,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting-up pump. 16. Starting",
+      "Fig. 114."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 41,
+    "label": "Fig. 114",
+    "box": [
+      0.06605041888581605,
+      0.6567208115675104,
+      0.8096638655462185,
+      0.7321170616602954
+    ],
+    "title": "Fig. 114 Jerk direction",
+    "quality": "accepted",
+    "caption": "Trapped air can be removed from the pump. Housing by tilting the pump by means of the lifting chain when the pump is in operation.",
+    "candidates": [
+      "Trapped air can be removed from the pump. Housing by tilting the pump by means of the lifting chain when the pump is in operation."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 42,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fault finding checklist.",
+      "Fault Finding."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 43,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "18. Power-lock.",
+      "18. Power-lock."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 44,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Figure 115 Standard wiring of IO 10 113 and SMA 113 - outside pump.",
+    "candidates": [
+      "Figure 115 Standard wiring of IO 10 113 and SMA 113 - outside pump."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 44,
+    "label": "Fig. 115",
+    "box": [
+      0.0803697473862592,
+      0.2799002676848278,
+      0.8910319352350315,
+      0.7963224216198411
+    ],
+    "title": "Fig. 115 Standard wiring of IO 113 and SM 113 - outside pump",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "UNKNOWN",
+      "Fig. 115"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 45,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 116.",
+      "Fig. 116."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 45,
+    "label": "Fig. 116",
+    "box": [
+      0.0803697473862592,
+      0.26244653262321854,
+      0.9040252429096639,
+      0.7745884693716597
+    ],
+    "title": "Fig. 116 FPV wiring of IO 113 and SM 113 - outside pump",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "UNKNOWN",
+      "Fig. 116."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 46,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "FIG 117 Standard wiring of IO 113 and SM 113 - inside pump.",
+    "candidates": [
+      "FIG 117 Standard wiring of IO 113 and SM 113 - inside pump."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 46,
+    "label": "Fig. 117",
+    "box": [
+      0.0803697473862592,
+      0.05780879222299028,
+      0.8428455513064601,
+      0.7745884693716597
+    ],
+    "title": "Fig. 117 Standard wiring of IO 113 and SM 113 - inside pump",
+    "quality": "accepted",
+    "caption": "Standard wiring of IO 113 and SM 113 - inside pump.",
+    "candidates": [
+      "UNKNOWN",
+      "Standard wiring of IO 113 and SM 113 - inside pump."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 47,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Fig. 110.",
+      "Fig. 110."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 47,
+    "label": "Fig. 118",
+    "box": [
+      0.0803697473862592,
+      0.05665318813006838,
+      0.8383379255022322,
+      0.7640421452828088
+    ],
+    "title": "Fig. 118 FPV wiring of IO 113 and SM 113 - inside pump",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "FIG. 118.",
+      "Fig. 118."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 48,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "20. Drawings.",
+      "48."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 49,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL 600.",
+      "KPL 600."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 50,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL 650.",
+      "KPL 650."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 51,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL 700-800.",
+      "KPL 700-800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 52,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL 600.",
+      "52."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 53,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KPL 1000-1800.",
+      "KPL 1000-1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 54,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KWM 600-700 M.",
+      "54."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 55,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KWM 600-700 H.",
+      "KWM 600-700 H."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 56,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KWM 000-1600 M.",
+      "56."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 57,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KWM 000-1600 H.",
+      "KWM 000-1600 H."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 58,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "1. Component Material DIN ASTM\n2. Suction casing Steel G25\n3. Screw Stainless steel XCIN-189-14301\n4. Wear KPLM Stainless steel XCIN-189-14301\n5. Wear KWINM Stainless steel XCIN-189-14301\n6. Wear KWINM Stainless steel XCIN",
+    "candidates": [
+      "1. Component Material DIN ASTM\n2. Suction casing Steel G25\n3. Screw Stainless steel XCIN-189-14301\n4. Wear KPLM Stainless steel XCIN-189-14301\n5. Wear KWINM Stainless steel XCIN-189-14301\n6. Wear KWINM Stainless steel XCIN"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 59,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Pos. Component Material DIN ASTM.\n15c - O-ring, NBR rubber\n15b - Steering, bearing cap, lower, cast iron\n15d - O-ring, NBR rubber\n15e - O-ring, NBR rubber\n15f - O-ring, NBR rubber\n15g - O-ring, NBR rubber\n15h - O-ring, NBR rubber\n15i -",
+    "candidates": [
+      "Pos. Component Material DIN ASTM.\n15c - O-ring, NBR rubber\n15b - Steering, bearing cap, lower, cast iron\n15d - O-ring, NBR rubber\n15e - O-ring, NBR rubber\n15f - O-ring, NBR rubber\n15g - O-ring, NBR rubber\n15h - O-ring, NBR rubber\n15i -"
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 60,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "220, 228, 282, 280, 458, 485, 522, 522, 522, 522, 522, 522, 522, 522, 522, 522, 522, 522, 522, 522,",
+      "60."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 61,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "Exploded view.",
+      "Fig. 119 Exploded view."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 61,
+    "label": "Fig. 119",
+    "box": [
+      0.0803697473862592,
+      0.07613772394538208,
+      0.8442017114462973,
+      0.7775812941888732
+    ],
+    "title": "Fig. 119 Exploded view, KPL 500",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "FIG. 119 Exploded view, KPL 500",
+      "KPL 500."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 62,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "English (GB)",
+      "Fig. 120 Exploded view."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 62,
+    "label": "Fig. 120",
+    "box": [
+      0.0803697473862592,
+      0.0641068710000951,
+      0.8585143017167804,
+      0.84093049472981
+    ],
+    "title": "Fig. 120 Exploded view, KPL 1800",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "FIG. 120 Exploded view, KPL 1800",
+      "KPL 1800."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 63,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "FIG 121.",
+      "Fig. 121."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 63,
+    "label": "Fig. 121",
+    "box": [
+      0.0803697473862592,
+      0.05652874382544583,
+      0.8923024922859769,
+      0.8204791506225876
+    ],
+    "title": "Fig. 121 Exploded view, KWM 700",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "KWM 700.",
+      "KWM 700."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 64,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "FIGURE 122 EXPLODED VIEW.",
+      "Fig. 122."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 64,
+    "label": "Fig. 122",
+    "box": [
+      0.0803697473862592,
+      0.050182147716966205,
+      0.8876453559939601,
+      0.8605266942547506
+    ],
+    "title": "Fig. 122 Exploded view, KWM 1200",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "UNKNOWN.",
+      "KWM 1200."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 65,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "accepted",
+    "caption": "Resistance table for the Pt100 sensor.",
+    "candidates": [
+      "Resistance table for the Pt100 sensor."
+    ],
+    "geometry": null
+  },
+  {
+    "schema": "enhanced-v3",
+    "page": 66,
+    "label": "full page",
+    "box": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "title": "",
+    "quality": "rejected",
+    "caption": "",
+    "candidates": [
+      "0836336090.",
+      "083633609."
+    ],
+    "geometry": null
+  }
+]

@@ -1,0 +1,13 @@
+| Figure | Description |
+|----------|-------------|
+| 16     | Direct-online-starting (DOL), one power cable |
+| 17     | Control cable L1 L2 L3 PE |
+| 18     | M |
+| 19     | ~3 |
+| 20     | W1 |
+| 21     | W2 |
+| 22     | W3 |
+| 23     | W4 |
+| 24     | W5 |
+| 25     | W6 |
+|

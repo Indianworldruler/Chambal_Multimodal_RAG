@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 31,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "Assembling KPL 900-1800, KWIP 800-1600.",
+    "14. Dismantling KPL 900-1800, KWIP 800-1600."
+  ],
+  "geometry": null
+}

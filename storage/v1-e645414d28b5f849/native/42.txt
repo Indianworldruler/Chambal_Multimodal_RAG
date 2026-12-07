@@ -1,0 +1,71 @@
+       17. Fault finding
+
+                Warning
+                 Before attempting to diagnose any fault, make sure that the fuses have been removed or the mains switch has beenEnglish                 switched off.
+               Make sure that the power supply cannot be accidentally switched on.(GB)                   All rotating parts must have stopped moving.
+
+                Warning
+                Observe all regulations applying to pumps installed in potentially explosive environments.
+               Make sure that no work is carried out in potentially explosive atmosphere.
+
+                 For pumps with sensor, start fault finding by checking the status on the IO 113 front panel.
+            Note
+                See installation and operating instructions for the IO 113.
+
+         Fault                Cause                                    Remedy
+
+          1.  Motor does not start.   a)  Supply failure, short circuit, earth-leakage fault in    Have the cable and motor checked and repaired
+           Fuses blow, or            cable or motor winding.                           by a qualified electrician.
+             motor-protective       b)  Fuses blow due to use of wrong type of fuse.            Fit fuses of the correct type.
+                circuit breaker trips
+                                       c)  Propeller/impeller blocked by impurities.            Clean the propeller/impeller.             out immediately.
+            Caution: Do not start  d)  Air bells, float switches or electrodes out of          Readjust or replace the air bells, float switches or
+             again!                   adjustment or defective.                              electrodes.
+                                     e)  Moisture in the stator housing (alarm). The IO 113    Replace the O-rings, the shaft seal and moisture
+                                           interrupts the power supply. *                          switch.
+                                                      f)  The water-in-oil sensor is not covered by oil (alarm).  Check, and possibly replace, the shaft seal, fill up
+                                The IO 113 interrupts the power supply. *             with oil, and reset the IO 113.
+                                     g)  Stator insulation resistance too low. *               Reset alarm on the IO 113. See installation and
+                                                                                           operating instructions for the IO 113.
+          2. Pump operates, but    a) Too low setting of thermal relay in motor-protective   Set the relay in accordance with the specifications
+             motor-protective             circuit breaker.                                 on the pump nameplate.
+                circuit breaker trips    b)  Increased current consumption due to large voltage  Measure the voltage between two motor phases.
+             out after a short           drop.                                                Tolerance: - 10 %/+ 10 %. Re-establish correct
+              while.                                                              power supply.
+                                       c)  Impeller blocked by impurities. Increased current
+                                                                                 Clean the impeller.
+                                   consumption in all three phases.
+                                     d) Wrong direction of rotation.                      Check the direction of rotation and possibly
+                                                                                         interchange any two of the incoming supply wires.
+                                                                        See section 16.2 Direction of rotation.
+          3.  The thermal switch of  a) Too high liquid temperature.                         Re-establish adequate cooling.
+             the pump trips out     b) Too high viscosity of the pumped liquid.                Dilute the pumped liquid.
+               after a short while.
+                                       c)  Fault in the electrical connection. Changeover from
+                                     Y-connection to D-connection results in considerable  Check and correct the electrical installation.
+                                       under-voltage.
+          4. Pump operates at      a)  Propeller/impeller blocked by impurities.            Clean the propeller/impeller.
+           below standard        b) Wrong direction of rotation.                      Check the direction of rotation and possibly
+            performance and                                                             interchange any two of the incoming supply wires.
+           power consumption.                                               See section 16.2 Direction of rotation.
+          5. Pump operates, but    a)  Discharge valve closed or blocked.                Check the discharge valve, and open or clean it.
+             gives no liquid.                                     b)  Non-return valve blocked.                         Clean the non-return valve.
+                                       c)  Air in the pump.                                   Vent the pump.
+          6.  High power            a) Wrong direction of rotation.                      Check the direction of rotation and possibly
+            consumption.                                                                interchange any two of the incoming supply wires.
+                                                                        See section 16.2 Direction of rotation.
+                                     b)  Propeller/impeller blocked by impurities.            Clean the propeller/impeller.
+          7.  Noisy operation and   a) Wrong direction of rotation.                      Check the direction of rotation, and possibly
+            excessive vibrations.                                                         interchange any two of the incoming supply wires.
+                                                                        See section 16.2 Direction of rotation.
+                                     a)  Propeller/impeller blocked by impurities.            Clean the propeller/impeller.
+          8. Pump clogged.        a) The liquid contains large particles.                    Select a pump with a larger size of passage.
+                                     b) A float layer has formed on the surface of the liquid.   Install a mixer in the well.
+
+          *   Applies only to pumps with sensor and with IO 113.
+
+
+
+
+
+      42

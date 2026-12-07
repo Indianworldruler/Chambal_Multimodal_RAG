@@ -1,0 +1,87 @@
+TMO6 2830 4614
+
+KPL 650-800, KWM 600-700
+
+1.
+2.
+3.
+
+Remove the cables from the motor top cover.
+
+Remove the screw (pos. 178). See fig. 42.
+
+Lift away the motor top cover (pos. 164a) by the lifting bracket
+(pos. 190).
+
+Disconnect the moisture switch (pos. 520), the Pt100 bearing
+temperature sensor (pos. 288) and the PVS 3 (pos. 528)
+sensor wire from SM 113, if SM 113 fitted.
+
+Loosen and remove the moisture switch, the Pt100 bearing
+temperature sensor and the PVS 3 sensor. See fig. 42.
+Loosen and remove the terminal screws (pos. 176b).
+Remove the terminal board (pos. 176a).
+
+TMO6 2293 3914
+
+TMO6 2831 4614
+
+Fig. 43 Position of sensors KPL, KWM 650-1800
+
+12.5 Removing the suction casing
+
+KPL 500-800, KWM 600-700
+
+1. Turn the pump upside down, placing the upper bearing cover
+on wooden beams.
+
+2. Mount shackles and/or lifting straps on the suction casing.
+3. Loosen and remove the screws (pos. 26).
+
+4. Lift away the suction casing.
+
+A
+
+TL EEEEEEEEEESSEEESD,
+
+ZZLIZE
+
+— 12a =
+e) g
+488— LJ sy 8
+=
+Fig. 44 Suction casing, KPL
+x
+3B
+©
+R
+8
+=
+z=
++
+=
+a
+8
+\ a
+\ ©
+\ 8
+
+Fig. 46 Suction casing, KWM, high head
+
+12.6 Removing the wear ring
+
+KPL 500-800, KWM 600-700
+
+1. Place the suction casing on wooden beams with the wear ring
+facing downwards. Make sure the wooden beams are placed
+in such way that there is access to all set screws (pos. 46a).
+
+2. Loosen and remove the set screws (pos. 46a).
+
+3. Lift the suction casing, and the wear ring will separate from
+the suction casing. If not, lift the suction casing slightly over
+the beams and loosen the wear ring by means of a hammer.
+
+21
+
+English (GB)

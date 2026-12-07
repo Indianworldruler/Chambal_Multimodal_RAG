@@ -1,0 +1,146 @@
+Sensor cables
+
+
+
+                       14                                                                                                                                                                                             (GB)
+                       13                                                                                                    Thermal switch                                        SM113                       12
+                       11                                                                        M    Moisture switch
+                       10
+           9                              PE                                                                    PE                                                                                                     Pt100 sensor                           English           8               6 PT-100                               3                                           COM      COM2                      +T
+
+           7
+                           7 B/S-H                               1                                                         TP/B        TP/B                          Earth           6
+           5               4  B/S-L                               2                             MS       MS       M     M               conductor
+
+           4
+                           5 COM1                               6                             PT        PT-100
+           3                                                                                                                                                            +T                Water-in-oil
+
+
+           2                           3                                                               7                                             COM2                                                                                                                                                                             B/S-H                                                                                                                                                                              BH                                                                                                         sensor                                                                                                              WIO
+                                                                                                                                                            +T
+           1
+               P4                           2                                                               4                                            MS                                                                                                                                                                                         B/S-L                                                                                                                                                                              BL                        IO113 P5                                                                                                                  Transient                                                                                                                                       TB                                                                                                                                                            +T               P3
+               P2                   1  TP/B                               5                                           COM      COM1                            protector                   4414
+               P1                                                                                                                                                                                                                                       WIO
+                                                                                                                                                                                                                                                                                                         2644                                                                                                                                                                                                                                                                     COM
+                                                                                                                                                                                                                                                                                                                                                           PVS3                                                                                                                  TM06
+
+  Fig. 20 Standard sensor connection, SM 113 outside the pump. See also fig. 115.
+
+
+
+
+
+                        13
+                                                                                                                                                       COM2                                           SM113 14                              PE                                                                     PE                            6 PT-100                               3                                     COM                        12
+                        11               7 B/S-H                               1                                                 TP/B          TP/B
+                        10
+                            4  B/S-L                               2                         MS        MS      M     M
+            9
+
+            8               5 COM1                               6                         PT          PT-100
+            7                                                                                                                                       +T
+                            8  WIO                               7                         BH          B/S-H
+            6                                                                                                                                                             +T
+
+            5               9 COM3                               4                         BL           B/S-L
+            4                                                                                                                                       +T
+            3                              10 PVS                               5                                     COM       COM1
+
+
+
+            2                            3                                                               8                                                                                                                                                                    WIO                                           COM2                                                                                                                                                                                                                                      WIO                                                                                                                                       TB                                                                                                                                                                                                                                                                                                         4414
+            1                                                                                                                                          WIO                 P4                            2                                                               9                                                                                                                                            COM                                           MS                           IO113 P5                                                                                                                                                                                                                                      COM
+                 P3                                                                                                                                                                                                                                                                                                         2645
+                                                                                              +                                                                                                                                                                                                                                                                          -                            1                                                                                                                                                                    PVS                                                         TP/B                                                                                                                               10                 P2                                                                                                                                                                                                                                                                                                                   PVS3                                                                                                                                              PVS3
+                 P1                                                                                                                                                                                                                                                                                                         TM06
+
+  Fig. 21 FPV sensor connection, SM 113 outside the pump. See also fig. 116.
+
+
+
+
+                                            PE                                                                     PE
+
+
+
+
+                      7                                  3                                                                                                                                                                                                           COM        COM2
+                      6                                  1                                     TP/B          TP/B
+                 P5             5                                  2                   MS        MS       M     M
+                            IO113 P4             4                                  7                                         14   PT-100
+                                                                                                                                                             +T
+                                                                                                                                                                                                           B/S-H                                                                                                                                                             13
+                                                                                                                                                             +T                 P3             3 COM2                               6                                                                           SM113
+                                                                                                                                                                                                                        B/S-L                                                                                                                                                             12
+                 P2             2  MS                                4                   P4                    11                       +T
+                 P1             1  TP/B                               5                   P5                    10
+                                                                               9
+
+
+
+                                                                               8
+
+
+
+                                                                               7
+
+
+
+                                                                               6
+                                                                               5  COM1                                                                                                  4414
+
+
+                                                                               4
+                                                                               3                  3.3Kȍ                                                                                                  2646
+
+
+                                                                               2
+
+
+
+                                                                               1                                                                                                                                                                                                                                                                                                         TM06
+
+  Fig. 22 Standard sensor connection, SM 113 inside the pump. See also fig. 117.
+
+
+
+
+                                        PE                                                              PE
+
+
+
+                    7                               3                                    COM2                                                                                                                                                                               COM
+
+
+                    6                               1                                               TP/B                                                                                                                                                                                                                                         TP/B
+                    IO113 P5P4             54 SUPPLYSIGNAL                            27                MS           MS       14M PT-100 M              +T
+                                                                                                                                                                                                      B/S-H                                                                                                                           13
+                                                                                                                                                         +T            P3             3 COM2                            6                                                                           SM113
+                                                                                                                                                                                                                   B/S-L                                                                                                                           12
+                                                                                                                                                         +T
+            P2             2  MS                             4                P4          SUPPLY      11
+                                                                                                                           10
+            P1             1  TP/B                            5                P5           SIGNAL                                                             9
+
+
+                                                             8
+
+
+                                                             7
+
+
+                                                             6
+                                                             5  COM1                                                                                                        4414
+                                                             4   WIO    TB  WIO                                                             3  COM3                                                                                                        2647
+
+                                                             2
+                                                                                                                                                                                                                                                                  -
+                                                                                            +
+                                                             1   PVS                                                                                                                                                                                                                                                                                                         TM06                                                                                                                                          PVS3
+
+  Fig. 23 FPV sensor connection, SM 113 inside the pump. See also fig. 118.
+
+
+                                                                                                   13

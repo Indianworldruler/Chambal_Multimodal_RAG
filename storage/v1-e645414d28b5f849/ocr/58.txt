@@ -1,0 +1,81 @@
+(aD) ysi16ug
+
+21. List of materials
+
+Pos. Component Material DIN ASTM
+12a — Suction casing Cast iron GG25 A48-CL35,
+26 Screw Stainless steel X5CrNi-189-1.4301 A276-304
+26a Screw Stainless steel X5CrNi-189-1.4301 A276-304
+26b Washer
+46 Wear ring (KPL) Stainless steel X5CrNi-189-1.4301 A276-304
+46 Wear ring (KWM) Ductile cast iron GGG-40 A536-65-45-12
+46a Set screw
+49a O-ring NBR rubber
+49 Impeller (KWM) Ductile cast iron GGG-40 A536-65-45-12
+49 Propeller (KPL) Stainless steel G-X6Cr-Ni-189 A7T43-CF-8
+55 Stator housing Cast iron GG25 A48-CL35,
+60 Bearing cover, lower Cast iron GG25 A48-CL35
+60a Screw Stainless steel X5CrNi-189-1.4301 A276-304
+61c Bearing bracket, upper Cast iron GG25 A48-CL35
+61d O-ring NBR rubber
+61e O-ring NBR rubber
+62 Bearing cover, upper Cast iron GG25 A48-CL35
+66 Propeller cap (KPL) Stainless steel G-X6Cr-Ni-189 A743-CF-8
+66 Impeller cap (KWM) Cast iron GG25 A743-CF-8
+66a Power-lock® cover (washer) Stainless steel X5CrNi-189-1.4301 A276-304
+66b O-ring NBR rubber
+66c O-ring NBR rubber
+67 Support screw
+67a Hexagon socket head cap stainless steel XSCrNi-189-1.4301 A276-304
+67b O-ring NBR rubber
+67c O-ring NBR rubber
+72 O-ring NBR rubber
+72a O-ring NBR rubber
+77 Water chamber
+77a _—Circlip Steel
+104 Seal ring Stainless steel
+
+104a_ O-ring NBR rubber
+
+104b Set screw Stainless steel X5CrNi-189-1.4301 A276-304
+105 Shaft seal SIC/SIC
+
+105a O-ring NBR rubber
+
+105b O-ring NBR rubber
+
+105c O-ring NBR rubber
+
+105d Screw Stainless steel X5CrNi-189-1.4301 A276-304
+
+105e Shaft seal lock
+
+105f Screw Stainless steel X5CrNi-189-1.4301 A276-304
+
+106a O-ring NBR rubber
+
+106b O-ring NBR rubber
+110 Intermediate ring Stainless steel X5CrNi-189-1.4301 A276-304
+
+110a_ O-ring NBR rubber
+
+117 Discharge casing Cast iron GG25 A48-CL35
+
+117a Turbulence optimiser Rubber
+
+117b Screw Stainless steel X5CrNi-189-1.4301 A276-304
+
+117c Discharge casing protector
+
+117d Screw Stainless steel X5CrNi-189-1.4301 A276-304
+118 — Power-lock® Steel
+153 Ball bearing Steel
+
+153a_ Ball bearing Steel
+154 Ball bearing Steel
+
+154a Shaft sleeve
+
+154b Seal ring NBR rubber
+
+58

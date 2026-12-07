@@ -1,0 +1,62 @@
+                                            KWM 800-1600
+                                                                                       1. Turn the pump upside down so that the upper bearing bracket
+                                                                                                        is facing down, and place it on two wooden beams.
+                                                                                       2. Loosen the screw (pos. 26a) and remove the water chamberEnglish
+                                                                                   (pos. 77).
+                                                                                       3.  Pull off intermediate ring (pos. 110).(GB)                                                                                       4.  Gently pull and remove the seal ring (pos. 104).
+                                                                                       5. Loosen the screw (pos. 105f) and engage the shaft seal locks
+                                                                                                                                                               3914          (pos. 105e). Then tighten the screw (pos. 105f) again. See fig.
+                                                                                                                                                               2314         90.
+                                                                                       6. Loosen the set screws (pos. 104b). See fig. 91.
+                                                                                                                                                               TM06       7. Loosen and remove the screws (pos. 105d).
+           Fig. 89 Impeller, KWM, high head                                      8. Mount the screws (pos. 105d) in the dismantling threads
+                                                                            placed next to the normal position of the screws (pos. 105d)
+       14.8 Removing the shaft seal                                 and tighten the screws equally until the shaft seal is loose.
+                                                                                       9. Remove the shaft seal (pos. 105) by pulling it off the shaft.      KPL 900-1800
+         1. Turn the pump upside down so that the upper bearing bracket      14.9 Removing the discharge casing
+               is facing down, and place it on two wooden beams.
+                                                                                                                                 If the turbulence optimiser or/and the discharge casing protectors
+         2.  Gently pull and remove the seal ring (pos. 104). See fig. 91.                                                                           are worn down or defect, we recommend to replace them. See
+         3. Loosen the screw (pos. 105f) and engage the shaft seal locks         fig. 92 for a more detailed view.
+            (pos. 105e). Then tighten the screw (pos. 105f) again. See fig.
+                                                                  Turbulence optimiser            90.
+                                                                                       1. Loosen and remove the screw (pos. 117b).
+                                                                                       2.  Lift away the turbulence optimiser (pos. 117a). See fig. 92.
+
+                                                                   Discharge casing protector
+                                                                                       1. Loosen and remove the screw (pos. 117d).
+                                                                                       2. Remove the discharge casing protector (pos.117c). See fig.
+                                                                                 92.
+
+                                                                                                                                                               4414
+                                                                                                                                                               2501
+               Engaged                 Disengaged                        TM06
+
+           Fig. 90 Shaft seal locks
+
+         4. Loosen the set screws (pos. 104b).
+         5. Loosen and remove the screws (pos. 105d).
+         6. Mount the screws (pos. 105d) in the dismantling threads
+           placed next to the normal position of the screws (pos. 105d).
+         See fig. 90. Tighten the screws equally until shaft seal is
+            loose.
+         7. Remove the shaft seal (pos. 105).                                                                                                                                                                                                                       4614
+                                                                                                                                                                                                                                                                                                                            2304
+                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                                   Fig. 92 Turbulence optimiser and discharge casing protector
+
+
+
+
+                                                                                                                                                               3914
+                                                                                                                                                               2309
+                                                                                                                                                               TM06
+
+           Fig. 91 Shaft seal, column 600-1800
+
+
+
+
+
+      34

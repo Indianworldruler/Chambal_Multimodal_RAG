@@ -1,0 +1,8 @@
+Figure 63: Shaft seal locks.
+
+Engaged:
+- KPL 600-800, KWM 600-700
+
+Disengaged:
+- KPL 2501 4414
+- TM06 2501 4414

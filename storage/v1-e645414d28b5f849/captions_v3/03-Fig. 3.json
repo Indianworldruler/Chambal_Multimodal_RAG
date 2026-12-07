@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 3,
+  "label": "Fig. 3",
+  "box": [
+    0.5117647058823529,
+    0.25026124786594417,
+    0.91310922318146,
+    0.38024039732871884
+  ],
+  "title": "Fig. 3 Two-wire lift",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "Two-wire lift",
+    "Two-wire lift."
+  ],
+  "geometry": null
+}

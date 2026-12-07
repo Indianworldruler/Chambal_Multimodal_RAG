@@ -1,0 +1,88 @@
+(aD) ysi16ug
+
+WIO fault finding table**
+
+Measure between
+these points:*
+
+Multimeter connection SM 113 :
+. Wire name
+terminal
+4 WIio
+Measured value: 0 mA Fault
+Measured value: 3.5 mA. Low oil level
+
+Measured value: 22 mA
+
+Water content high
+
+Measured value: 4-20 mA
+
+0-20 % water in oil
+
+PVS3 fault finding table**
+
+Measure between
+these points:*
+
+Multimeter connection SM 113 :
+. Wire name
+terminal
+1 PSV
+Measured value: 0 mA Fault
+Measured value: 4-20 mA Sensor OK
+
+*
+
+When fault finding 4-20 mA sensors, change the test leads
+
+into the correct sockets of the multimeter so it can measure
+current. See user instructions for the multimeter.
+
+** Access to SM 113 in the terminal box is necessary.
+
+8.2 Terminal connections
+
+The KPL, KWM pumps can be connected to the power grid in
+
+three different ways:
+
++ direct wire connections through wire joints
+
++ low-voltage terminal board connection
+
+* high-voltage terminal board connection.
+
+8.2.1 Direct wire connection
+
+This type of connection is only possible in
+See fig. 12.
+
+178
+
+Fig. 12 Wire connection, KPL 500-600.
+
+KPL 500-600 pumps.
+
+157
+
+TMO6 2828 4714
+
+Figure 13 illustrates the correct way of joining the wires on a
+
+pump with direct wire connection.
+
+In order to join the wires correctly, refer to
+diagrams.
+
+10
+
+section 8.4 Wiring
+
+x8 X4 <<
+
+Tomm
+
+Fig. 13 How to join cables, KPL 500-600
+
+TMO6 2997 4814

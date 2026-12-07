@@ -1,0 +1,61 @@
+(aD) ysi16ug
+
+13,
+1.
+2.
+
+.6 Mounting the suction casing and the wear ring
+
+Place the suction casing (pos. 12a) on two wooden beams.
+Lower and fit the wear ring (pos. 46) into its place. See figs
+69-71.
+
+Tap new threaded holes and mount the set screws (pos. 46a)
+and tighten them according to section 7. Tightening torques
+and lubricants.
+
+Turn the pump to correct upright position and fit the pump in
+the suction casing (pos. 12a). See fig. 36, drawings no 6 and
+7.
+
+Mount the screws (pos. 26) and tighten them according to
+section 7. Tightening torques and lubricants.
+
+4,
+
+LATE
+
+tr |
+
+TMO06 2315 3914
+
+Fig. 69 Suction casing, KPL
+
+TMO6 2316 3914
+
+NN a
+
+7 \
+
+TMO6 2502 4414
+
+Fig. 71 Suction casing, KWM, high head
+
+28
+
+13.7 Mounting the sensors
+
+1.
+2.
+
+Mount the sensors according to fig. 72 or 73.
+
+KPL 650-800, KWM 600-700 only: Mount the terminal board
+(pos. 176a) and fit the screws (pos. 176b) and tighten them
+according to section 7. Tightening torques and lubricants.
+
+TMO6 2830 4614
+
+TMO6 2831 4614
+
+Fig. 73 Position of sensors, column 650-1800

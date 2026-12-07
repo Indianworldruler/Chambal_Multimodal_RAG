@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 21,
+  "label": "Fig. 43",
+  "box": [
+    0.06988235601857931,
+    0.7076247117864831,
+    0.4712268989627101,
+    0.9250161358976025
+  ],
+  "title": "Fig. 43 Position of sensors KPL, KWM 650-1800",
+  "quality": "accepted",
+  "caption": "Position of sensors KPL, KWM 650-1800",
+  "candidates": [
+    "Position of sensors KPL, KWM 650-1800"
+  ],
+  "geometry": null
+}

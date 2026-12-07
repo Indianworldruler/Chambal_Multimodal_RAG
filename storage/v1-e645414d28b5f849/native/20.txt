@@ -1,0 +1,64 @@
+       12.2 Removing the power cable/sensor cable              12.3 Removing the cable entries
+
+      Removing the cable clamps                            KPL 500-800, KWM 600-700
+         1. Loosen and remove the screws (pos.180a). See section         Power cable, see fig. 38English         22. Exploded views.                                                    1. Remove the power cable entry from the terminal box cover
+         2. Remove the cable clamps. See fig. 37.                                 (pos. 164a). See section 12.2 Removing the power
+                                                                              cable/sensor cable.(GB)
+                                                                                       2. Place the cable entry (pos. 168) in a vice.
+                                                                                       3. Unscrew the lower cable entry (pos. 168a).
+                                                                                       4. Push the cable together with rubber seal (pos. 198) out of
+                                                                                                                                                               4614          plug.
+                                                                                                                                                               2827       5. Remove rubber seals (pos. 198) from the cable.
+                                                                                       6.  Pull and remove the cable (pos. 181) from the cable entry.
+                                                                                                                                                               TM06                                        -     Sensor cable, see fig. 39
+                                                                                                                                                               4614       1. Remove the sensor cable entry from the terminal box cover                                                                                   (pos. 164a). See section 12.2 Removing the power
+                                                                                                                                                               2826         cable/sensor cable.
+              2 power cables              1 power cable
+              1 control cable              1 control cable                   TM06       2. Place the cable entry (pos. 250a) in a vice.                                                                                       3. Unscrew the lower cable entry (pos. 168b).
+           Fig. 37 Cable clamps.                                                   4. Push the cable together with rubber seals (pos. 250b) out of
+                                                                                      plug.
+      KPL 500-600
+                                                                                       5. Remove the rubber seals (pos. 250b) from the cable.
+         3. Loosen and remove the screw (pos. 181a). See fig. 38.
+                                                                                       6.  Pull and remove the sensor cable (pos. 252) from the cable
+         4.  Lift the cable entry 10-15 cm and cut both power wires and                                                                                           entry.
+           sensor wires close to wire joints with the side cutter (pos. M).
+      KPL 650-800, KWM 600-700                                   12.4 Removing the motor top cover
+         1. Loosen and remove the screws (pos. 166).                 KPL 500-600
+         2. Remove the terminal box cover (pos. 164).                            1. Remove the cables with the cable entry.
+         3. Disconnect the power cable and sensor cable from the               2. Remove the screw (pos. 178).
+            terminal board (pos. 176a).                                            3.  Lift away the motor top cover (pos. 164a) by the lifting bracket
+         4. Loosen and remove the screws (pos. 181a).                           (pos. 190).
+         5.  Lift away the cables.                                                    4. Disconnect the moisture switch (pos. 520), the Pt100 bearing
+                                                                            temperature sensor (pos. 288) and the PVS 3 (pos. 528)
+                                                                          sensor wire from SM 113, if SM 113 fitted.
+                                                                                                                                                               4514       5. Loosen and remove the moisture switch, the Pt100 bearing
+                                                                            temperature sensor and the PVS 3 sensor. See fig. 41.
+                                                                                                                                                               2668
+                                                                                                                                                               TM06
+
+                                        -
+                                                                                                                                                               3914
+                                                                                                                                                               2291
+                                                                                                                                                               TM06
+
+           Fig. 38 Cable entry, power cable
+
+
+                                                                                                                                                               4514
+                                                                                                                                                               2668
+                                                                                                                                                               TM06
+
+                                        -
+                                                                                                                                                               3914
+                                                                                                                                                               2292                                                                                                                                                         4614
+                                                                                                                                                               TM06                                                                                                                                                         2828
+           Fig. 39 Cable entry, sensor cable                                                                                                                                                                                                                         TM06
+
+                                                                                   Fig. 40 Top cover details, KPL 500-600.
+
+
+
+
+
+      20

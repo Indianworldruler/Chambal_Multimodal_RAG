@@ -1,0 +1,102 @@
+(aD) ysi16ug
+
+12.7 Removing the propeller/impeller
+KPL 500-650, KWM 600-700
+
+Warning
+
+Before dismantling Power-lock®, make sure that
+there is no thrust on the propeller/impeller.
+
+Loosen and remove the screw (pos. 67a).
+
+Remove the cap (pos. 66).
+
+Loosen and remove Power-lock® (pos. 118). See section
+11. Power-lock®.
+
+Lift away the propeller/impeller by means of straps.
+
+re
+
+\ x
+ANG — 5
+66e ——______ Sh 118 8
+—— 67b &
+66 ————__— — _ 8
+: ~~ 67a =
+Fig. 47 Propeller, KPL 500-650
+KPL 700-800
+1. Loosen and remove the screw (pos. 67a).
+2. Remove the cap (pos. 66).
+3. Loosen and remove the support screw (pos. 67).
+4. Remove the cover for Power-lock® (pos. 66a).
+5. Loosen and remove Power-lock® (pos. 118). See section
+11. Power-lock®.
+6. Lift away the propeller/impeller by means of straps.
++
+B
+2
+R
+g
+=
+-
++
+3
+a
+&
+8
+=
+=
+
+Fig. 49 Impeller, KWM, medium head
+
+22
+
+TMO6 2314 3914
+
+Fig. 50 Impeller, KWM, high head
+
+12.8 Removing the shaft seal
+KPL 500
+
+1.
+2.
+
+Gently remove the seal ring (pos. 104).
+
+Loosen the screw (pos. 105f) and engage the shaft seal locks
+(pos. 105e), then tighten the screw (pos. 105f) again. See fig.
+51.
+
+Loosen the set screws (pos. 104b).
+Remove the circlip (pos. 77a).
+
+Insert screws into the dismantling thread and tighten equally
+until the cartridge comes loose.
+
+Remove the shaft seal (pos. 105).
+
+105e
+/ (i Gx \
+fe’
+
++
+5
+3S
+
+@Q = a
+Engaged 3
+z
+
+Fig. 51 Shaft seal locks
+x
+B
+8
+&
+©
+
+104b 48a $
+z=
+
+Fig. 52 Shaft seal, KPL 500

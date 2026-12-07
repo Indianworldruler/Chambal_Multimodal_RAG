@@ -1,0 +1,15 @@
+**Pump Manual Illustration**
+
+**15.8 Mounting the sensors**
+
+**1. Mount the sensors according to Fig. 111.**
+
+**2. Mount the terminal board (pos. 176a), fit the screws (pos. 176b) and tighten them according to section 7.7.7.**
+
+**3. Position the sensors according to Fig. 111.**
+
+**4. Mount the motor top cover**
+
+**5. Mount the motor top cover**
+
+**6. Mount the motor top cover**

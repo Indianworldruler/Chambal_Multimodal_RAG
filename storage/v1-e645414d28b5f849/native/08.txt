@@ -1,0 +1,77 @@
+       7. Tightening torques and lubricants                    8. Electrical connection
+       The following instructions will not contain information regarding          All electrical work must be carried out by an authorised
+        torques for bolts and nuts. When assembling the pump, identify         electrician.
+        the size and class of the bolts and nuts used in the pump andEnglish
+        then use the torque table below to determine the right torque.                  Warning
+                                                                   Make sure that the earth conductor is completely(GB)                                           Stainless steel                      connected after testing.
+                                                                                                 All control panels must be earthed. If they are not
+                                        Property class 70-80                                                                                  properly earthed, this may cause lethal
+                Size of thread                  [Nm]                             accidents.
+                                                                         Switch off the power supply and control circuit and lock the main
+               M4                             2.7
+                                                                             switch in position "0".
+               M5                             5.4
+                                                              Lead colours
+               M6                             9.0
+               M8                           22.0                                                                                                             Earth (green)
+                M10                          44.0
+                M12                          76.0                                   W1 (black)
+                M16                         187.0                                                                                                                                                                                       4714
+                                                                                       V1 (white)
+                M20                         364.0                                                                                                                                                                                       2851
+                M24                         629.0                                                                                   U1 (red)                                                                                                                                                                                                                                                                                                                            TM06
+                M30                        1240.0
+                                                                                   Fig. 8  Lead colours, 3-phase power cable.
+           Fig. 6  Torque table
+
+
+                The table is for lubricated hexagon head screws                                           Earth (green)
+            Note                   or hexagon socket head cap screws.
+                                                                        W2 (black)
+
+       Lubricants                                                                         V2 (white)
+              If nothing else is specified, all O-rings are to be lubricated with                                                                                    U2 (red)
+       Rocol Sapphire Aqua-Sil.
+                                                                        W1 (black)                                4714
+        Product                              Product number
+                                                                                        V1 (white)                                 2851
+        Rocol Sapphire Aqua-Sil (1 kg)         RM2924
+                                                                                    U1 (red)                                      TM06         Castrol Optimol Paste White T (0.5 kg)    V6001176
+       Power-lock®                                                             Fig. 9  Lead colours, 6-phase power cable
+       The table below gives information about the Power-lock® keyless
+         locking device.
+
+                                                  Torque
+        Description            Thread    Screws
+                                                   [Nm]
+                                                                                                                                                                                                                                                                                                                            4714       M06.DR200-30x55       M6         12         17
+       M06.DR200-35x60       M6         12         17                                                                                                                                                                     2852
+       M06.DR200-40x65       M6         14         17                 8-wire sensor cable         11-wire sensor cable                  TM06
+       M08.DR200-50x80       M8         12         37
+                                                                                   Fig. 10 Sensor cables
+       M08.DR200-60x90       M8         14         37
+                                                               The sensor wires are numbered from 1 to 11. The use of 8-core       M08.DR400-50x80       M8         9         41
+                                                                 and 11-core sensor cables will depend on the sensors used. See
+       M08.DR400-60x90       M8         10         41                                                                                            figs 20-23.
+        M10.DR400-70x110       M10         11         83
+        M10.DR400-75x115       M10         11         83
+                                                                         Warning
+       M10.DR400-80x120       M10        12         83                                                                      The earth conductor is green and marked "PE".
+       M10.DR400-90x130       M10        13         83
+       M12.DR400-100x145      M12        12        145          Insulation measurement
+        M12.DR400-110x155      M12        13        145            After installing the pump, make sure that the power cable
+                                                                                    insulation is intact. Make an insulation test between each of the
+       M12.DR400-120x165      M12        15        145
+                                                                   phases (U, V, W) and (U, V, W) and PE. See fig. 11.
+       M14.DR400-130x180      M14        13        230
+       M14.DR400-140x190      M14        15        230                                                                                                                                                                    4714
+       M14.DR400-150x200      M14        16        230
+                                                                                                                                                                                                                                                                                                                            2853       M14.DR400-160x210      M14        16        230
+                                                                                                                                                                                                                                                                                                                            TM06           Fig. 7  Power-lock® torque table                                               U   V  W  PE                          U   V  W  PE                                                                               -
+                                                                                                                                                                                                                                                                                                                            4714
+                                                                                                                                                                                                                                                                                                                            2854
+                                                                                                                                                                                                                                                                                                                            TM06
+
+                                                                                   Fig. 11 Measuring insulation of power cables
+
+      8

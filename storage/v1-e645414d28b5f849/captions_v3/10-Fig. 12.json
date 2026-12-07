@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 10,
+  "label": "Fig. 12",
+  "box": [
+    0.06665546192842371,
+    0.528907359071129,
+    0.4678991494058561,
+    0.8565363578162114
+  ],
+  "title": "Fig. 12 Wire connection, KPL 500-600.",
+  "quality": "accepted",
+  "caption": "Figure 12 shows a wire connection diagram for KPL 500-600.",
+  "candidates": [
+    "Figure 12 shows a wire connection diagram for KPL 500-600."
+  ],
+  "geometry": null
+}

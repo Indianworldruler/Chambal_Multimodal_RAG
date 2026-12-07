@@ -1,0 +1,74 @@
+2. Safety
+          Warning                                                                                                                                                                 (GB)
+        Pump installation in pits must be carried out by
+            specially trained persons.
+          Warning                                                                                                                                                                                                                                                                                         English
+                  It must be possible to lock the mains switch in
+           position 0. Type and requirements as specified in
+        EN 60204-1, 5.3.2.
+                                                                                                                                                                                                                                                                                                         3313
+          Warning                                                                                                                                                                                                                                                          9207
+          Observe                      local                         regulations                                       setting limits for                                                                                                                                                                         TM05         manual lifting                         or                            handling.
+                                                                          Fig. 2   Single-wire lift
+          Warning
+          For safety reasons, all work in pits must be
+          supervised by a person outside the pump pit.
+
+
+          Warning
+            Pits for submersible wastewater pumps contain                                                                                                                                                              3313
+          wastewater with toxic and/or disease-causing                                                                                                                                                                  9208
+          substances. Therefore, all persons involved must
+          wear appropriate personal protective equipment                                                                                                                                                            TM05
+         and clothing, and all work on and near the pump
+                                                                          Fig. 3  Two-wire lift
+         must be carried out under strict observance of
+           the hygiene regulations in force.
+
+3. Handling and storage
+
+3.1 Handling the pump
+It is very important to use the right lifting equipment.
+The weight of the pump is stated on the pump nameplate.
+All lifting equipment must be rated for the purpose and checked
+for  damage           before                any attempts                              are                          made                                              to lift the pump.                                              The                                                                                                                                                               3313lifting     equipment                  rating                   must under                             no                                   circumstances                                            be
+exceeded.                                                                                                                                                                                                                                                                                  9208
+
+          Warning                                                                                                                                                                                                                                                                                                         TM05
+          Always lift the pump by the lifting brackets or by
+                                                                          Fig. 4  Two-wire lift         means of a fork-lift truck, never by means of the
+           cables.
+
+          Warning
+          Never lift the pump by the power cable. It may
+            result in electric short circuit and risk of electric
+          shock when the pump is connected to the mains.
+         The cable and cable entry may be damaged,                                                                                                                                                                      3313
+           leading to loss of waterproofness and
+          consequent severe damage to the motor.                                                                                                                                                                              9209
+                                                                                                                                                                                                                                                                                                         TM05
+                                                           lifting
+                                Liftingbracket                                         Fig. 5  Do not lift the pump like this
+                         brackets
+
+                                                                                 Caution  Do not lift the pump by the hydraulic parts.
+
+
+                                                                  Warning
+                                                             Make sure that the lifting eye bolts are tightened
+                                                                                                                                            3912                before attempting to lift the pump.
+                                                                      Carelessness during lifting or transportation may
+                                                                                                                                            5621               cause injury to personnel or damage to the
+                                                                                                                                            TM05              pump.
+
+  Fig. 1   Lifting brackets
+
+The pump may lose its stability during transportation, assembly or
+dismantling if tilted more than 10 ° in any direction from its normal
+position.
+
+
+
+
+
+                                                                                                    3

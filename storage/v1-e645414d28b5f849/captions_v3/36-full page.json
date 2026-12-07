@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 36,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "1. Removing the upper bearing and the bearing bracket.\n2. Assembling KPL 900-1800, KWM 100-160.\n3. Mounting the cable gland on the sensor side.\n4. Tightening the cable gland (pads) to the sensor side.\n5. Preparing the sensor wires with connectors.",
+  "candidates": [
+    "1. Removing the upper bearing and the bearing bracket.\n2. Assembling KPL 900-1800, KWM 100-160.\n3. Mounting the cable gland on the sensor side.\n4. Tightening the cable gland (pads) to the sensor side.\n5. Preparing the sensor wires with connectors."
+  ],
+  "geometry": null
+}

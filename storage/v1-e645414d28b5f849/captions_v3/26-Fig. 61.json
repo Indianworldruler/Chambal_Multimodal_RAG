@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 26,
+  "label": "Fig. 61",
+  "box": [
+    0.06605041888581605,
+    0.13211400265365203,
+    0.4712268989627101,
+    0.4885557269823523
+  ],
+  "title": "Fig. 61 KPL 500 seal bracket",
+  "quality": "accepted",
+  "caption": "Note: Make sure the shaft seal is engaged with the seal bracket. See fig. 61.",
+  "candidates": [
+    "Note: Make sure the shaft seal is engaged with the seal bracket. See fig. 61."
+  ],
+  "geometry": null
+}

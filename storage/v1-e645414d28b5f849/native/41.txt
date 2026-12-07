@@ -1,0 +1,79 @@
+16. Starting-up the pump                               16.2 Direction of rotation
+
+          Warning                                                The pump may be started for a very short period                                                                                                                                                                                             (GB)
+          Before starting work on the pump, make sure that          Note    without being submerged to check the direction
+                                                                                of rotation.           the fuses have been removed or the mains switch
+          has been switched off. Make sure that the power
+                                                                  Warning          supply cannot be accidentally switched on.                                                                                                                                                                                                   English
+                                                                      For Ex pumps, the check must be carried out
+         Make sure that all protective equipment has been
+                                                                         outside the Ex area.
+          connected correctly.
+         The pump must not run dry.                       Check the direction of rotation before starting up the pump.
+                                                     An arrow on the stator housing shows the correct direction of
+          Warning
+                                                                               rotation. Correct direction of rotation is clockwise when viewed
+         The pump must not be started if the atmosphere       from above.
+            in the pit is potentially explosive.
+                                                                     16.2.1 Checking the direction of direction
+          Warning                                        Check the direction of rotation in the following way every time the
+                                                    pump is connected to a new installation.
+                  It may lead to personal injuries or death to open
+           the clamp while the pump is operating.                   1.  Let the pump hang from a lifting device, e.g. the crane used
+                                                                                      for lowering the pump into the well.
+16.1 General startup procedure                                     2.  Start and stop the pump while observing the movement (jerk)
+                                                                                 of the pump. If connected correctly, the pump will rotate
+This procedure applies to pumps in new installations as well as to                                                                         clockwise, i.e. it will jerk counter-clockwise. See fig. 114.
+pumps being started up after service inspections, if startup takes
+                                                                              3.   If the direction of rotation is wrong, interchange any two of theplace some time after the pump was placed in the pit.
+                                                              phases in the power cable.
+1. Remove the fuses and check that the propeller/impeller can
+    rotate freely. Turn the propeller/impeller by hand.
+
+          Warning
+         The propeller/impeller can have sharp edges -
+          wear protective gloves.
+
+2. Check the condition of the oil in the oil chamber. See also
+   section 10.5 Oil check and oil change.
+3. Check that the system, screws, gaskets, pipework and valves
+    etc. are in correct condition.
+4. Mount the pump in the system.
+5. Switch on the power supply.
+6. Check whether the monitoring units, if used, are operating
+    satisfactorily.
+7. Pump with sensor: Switch on the IO 113 and check that
+   there are no alarms or warnings.
+8. Check the setting of air bells, float switches or electrodes.
+9. Check the direction of rotation. See section 16.2 Direction of
+    rotation.
+10. Open the isolating valves, if fitted.
+11. Check that the liquid level is above the motor for S1 operation
+   and above the cable entry for S3 operation. If the liquid is not
+    at the minimum level, do not start the pump.
+12. Start the pump and let it run briefly, and check if the liquid
+    level is being lowered.                                                                                                                                                                                                                                                 1715
+13. Observe if the discharge pressure and input current are                                                                                                                                                                       4220   normal. If not there might be air trapped inside the pump.
+                                                                                                                                                                                                                                                                                                         TM06          Trapped air can be removed from the pump
+    Note    housing by tilting the pump by means of the              Fig. 114  Jerk direction
+              lifting chain when the pump is in operation.
+
+            In case of abnormal noise or vibrations from the
+         pump, other pump failure, power supply failure or
+          water supply failure, stop the pump immediately.
+   Caution
+        Do not attempt to restart the pump until the cause
+            of the fault has been found and the fault
+           corrected.
+
+After one week of operation or after replacement of the shaft seal,
+check the condition of the oil in the oil chamber. For pumps
+without sensor, this is done by taking a sample of the oil.
+Every time the pump has been removed from the pit, go through
+the above procedure when starting up again.
+
+
+
+
+
+                                                                                                   41

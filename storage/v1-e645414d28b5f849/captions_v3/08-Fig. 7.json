@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 8,
+  "label": "Fig. 7",
+  "box": [
+    0.06605041888581605,
+    0.3601425062165974,
+    0.49210081982011555,
+    0.8787689571425921
+  ],
+  "title": "Fig. 7 Power-lock® torque table",
+  "quality": "accepted",
+  "caption": "Description: Three lead screws. Torque 12 Nm. M06. DR200-30X55. M06. DR200-30X65. M06. DR200-60X65. M08. DR200-50X80. M08. DR200-60X90. M08. DR200-75",
+  "candidates": [
+    "Description: Three lead screws. Torque 12 Nm. M06. DR200-30X55. M06. DR200-30X65. M06. DR200-60X65. M08. DR200-50X80. M08. DR200-60X90. M08. DR200-75"
+  ],
+  "geometry": null
+}

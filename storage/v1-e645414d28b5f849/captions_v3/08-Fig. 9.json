@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 8,
+  "label": "Fig. 9",
+  "box": [
+    0.5090420250131302,
+    0.34983372631661963,
+    0.8136909036075368,
+    0.5126398589435496
+  ],
+  "title": "Fig. 9 Lead colours, 6-phase power cable",
+  "quality": "accepted",
+  "caption": "Earth (green), W2 (black), V2 (white), U2 (red), W1 (black), V1 (white), U1 (red),",
+  "candidates": [
+    "Earth (green), W2 (black), V2 (white), U2 (red), W1 (black), V1 (white), U1 (red),"
+  ],
+  "geometry": null
+}

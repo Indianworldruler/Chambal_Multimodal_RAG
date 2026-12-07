@@ -1,0 +1,7 @@
+Pump manual illustration for retrieval. Table headings and arrows:
+| Pump | Pumping Speed | Pumping Rate | Pump Power |
+|------|-------------------|-------------------|-------------------|
+| I113 | 1000 RPM | 1000 RPM | 1000 W |
+| I114 | 1000 RPM | 1000 RPM | 1000 W |
+| I115 | 1000 RPM | 1000 RPM | 1000 W |
+| I116 |

@@ -1,0 +1,26 @@
+         Pos.  Component                   Material                  DIN                  ASTM
+
+        250b  Washer/rubber seal/washer     Stainless steel/NBR rubber
+         252   Sensor cableEnglish
+         270   Lock nut                       Steel
+         271   Lock washer                   Steel(GB)
+         288   Bearing temperature sensor
+         488   O-ring                 NBR rubber
+         520   Moisture switch, upper
+         520c  Screw                          Stainless steel               X5CrNi-189-1.4301          A276-304
+         521   Moisture switch, lower
+        521a  Washer                        Stainless steel               X5CrNi-189-1.4301          A276-304
+        521b  Screw                          Stainless steel               X5CrNi-189-1.4301          A276-304
+        522a  Cross head screw M6x10       Stainless steel               X5CrNi-189-1.4301          A276-304
+        522b   Spring washer M6 Zn DIN 127
+        522d  Sensor bracket for WIO
+         523  WIO sensor
+        523a  Cable gland
+         528  PVS 3 pump vibration sensor
+         529  SM 113
+
+
+
+
+
+      60

@@ -1,0 +1,3 @@
+The pump manual illustration is a table of resistance values for the PT100 sensor. The table is organized in a grid format with the sensor's resistance values listed in the first column, followed by the corresponding resistance values in the second column. The table is divided into two main sections: the first section lists the resistance values for the sensor's resistance range from 0 to 100, while the second section lists the resistance values for the sensor's resistance range from 100 to 190.
+
+The table is labeled as "Resistance table for the PT100 sensor" and includes the following components:

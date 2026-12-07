@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 28,
+  "label": "Fig. 73",
+  "box": [
+    0.5129747919675682,
+    0.32332540407883015,
+    0.914218524323792,
+    0.5407166832133313
+  ],
+  "title": "Fig. 73 Position of sensors, column 650-1800",
+  "quality": "accepted",
+  "caption": "The diagram shows the position of sensors, a column, and a number of other objects.",
+  "candidates": [
+    "The diagram shows the position of sensors, a column, and a number of other objects."
+  ],
+  "geometry": null
+}

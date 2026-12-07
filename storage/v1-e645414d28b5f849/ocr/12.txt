@@ -1,0 +1,61 @@
+(aD) ysi16ug
+
+8.4 Wiring diagrams
+Power cables
+
+Control cable 1 L2  L3 PE
+
+Fig. 16 Direct-online-starting (DOL), one power cable
+
+Control cable L141 L2  L3 PE
+
+71
+
+T
+
+I
+Poe
+
+3
+5
+S
+=
+s
+
+ol
+m
+<
+s
+
+| _»v
+m
+
+Fig. 17 Direct-online-starting (DOL), two power cables
+
+12
+
+TMOS5 6180 4512
+
+TMO5 6181 4512
+
+Control cable 1 L2 L3 PE
+]
+|
+]
+]
+|
+]
+]
+1
+
+3.) PE
+
+Fig. 18 Direct-online-starting (DOL), three power cables
+
+Control cable 1 L2 13 PE
+
+Fig. 19 Star-delta starting (Y/D), one power cable
+
+TMO5 6182 4512
+
+TMOS5 6183 4512

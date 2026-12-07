@@ -1,0 +1,46 @@
+       8.4 Wiring diagrams
+
+      Power cables
+
+             Control cable   L1    L2   L3   PE                                Control cable  L1    L2   L3   PEEnglish
+(GB)
+
+
+
+
+
+                                    U1 W1
+                                      V1 PE                                                       U1 W1  U2 W2  U3 W3
+                                                                                                      V1  PE  V2  PE  V3  PE
+
+
+          M                 M                                                                                                                                                               4512                                                                                                                                                         4512
+              ~3                                                               6180             ~3                                                              6182
+                                                                                                                                                               TM05                                                                                                                                                         TM05
+
+           Fig. 16 Direct-online-starting (DOL), one power cable                  Fig. 18 Direct-online-starting (DOL), three power cables
+
+
+             Control cable   L1    L2   L3   PE                                 Control cable   L1    L2  L3   PE
+
+
+
+
+
+                                                                                                            PE
+                                                                                         W1   W2
+                                                                                                            V1    V2
+                                U1 W1 U2 W2                                                          U1    U2
+                                   V1  PE  V2  PE
+
+
+          M                 M                                                                                                                                                               4512                                                                                                                                                         4512
+              ~3                                                             6181              ~3                                                           6183
+                                                                                                                                                               TM05                                                                                                                                                         TM05
+           Fig. 17 Direct-online-starting (DOL), two power cables                 Fig. 19 Star-delta starting (Y/D), one power cable
+
+
+
+
+
+      12

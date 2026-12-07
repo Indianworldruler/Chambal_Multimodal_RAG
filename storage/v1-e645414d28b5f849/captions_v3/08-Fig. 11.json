@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 8,
+  "label": "Fig. 11",
+  "box": [
+    0.5094453699448529,
+    0.695700747383462,
+    0.9509243492318803,
+    0.9563686343666493
+  ],
+  "title": "Fig. 11 Measuring insulation of power cables",
+  "quality": "accepted",
+  "caption": "Warning The earth conductor is green and marked \"PE\". Insulation measurement. After installing the pump, make sure that the power cable insulation is intact. Make an insulation test between each of the phases (U, V, W) and (U, V, W) and PE. See fig. 11.",
+  "candidates": [
+    "Warning The earth conductor is green and marked \"PE\". Insulation measurement. After installing the pump, make sure that the power cable insulation is intact. Make an insulation test between each of the phases (U, V, W) and (U, V, W) and PE. See fig. 11."
+  ],
+  "geometry": null
+}

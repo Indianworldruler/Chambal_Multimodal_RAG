@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 34,
+  "label": "Fig. 92",
+  "box": [
+    0.5234625808331145,
+    0.4202375615860674,
+    0.9219031069459034,
+    0.6659904715567473
+  ],
+  "title": "Fig. 92 Turbulence optimiser and discharge casing protector",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "TM09 2-304 4614",
+    "TM09 2034 4614"
+  ],
+  "geometry": null
+}

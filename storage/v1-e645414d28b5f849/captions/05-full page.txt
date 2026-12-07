@@ -1,0 +1,19 @@
+The pump manual illustration is a table with the following components and their positions:
+- KPL (Kinematics of Pumps)
+- KWM (Kinematics of Pumps)
+- Column pipe diameter
+- Pump pressure range
+- Pump pressure range
+- Extra head
+- Voltage (I)
+- Voltage (V)
+- Voltage (I)
+- Voltage (V)
+- Voltage (I)
+- Voltage (I)
+- Voltage (I)
+- Voltage (I)
+- Voltage (I)
+- Voltage (I)
+- Voltage (I)
+- Voltage (I

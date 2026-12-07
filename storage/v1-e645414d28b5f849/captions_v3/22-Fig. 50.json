@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 22,
+  "label": "Fig. 50",
+  "box": [
+    0.5154958003709296,
+    0.04313540062258759,
+    0.9172437138918067,
+    0.22404244393464223
+  ],
+  "title": "Fig. 50 Impeller, KWM, high head",
+  "quality": "accepted",
+  "caption": "The diagram shows a high-head impeller, KWM, with a length of 67a.",
+  "candidates": [
+    "The diagram shows a high-head impeller, KWM, with a length of 67a."
+  ],
+  "geometry": null
+}

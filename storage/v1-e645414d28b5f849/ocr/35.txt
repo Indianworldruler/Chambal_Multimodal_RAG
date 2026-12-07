@@ -1,0 +1,98 @@
+KPL 900-1800, KWM 800-1600
+
+1. Mount two shackles with lifting straps in the anti-rotation
+brackets/lifting brackets and connect them to a crane hook.
+
+2. Loosen and remove the screws (pos. 184a).
+3. Lift away the discharge casing (pos. 117).
+
+Fig. 94 Discharge casing, KPL
+
+14.10 Removing the rotor with bearings
+
+KPL 900-1800, KWM 800-1600
+
+1. Mount an eyebolt in the drive end of the shaft and place a
+crane hook in the eyebolt.
+
+2. Loosen and remove the screw (pos. 184).
+
+3. Gently lift the rotor up 10-15 cm, so as to get access to the
+cables and the moisture switch (pos. 521).
+
+4. Disconnect the following sensor wires:
+
+* moisture switch
+
+* bearing temperature sensor
+
++ WIO sensor with transient protector, if fitted.
+5. Lift away the rotor with bearing bracket.
+
+TMO6 2307 3914
+
+TMO6 2306 3914
+
+14.11 Removing the lower bearings
+
+KPL 900-1800, KWM 800-1600
+
+1. Place the rotor with bearing cover in vertical position on a
+suitable, stable workbench.
+
+2. Loosen the cable gland (pos. 523a) from both sides of the
+lower bearing bracket (pos. 155). See fig. 95.
+
+3. Disconnect the WIO sensor from the transient protector, cut
+off the spade connectors of the water-in-oil sensor (pos. 523)
+and pull out the cable through the cable glands.
+
+4. Loosen and remove the screw for the WIO sensor bracket
+(pos. 522d) and remove the WIO sensor with bracket.
+
+5. Loosen and remove the screws (pos. 521b) for the moisture
+switch (pos. 521).
+
+6. Mount three eyebolts on the lower bearing bracket (pos. 155),
+placed at 120 ° angles.
+
+7. Fit straps into the eyebolts and place a crane hook in all three
+straps
+
+8. Loosen and remove the screws (pos. 182b) for the bearing
+cover (pos. 60).
+
+9. Gently lift the lower bearing bracket (pos. 155) free of the
+bearings and the shaft.
+
+10. Unlock the lock washer (pos. 271), loosen and remove the
+bearing lock nut (pos. 270).
+
+11. Remove the bearings (pos. 153, 153a) using a press, and by
+pressing on the inner ring of the bearings.
+
+12.Remove the bearing bracket cover (pos. 60) of the lower
+bearing bracket from the shaft.
+
+182b 60 172-288
+\ \ \
+
+m:
+
+tl
+“ES \
+
+/ If
+
+/ if \ \
+184 523a
+
+| \ \
+522d 523 155 270 = 271 153a 153 72
+Fig. 95 Lower bearing bracket, column 900-1800
+
+TMO6 2302 3914
+
+35
+
+English (GB)

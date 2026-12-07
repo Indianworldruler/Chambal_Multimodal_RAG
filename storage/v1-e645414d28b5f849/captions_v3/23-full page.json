@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 23,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "accepted",
+  "caption": "1. Remove the rotor with bearings.\n2. Mount an eyeball in the drive end of the shaft and lift it in a crane.\n3. Remove the shaft seal (pos. 105).\n4. Remove the shaft seal (pos. 105).\n5. Remove the shaft seal (pos. 105).\n6. Remove the shaft seal (pos. 105).\n7. Remove the shaft seal (",
+  "candidates": [
+    "1. Remove the rotor with bearings.\n2. Mount an eyeball in the drive end of the shaft and lift it in a crane.\n3. Remove the shaft seal (pos. 105).\n4. Remove the shaft seal (pos. 105).\n5. Remove the shaft seal (pos. 105).\n6. Remove the shaft seal (pos. 105).\n7. Remove the shaft seal ("
+  ],
+  "geometry": null
+}

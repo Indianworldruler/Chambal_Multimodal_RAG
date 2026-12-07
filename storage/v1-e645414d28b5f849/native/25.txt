@@ -1,0 +1,73 @@
+13. Assembling KPL 500-800, KWM 600-700                                                             Make sure the WIO sensor is placed correctly in
+                                                                            Note
+Before assembling                                                               relation to the direction of rotation. See fig. 60.                                                                                                                                                                                             (GB)•  Clean and check all parts.
+•  Replace defective parts with new parts.
+•  Order the necessary service kits.•  Always replace gaskets and O-rings.                                                                                                                                                                                                                                              English
+
+During assembling
+•  Lubricate and tighten screws, nuts and O-rings according to
+   section 7. Tightening torques and lubricants.
+
+13.1 Mounting the upper bearing bracket                                                                                                                                                                                              4914
+KPL 500-800, KWM 600-700                                                                                                                                                                                                                                         3112
+1. Place the stator housing (pos. 55) on two wooden beams.
+2.  Lubricate and fit the O-ring (pos. 157a) on the upper bearing                                                                                                                                                            TM06
+   bracket (pos. 61c).
+                                                                          Fig. 60 Correct position of the WIO sensor
+3. Place the bearing bracket (pos. 61c) on the stator housing
+   (pos. 55) and tighten the screws (pos. 183).                        13. Mount the cable gland (pos. 523a) and take the WIO sensor
+4. Place the wires correctly through each cable bushing, so that          cable through the cable gland, making sure that the cable
+   they fit the correct cable gland (pos. 198f, 198e).                      length on the WIO sensor side is correct. The cable must not
+5.  Fit the cable glands (pos. 198f, 198e) and cable entries (pos.           interfere with the shaft seal.
+   168c).                                                            14. Tighten the cable gland (pos. 523a).
+6.  Fit the screws (pos. 181c) and tighten according to section         15. Lubricate and fit the O-ring (pos. 72) on the lower bearing
+    7. Tightening torques and lubricants.                                 bracket (pos. 155).
+7. Turn the stator housing (pos. 55) with the upper bearing            16. Lower the shaft (pos. 172) with the lower bearing housing until
+   bracket (pos. 61c) upside down.                                       there is a gap of 15-20 cm between the stator housing (pos.
+                                                                      55) and the lower bearing bracket (pos. 155).
+13.2 Mounting the bearings and the lower bearing                                                                     17. Connect the sensor wires according to the wiring diagrams.
+    bracket                                              See section 20. Drawings.
+KPL 500-800, KWM 600-700                                         18. Lower the shaft into place in the stator housing, making sure
+1. Heat the upper bearing (pos. 154) to 120 °C and mount it on           the upper bearing is centred in the upper bearing bracket
+   the shaft.                                                             while lowering the shaft into place.
+2. When the upper bearing has cooled down, lubricate the outer       19. Mount the screws (pos. 184) and tighten them according to
+    ring with Castrol Optimol Paste White T.                               section 7. Tightening torques and lubricants.
+3. Place the lower bearing bracket cover on the shaft.
+                                                                            Note   Do not pinch the cables while lowering the shaft.
+4. Heat both lower bearings (pos. 153) to 120 °C and mount
+   them on the shaft.
+5.  Lubricate the shaft sleeve (pos. 154a) with oil and mount it on      13.3 Mounting the discharge casing
+   the shaft and tighten the set screws according to section          KPL500-800, KWM 600-700
+    7. Tightening torques and lubricants.
+                                                                              1.  Lubricate and fit the O-ring (pos. 72a) on the lower bearing
+6. Mount the circlip (pos. 187) on the shaft.                             bracket (pos. 155).
+7. Press the seal ring (pos. 154b) into the lower bearing bracket       2. KPL 500 only: Fit the seal bracket (pos. 186a) and tighten the
+   (pos. 155). See fig. 59.                                          screw (pos. 186) according to section 7. Tightening torques
+8. Heat up the lower bearing bracket to 120 °C and press the           and lubricants.
+    shaft with bearings into the bearing bracket (pos. 155).               3. KPL 700-800 and KWM 700: Mount the non-return valve
+9. Mount the screws (pos. 182b) and tighten them according to           (pos. 196) in the discharge casing.
+   section 7. Tightening torques and lubricants.                          4. Lower the discharge casing (pos. 117) into place.
+                                                                              5. Mount the screws (pos. 184a) and tighten them according to
+                                                                          section 7. Tightening torques and lubricants.
+                                                                              6. KWM 600-700 only: Lubricate and mount the O-ring (pos.
+                                                                   488) on the discharge casing (pos.117).
+
+                                                                The turbulence optimiser and the discharge
+                                                                            Note    casing protector will be mounted at the end of the
+                                                                  assembly procedure.
+
+
+
+                                                                                                                                            3914
+                                                                                                                                            2301
+                                                                                                                                            TM06
+
+  Fig. 59 Lower bearing, KPL 500-800, KWM 600-700
+
+10. Mount the moisture switch (pos. 521).
+11. Mount the lower bearing temperature sensor (pos. 288).
+12. Mount the WIO sensor bracket (pos. 522d) and the WIO
+   sensor (pos. 523).
+
+
+                                                                                                   25

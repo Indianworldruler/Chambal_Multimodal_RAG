@@ -1,0 +1,19 @@
+{
+  "schema": "enhanced-v3",
+  "page": 4,
+  "label": "full page",
+  "box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "title": "",
+  "quality": "rejected",
+  "caption": "",
+  "candidates": [
+    "1. Nameplate\n2. Storing the pump\n3. Identification\n4. Description\n5. Description\n6. Description\n7. Description\n8. Description\n9. Description\n10. Description\n11. Description\n12. Description\n13. Description\n14. Description\n15. Description\n16. Description\n17. Description\n18. Description\n19. Description",
+    "Pump."
+  ],
+  "geometry": null
+}

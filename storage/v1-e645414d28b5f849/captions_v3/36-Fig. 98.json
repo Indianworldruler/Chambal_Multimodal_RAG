@@ -1,0 +1,18 @@
+{
+  "schema": "enhanced-v3",
+  "page": 36,
+  "label": "Fig. 98",
+  "box": [
+    0.5091428612460609,
+    0.41536815942324823,
+    0.9152268866530987,
+    0.6337107026378785
+  ],
+  "title": "Fig. 98 Correct position of WIO sensor",
+  "quality": "accepted",
+  "caption": "The diagram shows a WIO sensor. The sensor is placed correctly in relation to the direction of rotation.",
+  "candidates": [
+    "The diagram shows a WIO sensor. The sensor is placed correctly in relation to the direction of rotation."
+  ],
+  "geometry": null
+}

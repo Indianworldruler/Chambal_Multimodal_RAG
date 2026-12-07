@@ -1,0 +1,13 @@
+| Component | Label | Position |
+|----------|--------|--------|
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump | Oil pump | Oil pump |
+| Oil pump |

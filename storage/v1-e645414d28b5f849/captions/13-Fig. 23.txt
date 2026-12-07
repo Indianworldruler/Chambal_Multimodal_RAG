@@ -1,0 +1,4 @@
+| Figure | Component Label | Position | Table Header | Arrow |
+|----------|--------------|----------|--------|--------|
+| Fig. 22 Standard sensor connection, SM 113 inside the pump | SM 113 inside the pump | See also fig. 117. | 117. | 118. |
+| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |

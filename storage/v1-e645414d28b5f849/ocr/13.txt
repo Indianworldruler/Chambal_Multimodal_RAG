@@ -1,0 +1,75 @@
+Sensor cables
+
+:
+
+Thermal switch
+
+3}{__ Moisture switch
+
+[| _—
+{>| <O]8 <  Pt100 sensor
+Fy |f|eom ® Earth
+[>| <O) 2 |Co ——- conductor
+Fl |: |Cream S) Water-in-oil
+S <|s|Craa ZZ wio sensor
+5 T
+— <O)|#|CEED Transient
+<O| $| Com protector =
+o|g]o =
+=
+o|8]o &
+z 8
+o|8}o =
+z
+Fig. 20 Standard sensor connection, SM 113 outside the pump. See also fig. 115.
+=
+8
+I 3
+FE 2
+H z
+IF} 2
+[>| 8
+| ° =
+EI g 5
+B 4 &
+Ea aca g
+=
+z
+Fig. 21 FPV sensor connection, SM 113 outside the pump. See also fig. 116.
+=
+3|C=—________
+:|Co=5
+2 cS M M
+°
+°
+° H
+° fl <
+° E E
+Fy 8 3
+a ©
+Ph a
+S 8
+I] =
+ha =
+=
+3
+8
+@
+£
+2
+2
+x
+=z
++
+Ni
+Pe
+&
+2
+s
+fl
+
+Fig. 23 FPV sensor connection, SM 113 inside the pump. See also fig. 118.
+
+13
+
+English (GB)

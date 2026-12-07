@@ -1,0 +1,132 @@
++
+5
+a
+&
+g
+=
+-
+176a
+288
+520
+528
+x
+176 &
+$
+&
+&
+8
+=
+-
+14.5 Removing the suction casing
+KPL 900-1800, KWM 800-1600
+1. Mount shackles in the suction casing (pos. 12a), and mount
+crane hooks with lifting straps in the shackles.
+2. Loosen and remove the screws (pos. 26).
+3. Lift away the suction casing with the crane.
+46a ! L
+| eX — 26b
+46 | iN 26
+| IN
+H IN
+J ! =
+: 8
+a) | :
+Q lr jo &
+4se— LJ 8
+' =
+Fig. 84 Suction casing, KPL
+I
+46a—
+26b
+26
+46—— |
+|
+123 |
+a 1
+:
+| 3
+1 ©
+| &
+&
+| ©
+| $
+2
+
+Fig. 85 Suction casing, KWM, medium head
+
+TMO6 2502 4414
+
+Fig. 86 Suction casing, KWM, high head
+
+14.6 Removing the wear ring
+
+KPL 900-1800, KWM 800-1600
+
+1. Place the suction casing on two wooden beams with the wear
+ring facing downwards. Make sure the beams are placed in
+such way that there is access to all set screws (pos. 46a).
+
+2. Loosen and remove the set screws (pos. 46a).
+
+3. Lift the suction casing, and the wear ring will separate from
+the suction casing. If not, lift the suction casing slightly over
+the beams and loosen the wear ring using a hammer.
+
+14.7 Removing the propeller/impeller
+KPL 900-1800, KWM 800-1600
+
+1. Loosen and remove the screw (pos. 67a).
+2. Remove the cap (pos. 66).
+
+3. KPL propeller only: Loosen and remove the support screw
+(pos. 67) and Power-lock® cover (pos. 66a). See fig. 87.
+
+4. Loosen and remove Power-lock® (pos. 118). See section
+11. Power-lock®.
+
+5. Lift away the propeller/impeller using lifting straps.
+
+=
+
+3
+
+2
+
+2
+
+g
+
+°
+
+s
+
+=
+
+e
+110
+110a
+118
+
+=
+
+S
+
+3
+
+—67b a
+
+2
+
+&
+
+— 66 g
+
+=
+
+e
+
+Fig. 88 Impeller, KWM, medium head
+
+33
+
+English (GB)

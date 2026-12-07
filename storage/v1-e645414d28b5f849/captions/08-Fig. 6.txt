@@ -1,0 +1,21 @@
+The pump manual illustration is a table for a lubricated hexagon head screw. The table is labeled "Torque table" and includes the following components:
+
+- M4
+- M5
+- M6
+- M8
+- M10
+- M12
+- M16
+- M20
+- M24
+- M30
+
+The table is divided into two columns:
+
+- **Column 1:** Torque (Nm)
+- **Column 2:** Property class
+
+The table is structured as follows:
+
+| Torque (Nm) |

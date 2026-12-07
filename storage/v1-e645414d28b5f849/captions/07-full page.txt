@@ -1,0 +1,6 @@
+| Pos. | Designation | Description | Part number |
+|----|----------|-----------|-----------|
+| A | Torque wrench | 0-5.6-0.0 mm | 98803499 |
+| B | Crimping tool | 0-5.6-0.0 mm | 98803499 |
+| C | Lifting tools | 0-5.6-0.0 mm | 98803499 |
+| D | Shackle | 0-5.6-0.
