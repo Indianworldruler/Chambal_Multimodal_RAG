@@ -6,15 +6,19 @@ import streamlit as st
 from src.config import ROOT, REPOS
 from src.analysis import case_study, sensitivity
 from src.assistant import ask
+from cloud_runtime import cloud_enabled, isolated_ask
 from src.evaluation import dataset, evaluate, records, routing, summary, subset, run_folder, DEVELOPMENT_IDS, RELEASE
 from src.index import status, current, INDEX_SCHEMA_V4
 from src.manual import page_image
 
 st.set_page_config(page_title='Chambal · Service manual assistant',layout='wide')
+CLOUD_MODE = cloud_enabled()
 sections=['RAG assistant','Manual and dataset','Original problem analysis','Actual RAG evaluation',
           'Recommendation and risk controls','System setup']
 st.sidebar.title('Chambal Pump Sets')
-st.sidebar.caption('After-sales service · Local workspace')
+st.sidebar.caption('After-sales service · '+('Cloud workspace' if CLOUD_MODE else 'Local workspace'))
+if CLOUD_MODE:
+    st.sidebar.caption('Isolated inference · automatic memory release after each question')
 section=st.sidebar.radio('Workspace',sections)
 labels={'M4':'Automatic routing','M1':'Text only','M2':'Text and captions','M3':'Page images'}
 
@@ -63,7 +67,7 @@ try:
             else:
                 with st.spinner(f'{method}: Retrieving manual evidence…'):
                     print(f'[Streamlit RAG] Requested approach: {method}', flush=True)
-                    result = ask(question, approach=method)
+                    result = (isolated_ask if CLOUD_MODE else ask)(question, approach=method)
                     selected = result['selected']
                     print(f'[Streamlit RAG] Requested: {method}; executed: {selected}; '
                           f'classification: {result.get("detected") or "direct"}', flush=True)
@@ -143,7 +147,9 @@ try:
             ready=False
         if not ready:
             st.warning('Publish V4 first: python prepare.py --upgrade-v4')
-        if st.button('Start or resume evaluation',type='primary',disabled=not ready):
+        if CLOUD_MODE:
+            st.info('Live batch evaluation is disabled in Cloud mode to protect the shared memory limit. Saved results remain available below. Run or resume evaluation locally using the existing CLI or local application.')
+        if st.button('Start or resume evaluation',type='primary',disabled=not ready or CLOUD_MODE):
             bar=st.progress(0)
             evaluate(list(labels) if method=='All' else [method],limit,
                      lambda n,total,msg:bar.progress(n/total,text=f'{msg} · {n}/{total}'))
@@ -227,6 +233,7 @@ try:
         st.metric('Free project-volume space',f'{free:.1f} GiB')
         st.caption('A ready marker verifies that preparation recorded local model availability; it does not run model inference.')
         st.write('**Runtime settings:**', {k:os.getenv(k,'default') for k in ('RAG_DEVICE','RAG_IMAGE_EDGE','OMP_NUM_THREADS','MKL_NUM_THREADS')})
+        st.caption('Cloud memory isolation: enabled (one worker per question; no full-app reboot).' if CLOUD_MODE else 'Cloud memory isolation: disabled (normal local inference).')
         st.write('**Local model roles:**',{'Text embedding':REPOS['text'],'Image embedding':REPOS['clip'],'Text generation':REPOS['writer'],'Visual inference':REPOS['vision']})
         st.table(pd.DataFrame([(k,str(v)) for k,v in state.items()],columns=['Resource','Status or cached count']))
         st.caption('V4.1 reuses the published enhanced-v4 index. The new focused OCR and verification work at query time. Do not rebuild an already prepared index for this update.')
@@ -254,3 +261,5 @@ try:
 except Exception as exc:
     st.error(f'{type(exc).__name__}: {exc}')
     st.caption('For missing models or indexes, open System setup. For memory errors, see the CPU and image-size settings in README.md.')
+    if CLOUD_MODE:
+        st.caption('Cloud inference cannot exceed the hosting memory limit. If a single question still crashes, run it locally.')
