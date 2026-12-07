@@ -1,0 +1,151 @@
+question_id,question,question_type,expected_answer,source_manual,source_page,source_section,safety_sensitive
+Q001,Who may install a pump in a pit?,text,Specially trained persons.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q002,Where must the person supervising pit work be stationed?,text,Outside the pump pit.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q003,Why do wastewater pits require protective clothing and strict hygiene?,text,The wastewater may contain toxic or disease-causing substances.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q004,Where can a lifting crew find the pump weight?,text,On the pump nameplate.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q005,What must be checked about lifting equipment before use?,text,Its load rating must be suitable and it must be checked for damage.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q006,What tilt from the normal position can cause loss of stability during transport?,text,More than 10 degrees in any direction.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q007,Why can lifting by the power cable compromise waterproofing?,text,It can damage the cable and cable entry.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q008,What must be checked on the lifting eye bolts before lifting?,text,They must be tight.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",3,2–3.1,true
+Q009,How should a pump exposed to freezing air after its pit was emptied be prepared before starting?,text,Immerse it in liquid for a short period.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q010,What method of thawing is expressly prohibited?,text,Using an open flame.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q011,"How often should a dry-stored pump’s propeller be turned by hand, and why?",text,At least every two months to prevent the seals from seizing.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q012,What operating schedule applies to a submerged pump in storage?,text,Run it for 30 seconds every month.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q013,How should the pump surface be protected against corrosion in storage?,text,Clean it regularly and spray it with corrosion-inhibiting oil.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q014,Where should the spare nameplate be attached?,text,At the cable end in the control cabinet.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q015,When may the protective covering on the free cable end be removed?,text,When the electrical connection is about to be made.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q016,Where on the pump is the main nameplate fixed?,text,On the side of the stator housing near the motor cable entry.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",4,3.2–4.1,true
+Q017,Which supplied documents identify the pump by its type designation?,text,The order confirmation and other documentation supplied with the pump.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",5,5,false
+Q018,Why does the service tools introduction suggest having pallets available?,text,"To support removed components such as the suction casing, discharge casing, propeller or motor.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",6,6,true
+Q019,What two fastener properties determine the torque table entry during assembly?,text,Size and property class.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7–8,true
+Q020,What is the default lubricant for O-rings?,text,Rocol Sapphire Aqua-Sil.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7–8,true
+Q021,Who is authorised to perform the electrical work?,text,An authorised electrician.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7–8,true
+Q022,What determines whether an eight-core or eleven-core sensor cable is used?,text,The sensors installed.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7–8,true
+Q023,What does the manual require for all control panels regarding protective earthing?,text,All control panels must be earthed.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7–8,true
+Q024,Which software is recommended for detailed diagnosis of the WIO current?,text,PC Tool.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",9,8.1,true
+Q025,Where can faults be identified when an IO 113 is fitted without an SM 113?,text,On the IO 113 display.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",9,8.1,true
+Q026,"With the SM 113 inside the pump, what access is needed for analogue sensor diagnosis using a multimeter?",text,Access to the terminal box.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",9,8.1,true
+Q027,Which kind of sensor fault finding remains possible with the pump submerged and SM 113 inside?,text,Testing on/off switches.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",9,8.1,true
+Q028,What measurement mode is specified for Pt100 fault finding?,text,Resistance in ohms.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",9,8.1,true
+Q029,Which pumps support the direct wire-joint connection described in section 8.2.1?,text,KPL 500–600.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",10,8.2,true
+Q030,Which two terminal-board connection classes does the manual distinguish?,text,Low voltage and high voltage.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",10,8.2,true
+Q031,How does the FPV version affect selection of protective sensors?,text,Sensors may be chosen individually.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",14,9,true
+Q032,How many stator Pt100 sensors are factory-installed and how many are connected as standard?,text,Three are installed and one is connected as standard.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",14,9,true
+Q033,How should the pump be cleaned before maintenance and its parts treated after dismantling?,text,Flush the pump thoroughly with clean water beforehand and rinse the parts with water after dismantling.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",15,10.1–10.3,true
+Q034,Which sealing items should always be replaced during overhaul?,text,Gaskets and O-rings.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",15,10.1–10.3,true
+Q035,When should a storm-water pumping station schedule service relative to its main working periods?,text,Before and after the main working periods.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",15,10.1–10.3,true
+Q036,How often does the manual require general inspection under normal operating conditions?,text,Twice a year.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",15,10.1–10.3,true
+Q037,What moving-part condition must be met after locking out the mains for service?,text,All rotating parts must have stopped.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",15,10.1–10.3,true
+Q038,"For a new pump without WIO, when does section 10.3.1 require the first oil-level check?",text,After one month of operation.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q039,Where should the removal tube reach when extracting used oil?,text,The bottom of the oil chamber.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q040,Which cable conditions are checked alongside waterproofness of the entry?,text,The cables must not be sharply bent or pinched.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q041,How is the shaft checked for signs of bearing trouble?,text,Turn it by hand and check for noise or heavy operation.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q042,Who should perform a general overhaul arising from defective bearings or poor motor function?,text,An authorised service workshop.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q043,What change is recommended when the specified impeller clearance is exceeded?,text,Replace the wear ring.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q044,What two functions does the chamber oil perform for the mechanical shaft seal?,text,Lubrication and cooling.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q045,Which fault might explain a low oil level?,text,A defective upper mechanical shaft seal.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q046,What can cause the WIO sensor to raise an alarm?,text,Poor oil quality or insufficient oil.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.3–10.5,true
+Q047,What appearance of drained oil suggests water contamination?,text,"Greyish white, like milk.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",17,10.5,true
+Q048,What should be done with emulsified oil?,text,Change it and dispose of it under local regulations.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",17,10.5,true
+Q049,What advantage does the oil service kit provide on KPL 700–1800 and KWM 700–1600 pumps?,text,"It allows oil sampling, level checks and oil changes without removing a pump part.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",17,10.5,true
+Q050,What is the Grundfos order number for the oil service kit on a KPL 900?,text,98887554.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",17,10.5,true
+Q051,What possible causes are identified if an MxxDR200 remains stuck after the prescribed release procedure?,text,Deformation or incorrect assembly.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",18,11,true
+Q052,Which ring of the MxxDR400 is removed last?,text,The bottom ring.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",18,11,true
+Q053,Why are grease and oils with high-pressure additives excluded from Power-lock mounting?,text,They reduce the friction coefficient.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",18,11,true
+Q054,How must the impeller be secured before Power-lock removal?,text,Support it with a strap and crane with the pump horizontal.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",18,11,true
+Q055,When should oil be removed if the KPL 500 service includes shaft seal removal?,text,At the beginning of the service job.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",19,12.1,true
+Q056,What identification step is required before cutting KPL 500 motor top cover wires?,text,Mark the wires.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",19,12.1,true
+Q057,Why must the wooden beams leave space under the suction casing during wear ring removal on a KWM 700?,text,To allow access to all the set screws.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",21,12.6,true
+Q058,What lifting aid is specified for removing the KWM 600 impeller once the locking device is free?,text,Lifting straps.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",22,12.7,true
+Q059,When does Grundfos recommend changing the turbulence optimiser or discharge casing protector?,text,When worn down or defective.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",23,12.9,true
+Q060,How is the rotor supported at the start of lower bearing removal on a KPL 700?,text,Vertically on a suitable stable workbench.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",24,12.11,true
+Q061,Which lubricant goes on the cooled upper bearing outer ring of a KWM 700?,text,Castrol Optimol Paste White T.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",25,13.2,true
+Q062,Why must the WIO sensor cable length be checked on the sensor side of its gland?,text,To keep the cable clear of the shaft seal.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",25,13.2,true
+Q063,What tool is specified for fitting the KPL 500 shaft seal circlip?,text,Circlip pliers.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",26,13.4,true
+Q064,What holds the KPL 500 propeller in the correct mounting position during tightening?,text,A rectangular piece of metal.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",27,13.5,true
+Q065,How are the KPL 500 sensor wires kept orderly inside the motor top cover?,text,Bundle them with plastic strips.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",29,13.8,true
+Q066,"In the cable entry, what sits on either side of the rubber seal?",text,A washer on each side.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",30,13.9,true
+Q067,"On a KPL 1200, which feature is used to lift away the motor top cover?",text,The lifting bracket.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",31,14.1,true
+Q068,Which extra parts are removed specifically on a large KPL propeller before releasing the Power-lock?,text,The support screw and Power-lock cover.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",33,14.7,true
+Q069,"On the KWM 800–1600, what is pulled off after the water chamber and before the seal ring?",text,The intermediate ring.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",34,14.8,true
+Q070,Why is the large-pump rotor initially raised by only a short distance?,text,To gain access to the cables and moisture switch.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",35,14.10,true
+Q071,Which part of the upper bearing follows the shaft when the KPL 1200 rotor is lifted?,text,The inner ring.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",36,14.12–15.1,true
+Q072,"Where do the outer ring, cage and rollers remain when the large-pump rotor is lifted?",text,In the upper bearing bracket.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",36,14.12–15.1,true
+Q073,How must successive lower bearings be fitted on a KWM 1200 with respect to cooling?,text,Fit them one at a time and let the shaft and bearing cool between mountings.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",36,14.12–15.1,true
+Q074,What pump orientation is specified for mounting the propeller on a KPL 1200?,text,Horizontal.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",38,15.6,true
+Q075,On which family does section 15.7 specify fitting the O-ring to the suction casing?,text,KPL.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",39,15.7,true
+Q076,Which indication on the stator housing identifies correct rotation?,text,A direction arrow.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q077,From what viewpoint is normal rotation described as clockwise?,text,From above.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q078,"During the brief start-up run, what should happen to the liquid level?",text,It should fall.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q079,What might abnormal discharge pressure and input current indicate at start-up?,text,Air trapped inside the pump.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q080,What condition in the pit prohibits starting the pump?,text,A potentially explosive atmosphere.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q081,Where must the rotation check for an Ex pump take place?,text,Outside the Ex area.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q082,What should be done if abnormal noise or vibration occurs?,text,Stop immediately and find and correct the fault before restarting.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q083,When must the complete start-up procedure be repeated following removal from the pit?,text,Every time the pump is started again after such removal.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",41,16,true
+Q084,"In the KPL 500 exploded view, which label appears twice along the right-hand axis on opposite sides of circlip 77a?",diagram,49a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q085,"In the middle column of the KPL 500 exploded view, how many bearing shapes share the 153 callout?",diagram,Two.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q086,"On the KPL 500 exploded view, which reference lies immediately below 154b and above the large ring 72?",diagram,187.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q087,Which KPL 500 callout identifies the small sleeve drawn between housing 55 and rotor 172 in the left column?,diagram,154d.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q088,What reference marks the largest loose ring drawn below the KPL 500 suction casing in the right column?,diagram,488.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q089,"In figure 119, which pair of callouts points sideways into the shaft seal group from the left?",diagram,186 and 186a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q090,Which label points to the small component immediately below propeller 49 on the KPL 500 exploded axis?,diagram,118.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",61,"22, fig. 119",false
+Q091,Which ring is drawn vertically on its edge between covers 164a and 164 on the KPL 1800 exploded view?,diagram,165.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",62,"22, fig. 120",false
+Q092,"Reading down the KPL 1800 middle column from bearing 153a towards bracket 155, which two lock references occur in order?",diagram,271 then 270.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",62,"22, fig. 120",false
+Q093,Does the KPL 1800 exploded view place 523 and 522d to the left or right of the lower bearing bracket axis?,diagram,Left.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",62,"22, fig. 120",false
+Q094,"Which KPL 1800 reference is shown at the top of the right-hand stack, immediately above the propeller?",diagram,49a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",62,"22, fig. 120",false
+Q095,"In figure 120, which two cable numbers branch towards the top cover from opposite sides of the lifting bracket?",diagram,252 on the left and 181 on the right.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",62,"22, fig. 120",false
+Q096,Which reference is shown between the support screw 67 and cap 66 on the KPL 1800 axis?,diagram,66c.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",62,"22, fig. 120",false
+Q097,Which two cables are drawn as upright leads above the lifting bracket in the KWM 700 exploded view?,diagram,252 and 181.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",63,"22, fig. 121",false
+Q098,Where does the KWM 700 exploded drawing place ring 488 relative to casing 117 and shaft seal 105?,diagram,Below 117 and above 105.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",63,"22, fig. 121",false
+Q099,"In the KWM 700 middle stack, which of 154a and 154b is drawn closer to circlip 187?",diagram,154a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",63,"22, fig. 121",false
+Q100,"In the KWM 700 exploded drawing, which board hangs between ring 157 and the upper bearing bracket assembly?",diagram,176a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",63,"22, fig. 121",false
+Q101,"In the right stack of figure 121, which numbered cylindrical piece lies below 49a and above chamber 77?",diagram,110.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",63,"22, fig. 121",false
+Q102,What is the labelled position of the first large shroud below wear ring 46 in the KWM 700 exploded drawing?,diagram,12a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",63,"22, fig. 121",false
+Q103,Which large ring is drawn between the KWM 1200 water chamber 77 and impeller 49?,diagram,488a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",64,"22, fig. 122",false
+Q104,"In the KWM 1200 right-hand stack, which reference labels the smaller ring directly above water chamber 77?",diagram,110a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",64,"22, fig. 122",false
+Q105,Which two different bearing references appear between cover 60 and lock washer 271 in the KWM 1200 middle column?,diagram,153 and 153a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",64,"22, fig. 122",false
+Q106,Which washer callout appears next to the fastener at the very bottom of the KWM 1200 suction casing stack?,diagram,26b.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",64,"22, fig. 122",false
+Q107,Which reference marks the large detached ring between bracket 155 and optimiser 117a in figure 122?,diagram,72a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",64,"22, fig. 122",false
+Q108,"On the KWM 1200 exploded sheet, is cable gland 199 drawn to the left or right of the upper bearing bracket centreline?",diagram,Left.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",64,"22, fig. 122",false
+Q109,Which of the four power-cable schematics has a triangle drawn inside the starter rectangle?,diagram,Figure 19.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",12,"8.4, figs 16–19",true
+Q110,Which incoming conductor in figure 16 has a dashed line without a rectangular fuse symbol?,diagram,PE.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",12,"8.4, figs 16–19",true
+Q111,"In figure 18, how many filled black junction dots are drawn immediately beneath the starter?",diagram,Four.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",12,"8.4, figs 16–19",true
+Q112,"In figure 17, where is the separate control cable drawn relative to the power leads?",diagram,To their left.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",12,"8.4, figs 16–19",true
+Q113,What marking is printed inside the circular motor symbol in figure 16?,diagram,M and ~3.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",12,"8.4, figs 16–19",true
+Q114,"In the legend beside figure 20, what does the small box containing the letters TB represent?",diagram,Transient protector.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",13,"8.4, figs 20–23",true
+Q115,Which two figures on the sensor-cable sheet show an additional WIO branch beneath the three temperature-sensor branches?,diagram,Figures 21 and 23.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",13,"8.4, figs 20–23",true
+Q116,"In figure 115, which module is drawn as the larger separate rectangular enclosure to the right of the IO113?",diagram,SM113.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",44,"19, fig. 115",true
+Q117,"In the standard outside-pump drawing, which labels appear above the three parallel motor supply lines?",diagram,"L1, L2 and L3.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",44,"19, fig. 115",true
+Q118,Which additional pair of switch numbers is shown beside switches 1 and 2 in the Pump+WIO inset?,diagram,11 and 12.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",45,"19, fig. 116",true
+Q119,Where does the arrow from the switch-setting inset terminate in figure 116?,diagram,At the switch bank on the IO113.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",45,"19, fig. 116",true
+Q120,"In figure 117, where does the leader from the circular SM113 inset point on the pump outline?",diagram,At the upper housing near the terminal box.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",46,"19, fig. 117",true
+Q121,"In the upper right cable detail of figure 117, which marking is on the far-right core?",diagram,PE.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",46,"19, fig. 117",true
+Q122,Which two sensor labels are shown on the extra branches at the lower left of the FPV internal-module schematic?,diagram,PVS3 and WIO.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",47,"19, fig. 118",true
+Q123,"In the KPL 500 sectional drawing, which labelled clamp is drawn around the power cable above the lifting bracket?",diagram,180.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",48,"20, KPL 500",false
+Q124,"On the section through the KPL 500, does moisture switch 520 sit to the left or right of the incoming cable bundle?",diagram,Left.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",48,"20, KPL 500",false
+Q125,Which numbered housing encloses the central rotor in the KPL 500 sectional drawing?,diagram,55.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",48,"20, KPL 500",false
+Q126,"On the KPL 600 section, which label points to the upright board where the curved internal wires terminate?",diagram,176a.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",49,"20, KPL 600",false
+Q127,Which numbered foot seal is shown at the bottom right of the KPL 600 section?,diagram,488.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",49,"20, KPL 600",false
+Q128,"In the KPL 600 section, which line label identifies the broad arch over the cable entry?",diagram,190.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",49,"20, KPL 600",false
+Q129,"In the type key, what voltage corresponds to code 4H?",table,4160 V.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",5,5,false
+Q130,Which head designations do M and E represent in the pump range field?,table,M is KWM medium head and E is KPL extra low head.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",5,5,false
+Q131,What manufacturer part number is listed for the circlip pliers at position C?,table,SV2014.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",6,6.1,false
+Q132,Which part number identifies the half-inch ratchet handle at position H?,table,96777072.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",6,6.1,false
+Q133,Which part number corresponds to the 24 mm ring/open-end spanner?,table,SV0122.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",7,6.1–6.2,false
+Q134,What are the listed measuring range and part number of sliding gauge L?,table,"0–150 mm, SV0307.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",7,6.1–6.2,false
+Q135,Which part number belongs to crimping tool P?,table,98803499.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",7,6.1–6.2,false
+Q136,What torque does the lubricated stainless steel class 70–80 table specify for an M12 cap screw?,table,76 Nm.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7,true
+Q137,"For Power-lock M08.DR400-60x90, what screw count and torque are listed?",table,"10 screws, 41 Nm.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7,true
+Q138,What product number is listed for the 0.5 kg Castrol Optimol Paste White T pack?,table,V6001176.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",8,7,true
+Q139,"In the external SM 113 WIO fault table, what condition is assigned to 3.5 mA?",table,Low oil level.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",9,8.1.1,true
+Q140,Compare the KPL and KWM clearance entries for DN 1000.,table,KPL 0.75 mm and KWM 1.50 mm.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.4–10.5,true
+Q141,Which oil quantities are listed for a DN 1400 KPL and a DN 1400 KWM?,table,KPL 34 litres and KWM 30 litres.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",16,10.4–10.5,true
+Q142,Which three possible causes are listed under a running pump that delivers no liquid?,table,"A closed or blocked discharge valve, a blocked non-return valve, or air in the pump.","98383809_0515_KPL, KWM_SI_GB_Internet.pdf",42,17,true
+Q143,How does the listed material for position 46 differ between KPL and KWM?,table,KPL stainless steel and KWM ductile cast iron.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",58,21,false
+Q144,Which DIN grade is given for the KPL propeller at position 49?,table,G-X6Cr-Ni-189.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",58,21,false
+Q145,What material is listed for the shaft seal at position 105?,table,SIC/SIC.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",58,21,false
+Q146,What DIN grade and ASTM grade are listed for shaft with rotor 172?,table,X10Cr13 and A276-410.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",59,21,false
+Q147,Which material is listed for cable 181?,table,PNCT.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",59,21,false
+Q148,Which positions distinguish the upper and lower moisture switches in the materials list?,table,520 upper and 521 lower.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",60,21,false
+Q149,What Pt100 resistance does the table give at positive 27 °C?,table,110.51 ohms.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",65,23,false
+Q150,At what positive temperature does the Pt100 table show 138.50 ohms?,table,100 °C.,"98383809_0515_KPL, KWM_SI_GB_Internet.pdf",65,23,false

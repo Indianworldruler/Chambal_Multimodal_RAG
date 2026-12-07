@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#096B74"
+backgroundColor = "#FCFDFF"
+secondaryBackgroundColor = "#EAF1F4"
+textColor = "#193147"
+[server]
+address = "localhost"
+[browser]
+gatherUsageStats = false
