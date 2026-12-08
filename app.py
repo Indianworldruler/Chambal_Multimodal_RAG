@@ -14,13 +14,125 @@ from src.manual import page_image
 st.set_page_config(page_title='Chambal · Service manual assistant',layout='wide')
 CLOUD_MODE = cloud_enabled()
 sections=['RAG assistant','Manual and dataset','Original problem analysis','Actual RAG evaluation',
-          'Recommendation and risk controls','System setup']
+          'Recommendation and risk controls','System setup','README · Installation and user guide']
 st.sidebar.title('Chambal Pump Sets')
 st.sidebar.caption('After-sales service · '+('Cloud workspace' if CLOUD_MODE else 'Local workspace'))
 if CLOUD_MODE:
     st.sidebar.caption('Isolated inference · automatic memory release after each question')
-section=st.sidebar.radio('Workspace',sections)
-labels={'M4':'Automatic routing','M1':'Text only','M2':'Text and captions','M3':'Page images'}
+APPROACH_KEY = 'rag_approach_v41'
+EXAMPLE_KEY = 'rag_example_v42'
+ACK_KEY = 'rag_cloud_acknowledged_approach'
+REPO_URL = 'https://github.com/Indianworldruler/Chambal_Multimodal_RAG'
+README_URL = REPO_URL + '#readme'
+labels={'M1':'Text only','M2':'Text and captions','M3':'Page images','M4':'Automatic routing'}
+
+# Reset acknowledgement on navigation; a new risky selection needs fresh consent.
+def reset_cloud_ack():
+    st.session_state[ACK_KEY] = None
+
+
+def approach_changed():
+    reset_cloud_ack()
+    st.session_state[EXAMPLE_KEY] = ''
+
+
+section=st.sidebar.radio('Workspace',sections,on_change=reset_cloud_ack)
+
+
+
+# Previously correct, citation-matching demonstrations, not a new test set.
+# Ordered by approach: the pinned Streamlit selectbox does not support optgroups.
+EXAMPLES = {
+    'M1:Q023': ('M1', 'What does the manual require for all control panels regarding protective earthing?'),
+    'M1:Q063': ('M1', 'What tool is specified for fitting the KPL 500 shaft seal circlip?'),
+    'M2:Q077': ('M2', 'From what viewpoint is normal rotation described as clockwise?'),
+    'M2:Q131': ('M2', 'What manufacturer part number is listed for the circlip pliers at position C?'),
+    'M3:Q145': ('M3', 'What material is listed for the shaft seal at position 105?'),
+    'M3:Q083': ('M3', 'When must the complete start-up procedure be repeated following removal from the pit?'),
+    'M4:Q004': ('M4', 'Where can a lifting crew find the pump weight?'),
+    'M4:Q090': ('M4', 'Which label points to the small component immediately below propeller 49 on the KPL 500 exploded axis?'),
+}
+
+
+def example_changed():
+    picked = st.session_state.get(EXAMPLE_KEY, '')
+    if picked in EXAMPLES:
+        target = EXAMPLES[picked][0]
+        if st.session_state.get(APPROACH_KEY) != target:
+            reset_cloud_ack()
+            st.session_state[APPROACH_KEY] = target
+
+
+def requires_cloud_ack(method):
+    return (CLOUD_MODE and method in ('M3', 'M4')
+            and st.session_state.get(ACK_KEY) != method)
+
+
+def accept_cloud_risk(method):
+    st.session_state[ACK_KEY] = method
+
+
+def return_to_m1():
+    reset_cloud_ack()
+    st.session_state[APPROACH_KEY] = 'M1'
+    st.session_state[EXAMPLE_KEY] = ''
+
+
+@st.dialog('⚠️ CAUTION — CLOUD DEPLOYMENT LIMITATION', width='large')
+def cloud_warning_dialog(method):
+    st.markdown(f'## Do not use {method} on the hosted application')
+    st.warning('Run M3 and M4 on your own device for the full multimodal experience.')
+    st.markdown(
+        '**Why?** M3 uses page-image and vision-language inference. M4 can route '
+        'diagram and table questions to M3. These workloads may exceed Streamlit '
+        'Community Cloud’s available RAM, causing long waits or application crashes. '
+        'This has occurred during hosted testing. Automatic worker-memory release '
+        'is already enabled, but cannot remove the peak memory demand of a single query. '
+        'M4 text questions may work; visual routes are more demanding.'
+    )
+    st.markdown(f'### Recommended: [Clone or download the GitHub repository]({REPO_URL})')
+    st.markdown(f'Follow the [README installation and troubleshooting guide]({README_URL}) '
+                'or open **README · Installation and user guide** in the workspace sidebar.')
+    st.caption('Continue only if you accept the risk of slow responses or a hosted crash. '
+               'Closing this dialog without continuing will not enable inference.')
+    a, b = st.columns(2)
+    if a.button('Use M1 instead', key='cloud_warning_back', on_click=return_to_m1,
+                use_container_width=True):
+        st.rerun()
+    if b.button('OK — Continue at my own risk', key='cloud_warning_continue',
+                type='primary', on_click=accept_cloud_risk, args=(method,),
+                use_container_width=True):
+        st.rerun()
+
+
+def recommendation_text():
+    # Keep the original recommendation file and its industrial-pilot calculations intact.
+    # Replace the outdated experimental plan only in the displayed recommendation.
+    text = (ROOT/'documentation/recommendation.md').read_text(encoding='utf-8')
+    old = ('Use a fixed, documented code version and published index. First run 15 questions '
+           'per approach (five from each category). Then evaluate all 150 questions on all '
+           'four approaches (600 records). The fixed-seed nested sample defers known '
+           'development-exposed IDs, including the V4 preliminary sample, but is not a '
+           'guaranteed independent holdout. Report full-set and known-development-excluded '
+           'results separately. Do not tune using final evaluation answers and then claim '
+           'held-out accuracy.')
+    new = ('The completed V4.1 local experiment uses **30 questions per approach (120 records)** '
+           'from the 150-question dataset: ten text, ten diagram and ten table questions per '
+           'approach. The fixed-seed nested sample defers known development-exposed IDs but '
+           'is not a guaranteed independent holdout. Use **All → 30 → Selected sample** in '
+           'Actual RAG evaluation to isolate the comparable records; earlier partial runs '
+           'can contain extra M4 records. A new 600-record evaluation is not required for '
+           'the completed experiment. Do not claim full-dataset or held-out accuracy.\n\n'
+           'The completed sample had provisional automatically graded accuracy of **M1: 30%, '
+           'M2: 33.33%, M3: 6.67%, M4: 20%**, with M4 routing accuracy of **73.33%**. '
+           'These are measured local sample results, not independently human-verified scores. '
+           'M2 led this sample; the industrial pilot recommendation for M4 is a separate '
+           'candidate architecture, not a demonstrated local winner.')
+    text = text.replace(old, new)
+    text = text.replace('Select the final recommendation only after the measured results and human review.',
+                        'Retain the supplied pilot architecture as a candidate; use the measured '
+                        'sample and source review to qualify the final recommendation.')
+    return text
 
 
 @st.cache_data
@@ -46,21 +158,36 @@ try:
             if not schema.exists() or schema.read_text().strip()!=INDEX_SCHEMA_V4: st.warning('V4 structured evidence has not been published. Stop the app and run python prepare.py --upgrade-v4.')
         except RuntimeError: pass
         # Keep approach selection outside a form so each change is applied immediately.
-        method = st.radio('Retrieval approach', list(labels), index=0,
+        method = st.radio('Retrieval approach', list(labels), index=0 if CLOUD_MODE else 3,
                           format_func=lambda x: f'{x} · {labels[x]}',
-                          horizontal=True, key='rag_approach_v41')
-        examples = questions().groupby('question_type', sort=False).nth([1,4]).question.tolist()
-        example = st.selectbox('Try a question', ['']+examples,
-                               format_func=lambda x: x or 'Choose an example',
-                               key='rag_example_v2')
+                          horizontal=True, key=APPROACH_KEY, on_change=approach_changed)
+        picked = st.selectbox('Try a question', ['']+list(EXAMPLES),
+                              format_func=lambda x: (f'{EXAMPLES[x][0]} · {EXAMPLES[x][1]}'
+                                                     if x else 'Choose an example'),
+                              key=EXAMPLE_KEY, on_change=example_changed)
+        example = EXAMPLES[picked][1] if picked in EXAMPLES and EXAMPLES[picked][0] == method else ''
+        st.caption('Two previously successful examples per approach, ordered M1–M4. '
+                   'Choosing an example selects its approach automatically. A typed question '
+                   'takes priority. Results can vary; examples do not establish accuracy.')
+        if CLOUD_MODE:
+            st.warning('Hosted demonstration: prefer M1 and M2. M3 and M4 are recommended '
+                       'for local execution only because visual inference may exceed Cloud memory.')
+            st.markdown(f'[GitHub repository]({REPO_URL}) · [README and local setup]({README_URL})')
+        blocked = requires_cloud_ack(method)
+        if blocked:
+            st.info('Acknowledge the Cloud caution before running this approach. '
+                    'If you closed the popup, use the button below to reopen it.')
+            st.button('Open Cloud caution', key='reopen_cloud_warning')
+            cloud_warning_dialog(method)
         q = st.text_area('Your question', max_chars=1500,
                          placeholder='Which model or component are you servicing?',
                          key='rag_question_v2')
         st.caption(f'Current selection: {method} · {labels[method]}')
-        submit = st.button(f'Find answer using {method}', type='primary', key='rag_submit_v2')
+        submit = st.button(f'Find answer using {method}', type='primary', key='rag_submit_v2',
+                           disabled=blocked)
         # A new history key avoids mixing results from the old interface with new tests.
         history = st.session_state.setdefault('rag_history_v41', [])
-        if submit:
+        if submit and not requires_cloud_ack(method):
             question = q.strip() or example
             if not question:
                 st.warning('Enter a question or choose an example.')
@@ -132,10 +259,10 @@ try:
 
     elif section==sections[3]:
         st.caption('V4.1 local experimental results · provisional automated grades, not human-verified accuracy')
-        st.info('Fixed-seed category-balanced sample. Known development examples are deferred until the end of the full run; other questions are not guaranteed to be independent. Earlier runs are preserved separately.')
+        st.info('Completed experiment: 30 questions per approach (120 records, ten of each category per approach). The full dataset contains 150 questions. Use All → 30 → Selected sample for the comparable results; earlier partial runs are preserved. The fixed-seed sample defers known development examples but is not a guaranteed independent holdout.')
         a,b=st.columns(2)
         method=a.selectbox('Approaches',['All','M1','M2','M3','M4'])
-        limit=b.selectbox('Questions per approach',[6,15,30,150],index=1)
+        limit=b.selectbox('Questions per approach',[6,15,30,150],index=2)
         sample=subset(limit)
         with st.expander('Evaluation sample and coverage'):
             st.write(sample.question_type.value_counts().to_dict())
@@ -163,7 +290,7 @@ try:
         else:
             st.subheader('Saved V4.1 results for this index')
             st.caption(f'Run ID: {run_folder().name} · {len(df)} completed approach/question records')
-            scope=st.radio('Results scope',['All saved questions','Selected sample','Exclude known development questions'],horizontal=True)
+            scope=st.radio('Results scope',['All saved questions','Selected sample','Exclude known development questions'],index=1,horizontal=True)
             visible=df.copy()
             if scope=='Selected sample':
                 visible=visible[visible.question_id.isin(sample.question_id)]
@@ -223,8 +350,11 @@ try:
             for path in sorted(old):
                 st.download_button(f'Download archived run {path.parent.name}',path.read_bytes(),f'{path.parent.name}_evaluation_results.csv','text/csv',key='archive-'+path.parent.name)
     elif section==sections[4]:
-        st.markdown((ROOT/'documentation/recommendation.md').read_text())
-    else:
+        st.markdown(recommendation_text())
+        st.markdown('### Hosted deployment limitation')
+        st.warning('Use M3 and M4 locally. Streamlit Community Cloud may not have sufficient RAM for visual inference, even with automatic per-question worker memory release. M1 and M2 are preferred for hosted demonstrations.')
+        st.markdown(f'[Local installation guide]({README_URL})')
+    elif section==sections[5]:
         state=status()
         ready=all(state.get(k,False) for k in ['M1','M2','M3']) and all(state.get(v,False) for v in REPOS.values())
         ready=ready and state.get('Active index schema')==INDEX_SCHEMA_V4
@@ -252,12 +382,28 @@ try:
         except RuntimeError: pass
         st.subheader('Local recovery and verification commands')
         st.caption('Standalone macOS Terminal · project directory Chambal_Multimodal_RAG · Conda environment chambal-rag. Stop Streamlit before running these commands.')
-        st.code('python prepare.py --upgrade-v4',language='bash')
-        st.caption('Only needed if a V4 index has not been published. Existing V3 captions are not regenerated. Spatial extraction checkpoints are reused on restart.')
         st.code('python prepare.py --status',language='bash')
+        st.caption('Check status first. If models and indexes are ready, skip preparation. If Git LFS resources are missing, recover them from the repository before rebuilding anything.')
+        st.code('git lfs pull',language='bash')
+        st.caption('Only when repository LFS resources are missing or incomplete. See the README for fresh installation and recovery if resources cannot be restored.')
+        st.code('python prepare.py --upgrade-v4',language='bash')
+        st.caption('Only needed for an existing complete V3 preparation without a published V4 index. Existing V3 captions are not regenerated. Spatial extraction checkpoints are reused on restart.')
         st.code('python -m unittest discover -s tests -v',language='bash')
         st.code('python -m streamlit run app.py --server.fileWatcherType none',language='bash')
-        st.caption('For the evaluation, select All and 15 first; review the sample, then select 150. Do not run simultaneous CLI and UI evaluations. Preserve the active index, code and runtime settings.')
+        st.caption('The completed V4.1 experiment is All → 30 → Selected sample (120 records). Do not repeat the evaluation unless required. Do not run simultaneous CLI and UI evaluations. Preserve the active index, code and runtime settings.')
+        st.info('Cloud mode uses isolated workers, not unlimited RAM. Prefer local execution for M3/M4 and all batch evaluations.')
+        st.markdown(f'[GitHub repository]({REPO_URL}) · [README and troubleshooting]({README_URL})')
+    elif section==sections[6]:
+        st.caption('Installation, local and hosted usage, recovery commands and troubleshooting — loaded directly from README.md in the project root.')
+        st.markdown(f'[View README on GitHub]({README_URL})')
+        readme = ROOT/'README.md'
+        if readme.is_file():
+            content = readme.read_text(encoding='utf-8')
+            st.download_button('Download README.md',content,file_name='README.md',mime='text/markdown')
+            st.info('The workspace now includes this seventh guide section and grouped, previously successful demonstration questions. The original README examples remain useful for manual testing.')
+            st.markdown(content,unsafe_allow_html=False)
+        else:
+            st.warning('README.md is missing from the project root. Restore it beside app.py or open the GitHub guide above.')
 except Exception as exc:
     st.error(f'{type(exc).__name__}: {exc}')
     st.caption('For missing models or indexes, open System setup. For memory errors, see the CPU and image-size settings in README.md.')
